@@ -9,7 +9,7 @@ export const SITE = {
   url: "https://plumberkellerjp.com",
   phoneDisplay: "(817) 751-7374",
   phoneTel: "+18177517374",
-  email: "joyeplumbing@gmail.com",
+  email: "plumberkellerjp@gmail.com",
   addressLine1: "132 Frank Ln",
   addressCity: "Keller",
   addressState: "TX",
