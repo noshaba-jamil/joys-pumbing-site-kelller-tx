@@ -9,13 +9,15 @@ export function generateStaticParams() {
   return allServicePages.map((s) => ({ slug: s.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const s = findService(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const s = findService(slug);
   return s ? pageMeta(s.title, s.metaDescription, servicePath(s)) : {};
 }
 
-export default function ServicePageRoute({ params }: { params: { slug: string } }) {
-  const s = findService(params.slug);
+export default async function ServicePageRoute({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const s = findService(slug);
   if (!s) notFound();
   return <ServiceView page={s} path={servicePath(s)} crumbs={[{ label: "Home", href: "/" }, { label: "Services", href: "/services/" }]} />;
 }

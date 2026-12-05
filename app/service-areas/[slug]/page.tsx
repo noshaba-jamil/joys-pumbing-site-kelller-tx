@@ -9,13 +9,15 @@ export function generateStaticParams() {
   return locations.map((l) => ({ slug: l.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const l = findLocation(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const l = findLocation(slug);
   return l ? pageMeta(l.title, l.metaDescription, locationPath(l)) : {};
 }
 
-export default function CityRoute({ params }: { params: { slug: string } }) {
-  const l = findLocation(params.slug);
+export default async function CityRoute({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const l = findLocation(slug);
   if (!l) notFound();
   return <LocationView page={l} path={locationPath(l)} crumbs={[{ label: "Home", href: "/" }, { label: "Service Areas", href: "/service-areas/" }]} />;
 }

@@ -10,13 +10,15 @@ export function generateStaticParams() {
   return resources.map((r) => ({ slug: r.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const r = findResource(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const r = findResource(slug);
   return r ? pageMeta(r.title, r.metaDescription, resourcePath(r), { published: r.publishDate, modified: SITE.lastReviewed }) : {};
 }
 
-export default function ResourceRoute({ params }: { params: { slug: string } }) {
-  const r = findResource(params.slug);
+export default async function ResourceRoute({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const r = findResource(slug);
   if (!r) notFound();
   return <ResourceView post={r} />;
 }
