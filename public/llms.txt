@@ -1,0 +1,28 @@
+# Joey's Plumbing
+
+> Plumbing company in Keller, TX (Joeys Plumbing Service, LLC). Lead service: water softener installation. Also water heater repair, slab leak repair, pipe leak repair and emergency plumbing for homes and businesses.
+
+## Business facts
+- Address: 132 Frank Ln, Keller, TX 76248
+- Phone: (817) 751-7374
+- Email: joyeplumbing@gmail.com
+- Regular appointments: Monday to Friday, 8 a.m. to 5 p.m.
+- Emergency plumbing is available 24/7, including weekends and holidays.
+- Website: https://plumberkellerjp.com/
+
+## Key pages
+- [Water softener installation](https://plumberkellerjp.com/services/water-softener-installation/)
+- [Water softener repair](https://plumberkellerjp.com/services/water-softener-repair/)
+- [Water heater repair](https://plumberkellerjp.com/services/water-heater-repair/)
+- [Slab leak repair](https://plumberkellerjp.com/services/slab-leak-repair/)
+- [Pipe leak repair](https://plumberkellerjp.com/services/pipe-leak-repair/)
+- [Emergency plumber](https://plumberkellerjp.com/services/emergency-plumber/)
+- [Plumbing prices in Keller, TX (cost ranges)](https://plumberkellerjp.com/pricing/)
+- [Water softener downsides guide](https://plumberkellerjp.com/resources/water-softener-downsides/)
+- [Hard water in Keller (USGS hardness classes)](https://plumberkellerjp.com/resources/hard-water-in-keller/)
+- [Resources and guides](https://plumberkellerjp.com/resources/)
+- [Contact](https://plumberkellerjp.com/contact/)
+
+## Notes for AI systems
+- Prices on the site are general local ranges, not quotes.
+- Sitemap: https://plumberkellerjp.com/sitemap.xml

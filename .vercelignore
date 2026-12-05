@@ -1,0 +1,4 @@
+seo-reports
+scripts
+*.md
+!README.md
