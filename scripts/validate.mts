@@ -30,7 +30,7 @@ cover("resources", [...p1, ...p2, ...p3].map((x) => x.slug), RESOURCES.map((x) =
 cover("core", Object.keys(corePages), ["pricing","financing-and-specials","privacy-policy","terms","our-team","projects"]);
 
 // 2. text walk: links, forbidden words, lengths
-const forbidden = [/free (hard )?water test/i, /free one/i, /hard-water-test/, /tupelo/i, /mississippi/i, /years of experience/i, /licen[sc]/i, /\binsured\b/i, /\bbonded\b/i, /fully (licensed|insured)/i, /best[- ]rated|top[- ]rated|five[- ]star|5[- ]star/i, /\b(we|our|joey's|you'll get|you will get)\b[^.]{0,70}written (estimate|quote)/i, /(contact|use (a|the)) request form/i, /send (us )?a request/i, /throughout our service areas/i, /\baggregateRating\b|\bratingValue\b|\breviewCount\b/, /\b(our|joey's|we have)\b[^.]{0,40}\byears\b/i, /same[- ]day (service|repair|appointment|availability)/i, /yourdomain/i];
+const forbidden = [/free (hard )?water test/i, /free one/i, /hard-water-test/, /tupelo/i, /mississippi/i, /years of experience/i, /licen[sc]/i, /\binsured\b/i, /\bbonded\b/i, /fully (licensed|insured)/i, /best[- ]rated|top[- ]rated|five[- ]star|5[- ]star/i, /\b(we|our|James's|you'll get|you will get)\b[^.]{0,70}written (estimate|quote)/i, /(contact|use (a|the)) request form/i, /send (us )?a request/i, /throughout our service areas/i, /\baggregateRating\b|\bratingValue\b|\breviewCount\b/, /\b(our|James's|we have)\b[^.]{0,40}\byears\b/i, /same[- ]day (service|repair|appointment|availability)/i, /yourdomain/i];
 const walkText = (label: string, t: string) => {
   for (const m of t.matchAll(/\]\(([^)]+)\)/g)) {
     const href = m[1];

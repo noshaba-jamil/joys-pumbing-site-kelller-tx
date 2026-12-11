@@ -8,8 +8,8 @@ import { simplePageSchema, breadcrumbSchema, socialMeta } from "@/lib/schema";
 import { images, vanImage } from "@/lib/data/images";
 import { Ld } from "@/components/Views";
 
-const title = "About Joey's Plumbing | Keller, TX Plumber";
-const description = "Joey's Plumbing is a Keller, TX plumber focused on water softener installation, clear diagnosis and straightforward recommendations.";
+const title = "About James's Plumbing | Keller, TX Plumber";
+const description = "James's Plumbing is a Keller, TX plumber focused on water softener installation, clear diagnosis and straightforward recommendations.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -49,7 +49,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(simplePageSchema("AboutPage", "/about/", "About Joey's Plumbing")) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(simplePageSchema("AboutPage", "/about/", "About James's Plumbing")) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ label: "Home", href: "/" }, { label: "About", href: "/about/" }])) }}

@@ -7,7 +7,7 @@
 | /brand/og-joeys-plumbing.jpg (1200x630) | Social share image, all pages | Rebuilt from the cleaned van art | Old version had the license badge and an old tagline "Fast. Reliable. Done Right." Both gone. 207 KB, progressive JPEG. |
 | /brand/joeys-logo.png (900x338) | Header, footer | Logo | Kept (transparent PNG needed). width/height set, no layout shift. Added to business schema as logo. |
 | /brand/hero-plumber.jpg (1392x654) | Home hero | Client mockup crop | Kept, priority loaded (LCP). |
-| 15 Pexels stock photos (lib/data/images.ts) | Page heroes, service cards | Generic stock, never presented as Joey's work | Hero images stay alt="" (decorative, next to the H1) with priority loading. Service card thumbnails changed to alt="" because the card heading already names the service (removes repeated identical alt text). |
+| 15 Pexels stock photos (lib/data/images.ts) | Page heroes, service cards | Generic stock, never presented as James's work | Hero images stay alt="" (decorative, next to the H1) with priority loading. Service card thumbnails changed to alt="" because the card heading already names the service (removes repeated identical alt text). |
 
 ## Open Graph and social
 - Every page: og:title, og:description, og:url, og:site_name, og:locale, og:image (1200x630 with alt), twitter summary_large_image.
@@ -20,7 +20,7 @@ No licensed, insured, bonded, rated or years-of-experience claims remain in page
 ## Not done, and why
 - Filenames: brand files already have descriptive names. Stock photos load from Pexels by ID, so there is nothing to rename. Recommend downloading the 15 stock photos and hosting them locally (no dependency on Pexels).
 - No image sitemap: the site has few unique images, and stock photos are not worth indexing. Not needed.
-- Real photos of Joey's work, team and van are needed. Stock photos cannot be described as the company's work.
+- Real photos of James's work, team and van are needed. Stock photos cannot be described as the company's work.
 - Please confirm the van artwork is a real wrap or an approved design, and whether the "24/7 Emergency Service" text on it is correct.
 
 ## Verification

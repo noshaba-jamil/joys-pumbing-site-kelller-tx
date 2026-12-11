@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/schema";
 import { CORE, PROJECTS_HUB, SERVICES_HUB, COMMERCIAL_HUB, AREAS_HUB, RESOURCES_HUB } from "@/lib/data/slugs";
 import { softener, services, commercial, locations, resources, resourceCategories, servicePath, commercialPath, locationPath } from "@/lib/pages";
 
-export const metadata: Metadata = pageMeta("Sitemap", "Every page on the Joey's Plumbing website in one place: water softener, plumbing services, commercial work, Keller area cities and guides.", "/sitemap/");
+export const metadata: Metadata = pageMeta("Sitemap", "Every page on the James's Plumbing website in one place: water softener, plumbing services, commercial work, Keller area cities and guides.", "/sitemap/");
 
 function Group({ title, links }: { title: string; links: { href: string; label: string }[] }) {
   return (

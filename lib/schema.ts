@@ -130,7 +130,7 @@ export function articleSchema(post: ResourcePost) {
 export function socialMeta(title: string, description: string, path: string, article?: { published: string; modified: string }) {
   const url = abs(path);
   return {
-    openGraph: { title, description, url, siteName: SITE.name, locale: "en_US", type: (article ? "article" : "website") as "article" | "website", ...(article ? { publishedTime: article.published, modifiedTime: article.modified } : {}), images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Joey's Plumbing van design with mascot, phone number and service icons" }] },
+    openGraph: { title, description, url, siteName: SITE.name, locale: "en_US", type: (article ? "article" : "website") as "article" | "website", ...(article ? { publishedTime: article.published, modifiedTime: article.modified } : {}), images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "James's Plumbing van design with mascot, phone number and service icons" }] },
     twitter: { card: "summary_large_image" as const, title, description, images: [OG_IMAGE] },
   };
 }

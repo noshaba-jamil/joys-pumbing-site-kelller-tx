@@ -13,7 +13,7 @@ Source: KWS Everywhere and KeyScope exports (difficulty 62/100 "Hard", 7 competi
 | Gap | Change |
 |---|---|
 | PAA answers buried | The three PAA guides now open with a 40 to 60 word direct answer, and their H2s are phrased as the questions people ask. |
-| No freshness signal | Guides show "By Joey's Plumbing · Last reviewed December 2, 2026". Article schema now has dateModified and an Organization author (the business, not an invented person). Pricing page notes December 2026 review. |
+| No freshness signal | Guides show "By James's Plumbing · Last reviewed December 2, 2026". Article schema now has dateModified and an Organization author (the business, not an invented person). Pricing page notes December 2026 review. |
 | AI/LLM discovery | Added public/llms.txt with verified business facts and key pages. |
 | Security headers | next.config.mjs sends nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy, HSTS. |
 | Entity linking | SITE.sameAs added; schema emits sameAs only when URLs are filled in. It is empty now. |

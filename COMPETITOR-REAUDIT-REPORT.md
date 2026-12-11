@@ -30,7 +30,7 @@ Homepage: plumber in Keller TX. /keller-tx-plumber/: local entity page. Softener
 validate 0 errors / 0 warnings (139 paths); audit 139/139; syntax 0 errors; risk script ran; no "licen" text on site. NOT run: next build, Lighthouse, schema validator, browser check.
 
 ## Not done / needs your decision
-- ~63 service pages still average 300-350 words. I expanded 12; the rest need your confirmation of what Joey's actually does before deeper content.
+- ~63 service pages still average 300-350 words. I expanded 12; the rest need your confirmation of what James's actually does before deeper content.
 - Unsourced dollar ranges remain in cost guides (pricing, 3-hour, slab leak, water heater, sewer, softener). They are labeled "not quotes" and came from approved copy. Verify or remove.
 - Competitors beat us on: reviews (900-1,100 vs none), domain age, page count, and GBP presence. Content cannot close that; reviews and a complete Google Business Profile can.
 - 28 pages still have fewer than 2 in-body inbound links (mostly city pages, linked from the hub and footer).
@@ -38,7 +38,7 @@ validate 0 errors / 0 warnings (139 paths); audit 139/139; syntax 0 errors; risk
 
 ## Update: checklist pass (Dec 5)
 - FAQ questions now render as H3 headings (question-style headings on every page with FAQs).
-- Every non-approved service page gets: a question H2 with a 20-60 word answer plus an ordered step-by-step list (by service group), a "What do the numbers say?" block with a verified data point and cited source, a visible "By Joey's Plumbing · Last reviewed" line, and WebPage dateModified/author schema. City pages and the homepage get the byline and dates; the homepage gets the data block.
+- Every non-approved service page gets: a question H2 with a 20-60 word answer plus an ordered step-by-step list (by service group), a "What do the numbers say?" block with a verified data point and cited source, a visible "By James's Plumbing · Last reviewed" line, and WebPage dateModified/author schema. City pages and the homepage get the byline and dates; the homepage gets the data block.
 - FAQ answers under 20 words are lengthened at build time with a relevant internal link (service, commercial, city, guide pages).
 - Verified sources used: EPA (leaks, outdoor use, toilets, sewer overflows), U.S. DOE (water heating 18%), USGS, City of Keller, Railroad Commission of Texas.
 - Owner-approved (locked) pages are untouched. NOTE: my earlier edits to the raw water-softener-installation entry in softener-commercial.ts are not live, because the approved version replaces it. The downsides guide is linked from the cost, sizing and hard-water guides instead.

@@ -61,7 +61,7 @@ Pages with fewer than 2 contextual inbound links: 30
 Anchors repeated 6+ times to one destination: 43
 /services/slab-leak-repair/ "slab leak repair" x14
 /services/water-heater-repair/ "water heater repair" x8
-/ "joey's plumbing" x6
+/ "James's Plumbing" x6
 /services/repiping/ "repiping" x12
 /services/leak-detection/ "leak detection" x19
 /services/hydro-jetting/ "hydro jetting" x11

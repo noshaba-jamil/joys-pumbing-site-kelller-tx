@@ -61,7 +61,7 @@ export const postsNiches: ResourcePost[] = [
       { type: "h2", text: "When to call a plumber" },
       {
         type: "p",
-        text: "Call someone if the shut-off valve is old and stuck, if there is no valve at all behind the fridge, if you would need to open a wall or run new line, or if the dishwasher drains but backs up into the sink. Those are valve and drain issues, not hookup issues, and they are where a little experience saves a flooded kitchen. Joey's Plumbing handles appliance hookups along with other [fixtures and appliance work](/services/washing-machine-hookup/) around Keller. Call (817) 751-7374 to ask about scheduling.",
+        text: "Call someone if the shut-off valve is old and stuck, if there is no valve at all behind the fridge, if you would need to open a wall or run new line, or if the dishwasher drains but backs up into the sink. Those are valve and drain issues, not hookup issues, and they are where a little experience saves a flooded kitchen. James's Plumbing handles appliance hookups along with other [fixtures and appliance work](/services/washing-machine-hookup/) around Keller. Call (817) 751-7374 to ask about scheduling.",
       },
     ],
     faqs: [
@@ -148,7 +148,7 @@ export const postsNiches: ResourcePost[] = [
       { type: "h2", text: "Talk to us if you are not sure where to start" },
       {
         type: "p",
-        text: "If you have a notice in hand and are not sure what it means, Joey's Plumbing can look at the plumbing items it lists and explain what a correction would involve. Call (817) 751-7374 or use the [contact page](/contact/).",
+        text: "If you have a notice in hand and are not sure what it means, James's Plumbing can look at the plumbing items it lists and explain what a correction would involve. Call (817) 751-7374 or use the [contact page](/contact/).",
       },
     ],
     faqs: [
@@ -240,7 +240,7 @@ export const postsNiches: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If you are dealing with a plumbing failure in Keller or a nearby city, call Joey's Plumbing at (817) 751-7374 and describe what is happening.",
+        text: "If you are dealing with a plumbing failure in Keller or a nearby city, call James's Plumbing at (817) 751-7374 and describe what is happening.",
       },
     ],
     faqs: [
@@ -324,7 +324,7 @@ export const postsNiches: ResourcePost[] = [
       { type: "h2", text: "Getting help" },
       {
         type: "p",
-        text: "If you are planning a tank or cistern that will tie into existing plumbing or irrigation, talk to a plumber before you buy equipment. Joey's Plumbing can review how the connections would need to be arranged. Call (817) 751-7374.",
+        text: "If you are planning a tank or cistern that will tie into existing plumbing or irrigation, talk to a plumber before you buy equipment. James's Plumbing can review how the connections would need to be arranged. Call (817) 751-7374.",
       },
     ],
     faqs: [
@@ -417,7 +417,7 @@ export const postsNiches: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "Joey's Plumbing can look at a plumbing problem and explain what it involves in plain terms, which helps whether you use your warranty or not. Call (817) 751-7374.",
+        text: "James's Plumbing can look at a plumbing problem and explain what it involves in plain terms, which helps whether you use your warranty or not. Call (817) 751-7374.",
       },
     ],
     faqs: [
@@ -507,7 +507,7 @@ export const postsNiches: ResourcePost[] = [
       { type: "h2", text: "Planning and cost" },
       {
         type: "p",
-        text: "The cost of these projects is driven by how easily lines can be reached, not the fixture. Easy access can make both jobs simple, and a finished wall or slab changes that quickly. Ask for a written estimate that spells out what is included, including patching and finish work. If you want Joey's Plumbing to look at a location, call (817) 751-7374 or use the [contact page](/contact/).",
+        text: "The cost of these projects is driven by how easily lines can be reached, not the fixture. Easy access can make both jobs simple, and a finished wall or slab changes that quickly. Ask for a written estimate that spells out what is included, including patching and finish work. If you want James's Plumbing to look at a location, call (817) 751-7374 or use the [contact page](/contact/).",
       },
     ],
     faqs: [
@@ -603,7 +603,7 @@ export const postsNiches: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "Joey's Plumbing serves Keller and nearby cities. Call (817) 751-7374 to describe what your heater is doing.",
+        text: "James's Plumbing serves Keller and nearby cities. Call (817) 751-7374 to describe what your heater is doing.",
       },
     ],
     faqs: [
@@ -710,7 +710,7 @@ export const postsNiches: ResourcePost[] = [
       { type: "h2", text: "Check your water use" },
       {
         type: "p",
-        text: "A silent toilet leak can waste a lot of water over a month. If your bill jumps and the toilets look fine, other hidden leaks may be the cause, which is where [leak detection](/services/leak-detection/) comes in. If you would like Joey's Plumbing to take a look, call (817) 751-7374.",
+        text: "A silent toilet leak can waste a lot of water over a month. If your bill jumps and the toilets look fine, other hidden leaks may be the cause, which is where [leak detection](/services/leak-detection/) comes in. If you would like James's Plumbing to take a look, call (817) 751-7374.",
       },
     ],
     faqs: [

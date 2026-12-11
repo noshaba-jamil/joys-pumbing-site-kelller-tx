@@ -9,7 +9,7 @@ import { images } from "@/lib/data/images";
 
 export const metadata: Metadata = pageMeta(
   "Plumbing Services in Keller, TX",
-  "Water softener installation, drains and sewer, water heaters, leaks and pipes, gas, fixtures and more from Joey's Plumbing in Keller, TX. Call (817) 751-7374.",
+  "Water softener installation, drains and sewer, water heaters, leaks and pipes, gas, fixtures and more from James's Plumbing in Keller, TX. Call (817) 751-7374.",
   "/services/"
 );
 

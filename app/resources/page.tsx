@@ -8,7 +8,7 @@ import { breadcrumbSchema, pageMeta, simplePageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMeta(
   "Plumbing Resources & Guides for Keller, TX",
-  "Water softener guides, plumbing cost explainers, Keller and North Texas plumbing conditions, and decision guides from Joey's Plumbing.",
+  "Water softener guides, plumbing cost explainers, Keller and North Texas plumbing conditions, and decision guides from James's Plumbing.",
   "/resources/"
 );
 

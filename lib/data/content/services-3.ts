@@ -8,7 +8,7 @@ export const servicesRest: ServicePage[] = [
     navLabel: "Gas Line Installation & Repair",
     title: "Gas Line Installation & Repair in Keller, TX",
     metaDescription:
-      "Need a new gas line or a repair to an existing one in Keller, TX? Joey's Plumbing handles gas piping for appliances, ranges, dryers and more. Call (817) 751-7374.",
+      "Need a new gas line or a repair to an existing one in Keller, TX? James's Plumbing handles gas piping for appliances, ranges, dryers and more. Call (817) 751-7374.",
     h1: "Gas Line Installation & Repair in Keller, TX",
     intro:
       "New gas piping for ranges, dryers, fireplaces and water heaters, plus repairs to aging or damaged lines, handled with safety and local code in mind.",
@@ -169,7 +169,7 @@ export const servicesRest: ServicePage[] = [
     navLabel: "Outdoor Gas Lines",
     title: "Outdoor Gas Lines in Keller, TX",
     metaDescription:
-      "Add gas to your patio, grill, fire pit or pool heater in Keller, TX. Joey's Plumbing installs and repairs outdoor gas lines with permits and testing in mind.",
+      "Add gas to your patio, grill, fire pit or pool heater in Keller, TX. James's Plumbing installs and repairs outdoor gas lines with permits and testing in mind.",
     h1: "Outdoor Gas Lines in Keller, TX",
     intro:
       "Gas to the grill, fire pit, patio heater or pool equipment, planned so the line is protected from soil movement and weather.",
@@ -244,7 +244,7 @@ export const servicesRest: ServicePage[] = [
     navLabel: "Generator Gas Hookup",
     title: "Generator Gas Hookup in Keller, TX",
     metaDescription:
-      "Standby generator coming to your Keller, TX home? Joey's Plumbing can plan and install the gas supply line sized to the generator's demand. Call (817) 751-7374.",
+      "Standby generator coming to your Keller, TX home? James's Plumbing can plan and install the gas supply line sized to the generator's demand. Call (817) 751-7374.",
     h1: "Generator Gas Hookup in Keller, TX",
     intro:
       "The gas supply side of a standby generator installation: sizing, routing, connection and testing.",
@@ -535,7 +535,7 @@ export const servicesRest: ServicePage[] = [
     navLabel: "Outdoor Kitchen Plumbing",
     title: "Outdoor Kitchen Plumbing in Keller, TX",
     metaDescription:
-      "Planning an outdoor kitchen in Keller, TX? Water, drains and gas lines need planning before the slab and cabinets go in. Joey's Plumbing can help plan it.",
+      "Planning an outdoor kitchen in Keller, TX? Water, drains and gas lines need planning before the slab and cabinets go in. James's Plumbing can help plan it.",
     h1: "Outdoor Kitchen Plumbing in Keller, TX",
     intro:
       "Water supply, drainage and gas for sinks, grills, ice makers and bars, planned before concrete and masonry make changes expensive.",
@@ -1648,7 +1648,7 @@ export const servicesRest: ServicePage[] = [
       { type: "h2", text: "Ask What Is Included" },
       {
         type: "p",
-        text: "Plan details, such as visit frequency, what is included and pricing, are set when you sign up. Ask for the scope in writing so you know exactly what is covered and what is billed separately. Joey's Plumbing does not publish plan prices on this page.",
+        text: "Plan details, such as visit frequency, what is included and pricing, are set when you sign up. Ask for the scope in writing so you know exactly what is covered and what is billed separately. James's Plumbing does not publish plan prices on this page.",
       },
       {
         type: "p",

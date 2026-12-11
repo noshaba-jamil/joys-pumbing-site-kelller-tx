@@ -66,7 +66,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If you are seeing a pattern of drain trouble or unexplained water use, call Joey's Plumbing at (817) 751-7374 and describe what you have noticed. A short conversation often makes it clear whether a camera inspection or leak detection is the right first step.",
+        text: "If you are seeing a pattern of drain trouble or unexplained water use, call James's Plumbing at (817) 751-7374 and describe what you have noticed. A short conversation often makes it clear whether a camera inspection or leak detection is the right first step.",
       },
     ],
     faqs: [
@@ -158,7 +158,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If you are not sure how exposed your plumbing is, Joey's Plumbing can look at the vulnerable spots before the weather turns. Call (817) 751-7374 or use the contact page.",
+        text: "If you are not sure how exposed your plumbing is, James's Plumbing can look at the vulnerable spots before the weather turns. Call (817) 751-7374 or use the contact page.",
       },
     ],
     faqs: [
@@ -254,7 +254,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "Not sure what pipe you have? Call Joey's Plumbing at (817) 751-7374 and we can help figure out the next step.",
+        text: "Not sure what pipe you have? Call James's Plumbing at (817) 751-7374 and we can help figure out the next step.",
       },
     ],
     faqs: [
@@ -344,7 +344,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "Joey's Plumbing can test your pressure and let you know whether the regulator is doing its job. Call (817) 751-7374.",
+        text: "James's Plumbing can test your pressure and let you know whether the regulator is doing its job. Call (817) 751-7374.",
       },
     ],
     faqs: [
@@ -427,7 +427,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If you are planning an upgrade or have a problem you want checked out, call Joey's Plumbing at (817) 751-7374.",
+        text: "If you are planning an upgrade or have a problem you want checked out, call James's Plumbing at (817) 751-7374.",
       },
     ],
     faqs: [
@@ -444,7 +444,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
         a: "Many North Texas homeowners use one or consider one because of mineral-rich water. Check your city's annual water quality report and consider a hard water test.",
       },
       {
-        q: "Does Joey's Plumbing price jobs differently by neighborhood?",
+        q: "Does James's Plumbing price jobs differently by neighborhood?",
         a: "Pricing depends on the scope of the job, not the neighborhood. Ask for a written estimate that describes what is included.",
       },
     ],
@@ -479,7 +479,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       { type: "h2", text: "How do you find a plumber near you in Keller, TX?" },
       {
         type: "p",
-        text: "Start with companies that list a real local address and phone number, then compare how they describe the work you need. Joey's Plumbing is at 132 Frank Ln, Keller, TX 76248, and you can call (817) 751-7374 to describe a problem. For urgent problems, see the [emergency plumber](/services/emergency-plumber/) page; emergency plumbing is available 24/7. For a planned job, compare at least two written estimates with the same scope.",
+        text: "Start with companies that list a real local address and phone number, then compare how they describe the work you need. James's Plumbing is at 132 Frank Ln, Keller, TX 76248, and you can call (817) 751-7374 to describe a problem. For urgent problems, see the [emergency plumber](/services/emergency-plumber/) page; emergency plumbing is available 24/7. For a planned job, compare at least two written estimates with the same scope.",
       },
       { type: "h2", text: "Is the cheapest plumber the right choice?" },
       {
@@ -531,7 +531,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If you would like to talk through a project with Joey's Plumbing, call (817) 751-7374. Ask any of the questions above. A good plumber will welcome them.",
+        text: "If you would like to talk through a project with James's Plumbing, call (817) 751-7374. Ask any of the questions above. A good plumber will welcome them.",
       },
     ],
     faqs: [
@@ -643,7 +643,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "To compare options for your home, see [water heater replacement](/services/water-heater-replacement/) and [tankless water heaters](/services/tankless-water-heaters/), or call Joey's Plumbing at (817) 751-7374.",
+        text: "To compare options for your home, see [water heater replacement](/services/water-heater-replacement/) and [tankless water heaters](/services/tankless-water-heaters/), or call James's Plumbing at (817) 751-7374.",
       },
     ],
     faqs: [
@@ -741,7 +741,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If any of these signs sound familiar, call Joey's Plumbing at (817) 751-7374 and we will help you work out the next step.",
+        text: "If any of these signs sound familiar, call James's Plumbing at (817) 751-7374 and we will help you work out the next step.",
       },
     ],
     faqs: [
@@ -841,7 +841,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If you want an opinion on whether your pipes can be saved, Joey's Plumbing can take a look. Call (817) 751-7374.",
+        text: "If you want an opinion on whether your pipes can be saved, James's Plumbing can take a look. Call (817) 751-7374.",
       },
     ],
     faqs: [
@@ -926,7 +926,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       { type: "h2", text: "Step 7: Call a plumber and your insurance company" },
       {
         type: "p",
-        text: "Call for help as soon as the water is shut off. Joey's Plumbing handles [burst pipe repair](/services/burst-pipe-repair/) and related [water damage plumbing](/services/water-damage-plumbing/). Call (817) 751-7374 and describe what you see. Also contact your insurance company promptly. Many policies expect you to take reasonable steps to prevent further damage, and some require quick notice. A drying or restoration company may also be needed if materials got wet.",
+        text: "Call for help as soon as the water is shut off. James's Plumbing handles [burst pipe repair](/services/burst-pipe-repair/) and related [water damage plumbing](/services/water-damage-plumbing/). Call (817) 751-7374 and describe what you see. Also contact your insurance company promptly. Many policies expect you to take reasonable steps to prevent further damage, and some require quick notice. A drying or restoration company may also be needed if materials got wet.",
       },
       { type: "h2", text: "What not to do" },
       {
@@ -1036,7 +1036,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
       },
       {
         type: "p",
-        text: "If you would rather have a professional handle the flush, valve test and inspection, call Joey's Plumbing at (817) 751-7374. You might also ask about our [maintenance plans](/services/maintenance-plans/).",
+        text: "If you would rather have a professional handle the flush, valve test and inspection, call James's Plumbing at (817) 751-7374. You might also ask about our [maintenance plans](/services/maintenance-plans/).",
       },
     ],
     faqs: [

@@ -9,12 +9,12 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Emergency Plumber",
     title: "Emergency Plumber in Keller, TX",
     metaDescription:
-      "Burst pipe, sewage backup, or a leak you can't stop? Call Joey's Plumbing in Keller, TX for emergency plumbing service and clear next steps.",
+      "Burst pipe, sewage backup, or a leak you can't stop? Call James's Plumbing in Keller, TX for emergency plumbing service and clear next steps.",
     h1: "Emergency Plumber in Keller, TX",
     intro:
       "When water is spreading, sewage is backing up, or you can't shut a leak off, call (817) 751-7374 any hour of the day, any day of the week, for emergency plumbing service in Keller and nearby cities.",
     body: [
-      { type: "p", text: "Most plumbing problems can wait for a scheduled visit. A few can't. If water is actively damaging floors or walls, sewage is coming up through drains, or a fixture won't shut off, every hour you wait usually adds to the repair bill. Call Joey's Plumbing at (817) 751-7374 and describe what you're seeing." },
+      { type: "p", text: "Most plumbing problems can wait for a scheduled visit. A few can't. If water is actively damaging floors or walls, sewage is coming up through drains, or a fixture won't shut off, every hour you wait usually adds to the repair bill. Call James's Plumbing at (817) 751-7374 and describe what you're seeing." },
       { type: "h2", text: "What counts as a plumbing emergency" },
       { type: "list", items: [
         "A burst or split pipe, or water spraying from a fitting or supply line",
@@ -54,7 +54,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Burst Pipe Repair",
     title: "Burst Pipe Repair in Keller, TX",
     metaDescription:
-      "Burst pipe in your Keller, TX home? Learn how to stop the water fast and how Joey's Plumbing repairs or replaces the damaged section. Call (817) 751-7374.",
+      "Burst pipe in your Keller, TX home? Learn how to stop the water fast and how James's Plumbing repairs or replaces the damaged section. Call (817) 751-7374.",
     h1: "Burst Pipe Repair in Keller, TX",
     intro: "A burst pipe can release hundreds of gallons in an hour. Shut off the water, then call for repair of the failed section and a check of the lines around it.",
     body: [
@@ -90,7 +90,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
       { q: "How do I know if a pipe in the wall has burst?", a: "Warning signs include sudden drops in pressure, the sound of running water when nothing is on, warm spots on floors, stains, and bubbling paint or drywall." },
     ],
     related: ["/services/emergency-plumber/", "/services/frozen-pipe-repair/", "/services/water-damage-plumbing/", "/services/repiping/"],
-    ctaLabel: "Burst Pipe? Call Joey's Plumbing",
+    ctaLabel: "Burst Pipe? Call James's Plumbing",
   },
   {
     slug: "frozen-pipe-repair",
@@ -98,7 +98,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Frozen Pipe Repair",
     title: "Frozen Pipe Repair in Keller, TX",
     metaDescription:
-      "Frozen or split pipes in Keller, TX? Joey's Plumbing helps thaw lines safely, repair freeze damage, and protect pipes before the next North Texas cold snap.",
+      "Frozen or split pipes in Keller, TX? James's Plumbing helps thaw lines safely, repair freeze damage, and protect pipes before the next North Texas cold snap.",
     h1: "Frozen Pipe Repair in Keller, TX",
     intro: "A frozen pipe isn't always a burst pipe yet. Thawing it safely and checking for splits can save you from a flood when the ice melts.",
     body: [
@@ -147,7 +147,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Water Damage Plumbing",
     title: "Water Damage Plumbing in Keller, TX",
     metaDescription:
-      "After a leak or flood in Keller, TX, Joey's Plumbing finds the source, stops it, and repairs the plumbing so restoration crews can work with confidence.",
+      "After a leak or flood in Keller, TX, James's Plumbing finds the source, stops it, and repairs the plumbing so restoration crews can work with confidence.",
     h1: "Water Damage Plumbing in Keller, TX",
     intro: "Water damage is only fixed once the source is. We find what failed, repair the plumbing, and document the cause for your restoration and insurance process.",
     body: [
@@ -194,7 +194,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Drain Cleaning",
     title: "Drain Cleaning in Keller, TX",
     metaDescription:
-      "Slow or clogged drains in Keller, TX? Joey's Plumbing clears sinks, tubs, showers, and lines with the right tool for the blockage. Call (817) 751-7374.",
+      "Slow or clogged drains in Keller, TX? James's Plumbing clears sinks, tubs, showers, and lines with the right tool for the blockage. Call (817) 751-7374.",
     h1: "Drain Cleaning in Keller, TX",
     intro: "A slow drain is a warning. We clear the blockage and find out why it formed, so it doesn't come back in a month.",
     body: [
@@ -245,7 +245,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Main Line Clog & Sewer Backup",
     title: "Main Line Clog & Sewer Backup in Keller",
     metaDescription:
-      "Sewage backing up in Keller, TX? Joey's Plumbing clears main line clogs, finds the cause with a camera, and repairs the line. Call (817) 751-7374.",
+      "Sewage backing up in Keller, TX? James's Plumbing clears main line clogs, finds the cause with a camera, and repairs the line. Call (817) 751-7374.",
     h1: "Main Line Clog & Sewer Backup in Keller, TX",
     intro: "When several drains back up at once, or sewage appears in a tub or floor drain, the clog is in the main line. Don't keep running water; call for help.",
     body: [
@@ -288,7 +288,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Hydro Jetting",
     title: "Hydro Jetting in Keller, TX",
     metaDescription:
-      "Hydro jetting in Keller, TX uses high-pressure water to scour grease, scale, and roots from drain and sewer lines. Call Joey's Plumbing at (817) 751-7374.",
+      "Hydro jetting in Keller, TX uses high-pressure water to scour grease, scale, and roots from drain and sewer lines. Call James's Plumbing at (817) 751-7374.",
     h1: "Hydro Jetting in Keller, TX",
     intro: "High-pressure water cleans the entire pipe wall instead of poking a hole through the clog, which makes it the best fix for heavy buildup and recurring blockages.",
     body: [
@@ -333,7 +333,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Sewer Camera Inspection",
     title: "Sewer Camera Inspection in Keller, TX",
     metaDescription:
-      "See what's really wrong with your sewer line. Joey's Plumbing in Keller, TX offers sewer camera inspections for clogs, buyers, and repair planning.",
+      "See what's really wrong with your sewer line. James's Plumbing in Keller, TX offers sewer camera inspections for clogs, buyers, and repair planning.",
     h1: "Sewer Camera Inspection in Keller, TX",
     intro: "A waterproof camera on a flexible cable shows the inside of your sewer line, so repairs are based on what's there, not on guesses.",
     body: [
@@ -379,7 +379,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Sewer Line Repair",
     title: "Sewer Line Repair in Keller, TX",
     metaDescription:
-      "Cracked, collapsed, or sagging sewer line in Keller, TX? Joey's Plumbing diagnoses the damage and repairs or replaces it. Call (817) 751-7374.",
+      "Cracked, collapsed, or sagging sewer line in Keller, TX? James's Plumbing diagnoses the damage and repairs or replaces it. Call (817) 751-7374.",
     h1: "Sewer Line Repair in Keller, TX",
     intro: "A damaged sewer line won't fix itself. We locate the failure, explain the options, and repair only as much pipe as the problem requires.",
     body: [
@@ -421,7 +421,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Trenchless Sewer Repair",
     title: "Trenchless Sewer Repair in Keller, TX",
     metaDescription:
-      "Repair a damaged sewer line in Keller, TX without digging up the whole yard. Learn about pipe lining and pipe bursting with Joey's Plumbing.",
+      "Repair a damaged sewer line in Keller, TX without digging up the whole yard. Learn about pipe lining and pipe bursting with James's Plumbing.",
     h1: "Trenchless Sewer Repair in Keller, TX",
     intro: "Trenchless methods repair or replace buried sewer pipe through small access points, protecting landscaping, driveways, and hardscape.",
     body: [
@@ -462,7 +462,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Root Intrusion Removal",
     title: "Root Intrusion Removal in Keller, TX",
     metaDescription:
-      "Tree roots in your sewer line in Keller, TX? Joey's Plumbing cuts and clears roots, then helps you stop them from coming back. Call (817) 751-7374.",
+      "Tree roots in your sewer line in Keller, TX? James's Plumbing cuts and clears roots, then helps you stop them from coming back. Call (817) 751-7374.",
     h1: "Root Intrusion Removal in Keller, TX",
     intro: "Roots find tiny gaps in sewer joints and grow into a mass that catches everything. Clearing them is step one; sealing the entry is what stops a repeat.",
     body: [
@@ -505,7 +505,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Floor Drain Service",
     title: "Floor Drain Service in Keller, TX",
     metaDescription:
-      "Slow, smelly, or backing-up floor drains in Keller, TX garages, laundry rooms, and commercial spaces. Joey's Plumbing clears and repairs them.",
+      "Slow, smelly, or backing-up floor drains in Keller, TX garages, laundry rooms, and commercial spaces. James's Plumbing clears and repairs them.",
     h1: "Floor Drain Service in Keller, TX",
     intro: "Floor drains are easy to forget until they back up or smell. We clear them, restore their trap seals, and check where they connect.",
     body: [
@@ -539,7 +539,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Septic to City Sewer",
     title: "Septic to City Sewer Conversion in Keller",
     metaDescription:
-      "Thinking about leaving septic for city sewer in Keller, TX? Joey's Plumbing explains the steps, permits, and plumbing work involved in the switch.",
+      "Thinking about leaving septic for city sewer in Keller, TX? James's Plumbing explains the steps, permits, and plumbing work involved in the switch.",
     h1: "Septic to City Sewer Conversion in Keller, TX",
     intro: "Connecting to city sewer means new piping, permits, and decommissioning the old tank. Here's how the plumbing side of the project works.",
     body: [
@@ -572,7 +572,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Grease Trap Cleaning",
     title: "Grease Trap Cleaning in Keller, TX",
     metaDescription:
-      "Keep your restaurant's kitchen drains flowing and stay on top of inspections. Joey's Plumbing handles grease trap cleaning in Keller, TX and nearby.",
+      "Keep your restaurant's kitchen drains flowing and stay on top of inspections. James's Plumbing handles grease trap cleaning in Keller, TX and nearby.",
     h1: "Grease Trap Cleaning in Keller, TX",
     intro: "A full grease trap means smell, slow sinks, and potential fines. Scheduled cleaning keeps your kitchen drains moving and your inspections clean.",
     body: [
@@ -607,7 +607,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Water Heater Repair",
     title: "Water Heater Repair in Keller, TX",
     metaDescription:
-      "No hot water or lukewarm showers in Keller, TX? Joey's Plumbing diagnoses and repairs gas and electric water heaters. Call (817) 751-7374.",
+      "No hot water or lukewarm showers in Keller, TX? James's Plumbing diagnoses and repairs gas and electric water heaters. Call (817) 751-7374.",
     h1: "Water Heater Repair in Keller, TX",
     intro: "Before you replace a water heater, find out what's actually wrong with it. Many failures come down to a part, not the whole tank.",
     body: [
@@ -642,7 +642,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Water Heater Replacement",
     title: "Water Heater Replacement in Keller, TX",
     metaDescription:
-      "Time for a new water heater in Keller, TX? Joey's Plumbing installs tank and tankless units and helps you pick the right size and type.",
+      "Time for a new water heater in Keller, TX? James's Plumbing installs tank and tankless units and helps you pick the right size and type.",
     h1: "Water Heater Replacement in Keller, TX",
     intro: "Replacing a water heater is a chance to right-size the unit, fix old code issues, and protect the new one from hard water.",
     body: [
@@ -692,7 +692,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Tankless Water Heaters",
     title: "Tankless Water Heaters in Keller, TX",
     metaDescription:
-      "Tankless water heater installation and service in Keller, TX. Joey's Plumbing explains gas, venting, and water quality needs before you switch.",
+      "Tankless water heater installation and service in Keller, TX. James's Plumbing explains gas, venting, and water quality needs before you switch.",
     h1: "Tankless Water Heaters in Keller, TX",
     intro: "Tankless heaters deliver hot water on demand and free up floor space, but they have specific gas, venting, and water-quality requirements.",
     body: [
@@ -773,7 +773,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Leaking Water Heater",
     title: "Leaking Water Heater in Keller, TX",
     metaDescription:
-      "Water pooling around your water heater in Keller, TX? Learn what's leaking, what to shut off, and when to call Joey's Plumbing at (817) 751-7374.",
+      "Water pooling around your water heater in Keller, TX? Learn what's leaking, what to shut off, and when to call James's Plumbing at (817) 751-7374.",
     h1: "Leaking Water Heater in Keller, TX",
     intro: "Not every drip means a dead tank. Where the water is coming from tells you whether it's a quick fix or time for a new heater.",
     body: [
@@ -822,7 +822,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Heat Pump Water Heaters",
     title: "Heat Pump Water Heaters in Keller, TX",
     metaDescription:
-      "Heat pump (hybrid) water heaters use far less electricity than standard electric tanks. Joey's Plumbing in Keller, TX explains fit, space, and setup.",
+      "Heat pump (hybrid) water heaters use far less electricity than standard electric tanks. James's Plumbing in Keller, TX explains fit, space, and setup.",
     h1: "Heat Pump Water Heaters in Keller, TX",
     intro: "A heat pump water heater moves heat from the air into the tank instead of generating it, which can cut electricity use for the same hot water.",
     body: [
@@ -871,7 +871,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     navLabel: "Recirculating Pumps",
     title: "Recirculating Pumps in Keller, TX",
     metaDescription:
-      "Tired of waiting for hot water? A recirculating pump from Joey's Plumbing brings hot water to far fixtures faster and cuts wasted water in Keller, TX.",
+      "Tired of waiting for hot water? A recirculating pump from James's Plumbing brings hot water to far fixtures faster and cuts wasted water in Keller, TX.",
     h1: "Hot Water Recirculating Pumps in Keller, TX",
     intro: "If your master bath is far from the water heater, you're running water down the drain while you wait. A recirculating pump shortens that wait.",
     body: [

@@ -6,8 +6,8 @@ import { allServicePages, services, locations } from "@/lib/pages";
 import ContactForm from "@/components/ContactForm";
 import { simplePageSchema, breadcrumbSchema, socialMeta } from "@/lib/schema";
 
-const title = `Contact Joey's Plumbing | Keller, TX`;
-const description = "Contact Joey's Plumbing at 132 Frank Ln, Keller, TX. Call (817) 751-7374 about a plumbing problem. Emergency plumbing is available 24/7.";
+const title = `Contact James's Plumbing | Keller, TX`;
+const description = "Contact James's Plumbing at 132 Frank Ln, Keller, TX. Call (817) 751-7374 about a plumbing problem. Emergency plumbing is available 24/7.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -21,7 +21,7 @@ export default function ContactPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(simplePageSchema("ContactPage", "/contact/", "Contact Joey's Plumbing")) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(simplePageSchema("ContactPage", "/contact/", "Contact James's Plumbing")) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ label: "Home", href: "/" }, { label: "Contact", href: "/contact/" }])) }} />
       <Breadcrumbs items={breadcrumbItems} />
       <Hero h1="Contact Us" subhead="Call us, or email. A request form is available on larger screens." primaryLabel="Request Service" />

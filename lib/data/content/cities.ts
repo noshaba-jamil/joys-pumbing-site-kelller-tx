@@ -9,11 +9,11 @@ export const keller: LocationPage = {
   h1: "Keller, TX Plumbing Services",
   title: "Plumber in Keller, TX | Water Softeners & Repairs",
   metaDescription:
-    "Joey's Plumbing is based at 132 Frank Ln in Keller, TX. Water softener installation, drain, water heater, leak and sewer plumbing for Keller homes and businesses.",
+    "James's Plumbing is based at 132 Frank Ln in Keller, TX. Water softener installation, drain, water heater, leak and sewer plumbing for Keller homes and businesses.",
   intro:
-    "Joey's Plumbing is based right here in Keller, so a Keller plumbing call starts from home turf, with water softener installation as our lead service and full residential and commercial plumbing behind it.",
+    "James's Plumbing is based right here in Keller, so a Keller plumbing call starts from home turf, with water softener installation as our lead service and full residential and commercial plumbing behind it.",
   body: [
-    { type: "p", text: "Keller is where Joey's Plumbing lives and works. The shop address is 132 Frank Ln, Keller, TX 76248, and every other city we serve is measured from here. If you are in Keller, you are not a long-distance call for us, and that matters when a water heater quits on a cold morning or a drain backs up before guests arrive." },
+    { type: "p", text: "Keller is where James's Plumbing lives and works. The shop address is 132 Frank Ln, Keller, TX 76248, and every other city we serve is measured from here. If you are in Keller, you are not a long-distance call for us, and that matters when a water heater quits on a cold morning or a drain backs up before guests arrive." },
     { type: "h2", text: "What Keller homes tend to ask for" },
     { type: "p", text: "Keller grew quickly through the 1990s, 2000s and 2010s, so a lot of the housing stock sits in a particular age window: old enough that original water heaters, supply valves, faucets and toilet internals are wearing out, but new enough that most homes were built with copper or PEX rather than galvanized steel. That window shapes the calls we expect." },
     { type: "list", items: [
@@ -27,15 +27,15 @@ export const keller: LocationPage = {
     { type: "p", text: "North Texas sits on expansive clay. The ground swells when it is wet and shrinks when it is dry, and slab foundations move with it. Plumbing that runs under or through a slab takes that movement as stress, which is one reason slab leaks and sewer line separations are a recurring topic in the area. Our guide to [clay soil, foundation shifts and plumbing](/resources/clay-soil-foundation-shifts-and-plumbing/) explains what to watch for." },
     { type: "p", text: "Freezing weather is the other local factor. Most winters bring a few hard freezes, and an occasional severe one, like Winter Storm Uri in February 2021, exposes every unprotected line. Knowing where your main shutoff is and how to protect exposed pipes before a freeze is worth ten minutes of your time. See [how to prevent frozen pipes in North Texas](/resources/prevent-frozen-pipes-north-texas/) and, if a pipe has already burst, [what to do when a pipe bursts](/resources/what-to-do-when-a-pipe-bursts/)." },
     { type: "h2", text: "Residential and commercial work" },
-    { type: "p", text: "Joey's Plumbing handles homes, rentals, HOAs and local businesses. Homeowners usually start with a specific problem; property managers and business owners more often ask about maintenance, repeat clogs or grease management. Both are covered, and the [full service list](/services/) shows everything we do. For commercial needs, start at [Commercial Plumbing](/commercial-plumbing/)." },
+    { type: "p", text: "James's Plumbing handles homes, rentals, HOAs and local businesses. Homeowners usually start with a specific problem; property managers and business owners more often ask about maintenance, repeat clogs or grease management. Both are covered, and the [full service list](/services/) shows everything we do. For commercial needs, start at [Commercial Plumbing](/commercial-plumbing/)." },
     { type: "h2", text: "Getting started" },
     { type: "p", text: "Call (817) 751-7374 or use the [contact page](/contact/) and describe what you are seeing: where the water is, what it sounds like, how long it has been going on. Photos help. You can also ask what a job is likely to involve. For urgent situations such as an active leak or a sewage backup, call and say so up front. If you smell gas, leave the building and call your gas utility or 911 first." }
   ],
   softener: {
     heading: "Water Softeners in Keller",
     body: [
-      { type: "p", text: "Water softener installation is the service Joey's Plumbing leads with, and Keller is where most homeowners first notice why. Hard water leaves white mineral crust on faucets and shower glass, cloudy spots on dishes, dry skin after showers and scale inside water heaters. In a tankless water heater, that scale can start restricting flow and triggering errors." },
-      { type: "p", text: "Hardness varies by water system and can change over time, so we do not quote a number here. Your city publishes an annual water quality report, and the simplest way to know your own situation is a test at your tap. Joey's Plumbing offers a [water hardness](/resources/hard-water-in-keller/) that reports hardness in grains per gallon, which is the number that drives how a softener should be sized." },
+      { type: "p", text: "Water softener installation is the service James's Plumbing leads with, and Keller is where most homeowners first notice why. Hard water leaves white mineral crust on faucets and shower glass, cloudy spots on dishes, dry skin after showers and scale inside water heaters. In a tankless water heater, that scale can start restricting flow and triggering errors." },
+      { type: "p", text: "Hardness varies by water system and can change over time, so we do not quote a number here. Your city publishes an annual water quality report, and the simplest way to know your own situation is a test at your tap. James's Plumbing offers a [water hardness](/resources/hard-water-in-keller/) that reports hardness in grains per gallon, which is the number that drives how a softener should be sized." },
       { type: "p", text: "From there, the [water softener installation](/services/water-softener-installation/) page covers sizing, drain and power requirements and what the install involves. If you are weighing options, read [salt-based vs salt-free softeners](/resources/salt-based-vs-salt-free-softener/) and the local guide to [hard water in Keller](/resources/hard-water-in-keller/)." },
       { type: "p", text: "Looking for information about a neighboring community? We have local plumbing guides for [Southlake](/service-areas/southlake-tx/), [Colleyville](/service-areas/colleyville-tx/), [Roanoke](/service-areas/roanoke-tx/), [Westlake](/service-areas/westlake-tx/), [Watauga](/service-areas/watauga-tx/), [Haslet](/service-areas/haslet-tx/), [Saginaw](/service-areas/saginaw-tx/), [Trophy Club](/service-areas/trophy-club-tx/), [North Richland Hills](/service-areas/north-richland-hills-tx/), [Haltom City](/service-areas/haltom-city-tx/), [Fort Worth Alliance](/service-areas/fort-worth-alliance-tx/), [Grapevine](/service-areas/grapevine-tx/), [Flower Mound](/service-areas/flower-mound-tx/), [Hurst](/service-areas/hurst-tx/), [Bedford](/service-areas/bedford-tx/). Each guide is general information; call (817) 751-7374 to confirm service at your address. For background on the area, see [is Keller, TX a wealthy area](/resources/is-keller-tx-a-wealthy-area/)." },
     ]
@@ -46,11 +46,11 @@ export const keller: LocationPage = {
     "flower-mound-tx", "hurst-tx", "bedford-tx"
   ],
   faqs: [
-    { q: "What areas does Joey's Plumbing serve besides Keller?", a: "Joey's Plumbing serves Keller and nearby cities including Southlake, Colleyville, Roanoke, Westlake, Watauga, Haslet, Saginaw, Trophy Club, North Richland Hills, Haltom City, Fort Worth Alliance, Grapevine, Flower Mound, Hurst and Bedford. The [service areas page](/service-areas/) lists each one." },
+    { q: "What areas does James's Plumbing serve besides Keller?", a: "James's Plumbing serves Keller and nearby cities including Southlake, Colleyville, Roanoke, Westlake, Watauga, Haslet, Saginaw, Trophy Club, North Richland Hills, Haltom City, Fort Worth Alliance, Grapevine, Flower Mound, Hurst and Bedford. The [service areas page](/service-areas/) lists each one." },
     { q: "Do you install water softeners in Keller?", a: "Yes. Water softener installation is our lead service. It covers sizing, installation, and the drain and power connections a softener needs. See [Water Softener Installation](/services/water-softener-installation/)." },
     { q: "How do I know if I need a softener?", a: "Hardness is measured in grains per gallon, and that number helps determine whether you need a softener and how large it should be. Start with [hard water in Keller](/resources/hard-water-in-keller/), then call (817) 751-7374 or use the [contact page](/contact/) to talk it through." },
     { q: "Can I call for an emergency plumbing problem in Keller?", a: "Yes. If you have an active leak, a burst pipe or a sewage backup, call (817) 751-7374 and say it is urgent. Shut off the water at the main valve in the meantime if you can do so safely. See [Emergency Plumber](/services/emergency-plumber/)." },
-    { q: "Do you work on commercial properties in Keller?", a: "Yes. Joey's Plumbing handles restaurants, medical and dental offices, apartment communities and HOA or property-managed sites. See [Commercial Plumbing](/commercial-plumbing/)." }
+    { q: "Do you work on commercial properties in Keller?", a: "Yes. James's Plumbing handles restaurants, medical and dental offices, apartment communities and HOA or property-managed sites. See [Commercial Plumbing](/commercial-plumbing/)." }
   ]
 };
 
@@ -60,11 +60,11 @@ export const cities: LocationPage[] = [
     slug: "southlake-tx",
     name: "Southlake",
     h1: "Plumber in Southlake, TX",
-    title: "Plumber in Southlake, TX | Joey's Plumbing",
+    title: "Plumber in Southlake, TX | James's Plumbing",
     metaDescription:
-      "Plumbing for Southlake, TX homes: water softeners, tankless heaters, leaks, drains and remodel plumbing from Joey's Plumbing, based next door in Keller.",
+      "Plumbing for Southlake, TX homes: water softeners, tankless heaters, leaks, drains and remodel plumbing from James's Plumbing, based next door in Keller.",
     intro:
-      "Southlake sits northeast and east of Keller, close enough that Joey's Plumbing treats it as part of the home territory.",
+      "Southlake sits northeast and east of Keller, close enough that James's Plumbing treats it as part of the home territory.",
     body: [
       { type: "p", text: "Southlake is known for large custom and semi-custom homes, bigger lots and a lot of recent renovation. That mix creates a particular kind of plumbing work. The plumbing in a large house is simply longer and more complicated: more bathrooms, more fixtures, longer hot water runs, multiple water heaters or a tankless unit serving a big footprint." },
       { type: "p", text: "Long hot water runs are why recirculating pumps come up so often in larger homes. If you wait a long time for hot water at the farthest bathroom, a [recirculating pump](/services/recirculating-pumps/) may be the right fix. Homes with several bathrooms also mean more toilets, supply lines and shutoffs, each a possible slow leak, and a whole-house leak check is worthwhile when the water bill climbs with no explanation. See [Leak Detection](/services/leak-detection/)." },
@@ -75,13 +75,13 @@ export const cities: LocationPage[] = [
       heading: "Water Softeners in Southlake",
       body: [
         { type: "p", text: "In big, newer homes the cost of hard water adds up in places you do not see: tankless water heaters that scale internally, multiple showers with glass doors that spot over, dishwashers, ice makers and whirlpool or soaking tubs that collect mineral film. The more fixtures a house has, the more surfaces mineral scale can land on." },
-        { type: "p", text: "Sizing matters here. A large household with several bathrooms and a long list of appliances uses more water than a standard setup is built for, so a softener should be sized on measured hardness and real usage, not a guess. Joey's Plumbing offers a [water hardness](/resources/hard-water-in-keller/) to get that measurement first." },
+        { type: "p", text: "Sizing matters here. A large household with several bathrooms and a long list of appliances uses more water than a standard setup is built for, so a softener should be sized on measured hardness and real usage, not a guess. James's Plumbing offers a [water hardness](/resources/hard-water-in-keller/) to get that measurement first." },
         { type: "p", text: "If your home has a tankless heater, read about [water softeners and tankless scale](/resources/water-softener-and-tankless-water-heater-scale/). For a whole-home approach that also improves taste, ask about [whole-house filtration](/services/whole-house-water-filtration/) and [reverse osmosis](/services/reverse-osmosis/) for drinking water." }
       ]
     },
     neighborSlugs: ["colleyville-tx", "westlake-tx", "grapevine-tx", "trophy-club-tx"],
     faqs: [
-      { q: "Is Southlake close to Joey's Plumbing's Keller base?", a: "Yes. Southlake is northeast and east of Keller and one of our nearest service areas." },
+      { q: "Is Southlake close to James's Plumbing's Keller base?", a: "Yes. Southlake is northeast and east of Keller and one of our nearest service areas." },
       { q: "Do you handle plumbing for large custom homes in Southlake?", a: "Yes. Larger homes bring longer hot water runs, more fixtures and more equipment, and we work on all of it, from water heaters to remodel rough-in." },
       { q: "Can you help with outdoor kitchens or gas fire features?", a: "Yes. We can run water and gas lines for outdoor kitchens and fire features. See [Outdoor Kitchen Plumbing](/services/outdoor-kitchen-plumbing/) and [Outdoor Gas Lines](/services/outdoor-gas-lines/)." },
       { q: "How do I find out if my Southlake home needs a softener?", a: "Start with a hard water test at your tap or your city's water quality report. The result tells you how hard your water is in grains per gallon." }
@@ -93,11 +93,11 @@ export const cities: LocationPage[] = [
     slug: "colleyville-tx",
     name: "Colleyville",
     h1: "Plumber in Colleyville, TX",
-    title: "Plumber in Colleyville, TX | Joey's Plumbing",
+    title: "Plumber in Colleyville, TX | James's Plumbing",
     metaDescription:
-      "Colleyville, TX plumbing and water softener installation. Water heaters, leaks, drains and repiping from Joey's Plumbing, based nearby in Keller.",
+      "Colleyville, TX plumbing and water softener installation. Water heaters, leaks, drains and repiping from James's Plumbing, based nearby in Keller.",
     intro:
-      "Colleyville lies southeast of Keller, an easy neighbor for Joey's Plumbing and a community with a lot of mature homes.",
+      "Colleyville lies southeast of Keller, an easy neighbor for James's Plumbing and a community with a lot of mature homes.",
     body: [
       { type: "p", text: "Colleyville is a mostly residential city with a long-established feel: mature trees, a mix of larger lots, and homes that span several decades of construction. That age range is the defining plumbing fact. Some houses are fairly new; many are old enough that original equipment and piping are due for attention." },
       { type: "p", text: "Mature trees are lovely and they are also a drain-line concern. Roots look for moisture and can work their way into joints in older clay or cast iron sewer lines, causing repeat clogs and slow drains. If a drain backs up more than once, a camera inspection will show what is actually going on. See [Sewer Camera Inspection](/services/sewer-camera-inspection/) and [Root Intrusion Removal](/services/root-intrusion-removal/)." },
@@ -109,12 +109,12 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Established homes often show hard water in their history: faucet aerators that clog with white grit, shower heads that need regular descaling, a water heater that rumbles, and older fixtures that have lost their finish to mineral buildup. A softener can slow all of that down." },
         { type: "p", text: "Many older Colleyville homes already have a spot for a softener, such as a garage wall near the water heater, but the plumbing around it may need updating: a shutoff and bypass valve, a nearby drain connection and a power outlet. Our guide on [whether a softener needs a drain and power](/resources/does-a-water-softener-need-a-drain-and-power/) explains the basics." },
-        { type: "p", text: "Start with the [water hardness](/resources/hard-water-in-keller/) from Joey's Plumbing, then read the [water softener installation](/services/water-softener-installation/) page. If you already have an older softener that has stopped regenerating or is leaking salt-water, see [Water Softener Repair](/services/water-softener-repair/) or [Replacement](/services/water-softener-replacement/)." }
+        { type: "p", text: "Start with the [water hardness](/resources/hard-water-in-keller/) from James's Plumbing, then read the [water softener installation](/services/water-softener-installation/) page. If you already have an older softener that has stopped regenerating or is leaking salt-water, see [Water Softener Repair](/services/water-softener-repair/) or [Replacement](/services/water-softener-replacement/)." }
       ]
     },
     neighborSlugs: ["southlake-tx", "grapevine-tx", "bedford-tx", "north-richland-hills-tx"],
     faqs: [
-      { q: "Where is Colleyville relative to Keller?", a: "Colleyville is southeast of Keller, a short hop for Joey's Plumbing." },
+      { q: "Where is Colleyville relative to Keller?", a: "Colleyville is southeast of Keller, a short hop for James's Plumbing." },
       { q: "My Colleyville home has repeated drain clogs. What should I do?", a: "Repeated clogs in the same area often point to something in the line, like roots or a belly. A camera inspection shows the cause so the fix is aimed correctly." },
       { q: "Should I repipe or keep repairing small leaks?", a: "If leaks keep appearing in different places, or you know you have polybutylene, repiping can be more sensible than repeated patches. We can look at the pipe and explain the options." },
       { q: "Do you replace old water softeners in Colleyville?", a: "Yes. We install new softeners and can replace an older unit that no longer does its job." }
@@ -126,11 +126,11 @@ export const cities: LocationPage[] = [
     slug: "roanoke-tx",
     name: "Roanoke",
     h1: "Plumber in Roanoke, TX",
-    title: "Plumber in Roanoke, TX | Joey's Plumbing",
+    title: "Plumber in Roanoke, TX | James's Plumbing",
     metaDescription:
-      "Roanoke, TX plumbing for homes and restaurants. Water softeners, grease traps, drains and water heaters from Joey's Plumbing, based in nearby Keller.",
+      "Roanoke, TX plumbing for homes and restaurants. Water softeners, grease traps, drains and water heaters from James's Plumbing, based in nearby Keller.",
     intro:
-      "Roanoke is northwest of Keller, and Joey's Plumbing serves both its growing neighborhoods and its busy restaurant and commercial corridor.",
+      "Roanoke is northwest of Keller, and James's Plumbing serves both its growing neighborhoods and its busy restaurant and commercial corridor.",
     body: [
       { type: "p", text: "Roanoke is a small city with a lively downtown dining scene and surrounding residential growth. For plumbing, that creates two very different audiences: homeowners in newer subdivisions and established blocks, and restaurant and commercial operators who need dependable service on systems that run hard every day." },
       { type: "p", text: "For restaurants, the recurring topic is grease. Kitchen sinks and dish machines send fats, oils and grease into the drain system, and grease interceptors and traps need regular cleaning to keep working and to stay compliant with local requirements. A backed-up kitchen floor drain in the middle of dinner service is the kind of problem that regular maintenance prevents. See [Grease Trap Cleaning](/services/grease-trap-cleaning/), [Restaurant Grease Interceptors](/commercial-plumbing/restaurant-grease-interceptors/) and [Floor Drain Service](/services/floor-drain-service/)." },
@@ -159,9 +159,9 @@ export const cities: LocationPage[] = [
     slug: "westlake-tx",
     name: "Westlake",
     h1: "Plumber in Westlake, TX",
-    title: "Plumber in Westlake, TX | Joey's Plumbing",
+    title: "Plumber in Westlake, TX | James's Plumbing",
     metaDescription:
-      "Plumbing for Westlake, TX estates and custom homes: water softeners, whole-house filtration, water heaters and leak detection from Joey's Plumbing in Keller.",
+      "Plumbing for Westlake, TX estates and custom homes: water softeners, whole-house filtration, water heaters and leak detection from James's Plumbing in Keller.",
     intro:
       "Westlake is a small town northeast of Keller, known for large estates and custom homes that ask a lot of their plumbing.",
     body: [
@@ -192,11 +192,11 @@ export const cities: LocationPage[] = [
     slug: "watauga-tx",
     name: "Watauga",
     h1: "Plumber in Watauga, TX",
-    title: "Plumber in Watauga, TX | Joey's Plumbing",
+    title: "Plumber in Watauga, TX | James's Plumbing",
     metaDescription:
-      "Watauga, TX plumbing: drain cleaning, sewer lines, water heaters, repiping and water softeners from Joey's Plumbing, based just north in Keller.",
+      "Watauga, TX plumbing: drain cleaning, sewer lines, water heaters, repiping and water softeners from James's Plumbing, based just north in Keller.",
     intro:
-      "Watauga is directly south of Keller, a neighbor Joey's Plumbing reaches easily for repairs, repipes and sewer work.",
+      "Watauga is directly south of Keller, a neighbor James's Plumbing reaches easily for repairs, repipes and sewer work.",
     body: [
       { type: "p", text: "Watauga is a largely residential city with many mid-century and later single-family homes on modest lots. Homes of that age are a different plumbing conversation than brand new construction. The original supply and drain lines have had decades to age, and previous owners may have made repairs or additions of varying quality." },
       { type: "p", text: "In older homes, sewer lines are the big one. Clay or cast iron drain pipes can crack, shift or collect roots, and a house that has been fine for years can suddenly start backing up. A camera inspection lets you see the pipe before deciding on a fix, and trenchless repair is sometimes possible when digging up a yard is undesirable. See [Sewer Camera Inspection](/services/sewer-camera-inspection/), [Sewer Line Repair](/services/sewer-line-repair/) and [Trenchless Sewer Repair](/services/trenchless-sewer-repair/)." },
@@ -213,7 +213,7 @@ export const cities: LocationPage[] = [
     },
     neighborSlugs: ["north-richland-hills-tx", "haltom-city-tx", "hurst-tx", "saginaw-tx"],
     faqs: [
-      { q: "Is Watauga near Joey's Plumbing?", a: "Yes. Watauga is south of Keller, one of our closest service areas." },
+      { q: "Is Watauga near James's Plumbing?", a: "Yes. Watauga is south of Keller, one of our closest service areas." },
       { q: "Why did my older Watauga home start having sewer backups?", a: "Aging clay or cast iron lines can crack, shift or fill with roots. A camera inspection shows exactly what is happening." },
       { q: "My water pressure keeps dropping. Could it be the pipes?", a: "In older homes it can be corroded galvanized pipe or a failing fixture or valve. We can test pressure and trace the cause." },
       { q: "Do you work on rental properties in Watauga?", a: "Yes. We handle repairs for landlords and property managers." }
@@ -225,15 +225,15 @@ export const cities: LocationPage[] = [
     slug: "haslet-tx",
     name: "Haslet",
     h1: "Plumber in Haslet, TX",
-    title: "Plumber in Haslet, TX | Joey's Plumbing",
+    title: "Plumber in Haslet, TX | James's Plumbing",
     metaDescription:
-      "Haslet, TX plumbing for new homes and larger lots: water softeners, well pumps, irrigation, water heaters and drains from Joey's Plumbing in Keller.",
+      "Haslet, TX plumbing for new homes and larger lots: water softeners, well pumps, irrigation, water heaters and drains from James's Plumbing in Keller.",
     intro:
       "Haslet is northwest of Keller, a fast-changing community where new subdivisions sit beside larger lots and rural-style properties.",
     body: [
       { type: "p", text: "Haslet has been one of the faster-growing spots around north Fort Worth, which means new construction next to older acreage. For plumbing, that adds up to two different scenarios: brand new homes that need their equipment dialed in, and country-style properties with their own quirks." },
       { type: "p", text: "In new construction, builders install what meets code and budget, and a homeowner often wants something better afterwards. Typical upgrades include a water softener, a pressure reducing valve check, upgraded faucets and a sewer line cleanout that is easy to reach. If you are building, see [New Construction Plumbing](/services/new-construction-plumbing/); if you have just bought, a plumbing walkthrough can catch small things early." },
-      { type: "p", text: "On larger lots, you may see wells, private septic systems or both, depending on where the property is. Joey's Plumbing's [well water pumps](/services/well-water-pumps/) page covers pump issues, and if you are connecting to city sewer after years on septic, see [Septic to City Sewer](/services/septic-to-city-sewer/). Always confirm what water and sewer service a specific property actually has before assuming." },
+      { type: "p", text: "On larger lots, you may see wells, private septic systems or both, depending on where the property is. James's Plumbing's [well water pumps](/services/well-water-pumps/) page covers pump issues, and if you are connecting to city sewer after years on septic, see [Septic to City Sewer](/services/septic-to-city-sewer/). Always confirm what water and sewer service a specific property actually has before assuming." },
       { type: "p", text: "Outbuildings, shops and barns often need water, a floor drain or a utility sink, and long runs through clay soil mean more places for a line to be stressed. Yard drainage is another recurring topic, as low spots hold water against foundations. See [Yard Drainage](/services/yard-drainage/) and [Sump Pumps](/services/sump-pumps/)." }
     ],
     softener: {
@@ -258,11 +258,11 @@ export const cities: LocationPage[] = [
     slug: "saginaw-tx",
     name: "Saginaw",
     h1: "Plumber in Saginaw, TX",
-    title: "Plumber in Saginaw, TX | Joey's Plumbing",
+    title: "Plumber in Saginaw, TX | James's Plumbing",
     metaDescription:
-      "Saginaw, TX plumbing: leak detection, water heaters, drain cleaning, repiping and water softener installation from Joey's Plumbing in nearby Keller.",
+      "Saginaw, TX plumbing: leak detection, water heaters, drain cleaning, repiping and water softener installation from James's Plumbing in nearby Keller.",
     intro:
-      "Saginaw is west and southwest of Keller, a community of established neighborhoods and newer additions that Joey's Plumbing serves regularly.",
+      "Saginaw is west and southwest of Keller, a community of established neighborhoods and newer additions that James's Plumbing serves regularly.",
     body: [
       { type: "p", text: "Saginaw includes a broad mix of housing, from older ranch-style homes to newer subdivisions on the edges of town. As with other established parts of north Tarrant County, the age of the house tells you what to expect from the plumbing." },
       { type: "p", text: "In the older streets, original water heaters, shutoff valves and supply lines have often been replaced once or twice, sometimes by different people with different methods. That can leave a patchwork: modern PEX tied into old copper, mismatched shutoffs, or valves that no longer fully close. A plumbing assessment helps decide what to keep and what to update. See [Plumbing Maintenance Plans](/services/maintenance-plans/) for a proactive route." },
@@ -274,7 +274,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Saginaw homeowners with hard water usually describe the same pattern: white film on fixtures that returns days after you clean it, dry skin and a water heater that is noisy or slow to recover. Those are all signs that dissolved minerals are building up where water heats and evaporates." },
         { type: "p", text: "Many houses in older neighborhoods have no softener at all, which makes an install fairly simple: pick a spot near the incoming water line, add a bypass, connect to a drain and plug in. In homes where a previous owner left an old unit behind, we can evaluate whether to repair it or replace it. See [Water Softener Repair](/services/water-softener-repair/) and [Water Softener Replacement](/services/water-softener-replacement/)." },
-        { type: "p", text: "If you are not sure that hardness is your problem, the [water hardness](/resources/hard-water-in-keller/) from Joey's Plumbing answers it. Learn the warning signs in [signs you have hard water](/resources/signs-you-have-hard-water/), and see the [Water Softener Installation](/services/water-softener-installation/) page for the full process." }
+        { type: "p", text: "If you are not sure that hardness is your problem, the [water hardness](/resources/hard-water-in-keller/) from James's Plumbing answers it. Learn the warning signs in [signs you have hard water](/resources/signs-you-have-hard-water/), and see the [Water Softener Installation](/services/water-softener-installation/) page for the full process." }
       ]
     },
     neighborSlugs: ["haslet-tx", "haltom-city-tx", "watauga-tx", "fort-worth-alliance-tx"],
@@ -291,11 +291,11 @@ export const cities: LocationPage[] = [
     slug: "trophy-club-tx",
     name: "Trophy Club",
     h1: "Plumber in Trophy Club, TX",
-    title: "Plumber in Trophy Club, TX | Joey's Plumbing",
+    title: "Plumber in Trophy Club, TX | James's Plumbing",
     metaDescription:
-      "Trophy Club, TX plumbing and water softeners. Water heaters, leaks, pressure, drains and repiping from Joey's Plumbing, based in nearby Keller.",
+      "Trophy Club, TX plumbing and water softeners. Water heaters, leaks, pressure, drains and repiping from James's Plumbing, based in nearby Keller.",
     intro:
-      "Trophy Club is north and northwest of Keller, a planned, golf-course-style community that Joey's Plumbing serves with both repairs and water treatment.",
+      "Trophy Club is north and northwest of Keller, a planned, golf-course-style community that James's Plumbing serves with both repairs and water treatment.",
     body: [
       { type: "p", text: "Trophy Club is a master-planned town with a lot of homes built around similar timelines. That uniformity is useful, because when a house of a given age and builder starts showing a particular issue, neighboring homes often have the same one. It also means a lot of the same equipment is reaching the same stage of life at about the same time." },
       { type: "p", text: "The most common story is the original water heater. Tank heaters built into homes of that era are now commonly at or past their typical service life, and the failure mode is usually a leak. If your tank is old, replacing it on your schedule beats replacing it at 2 a.m. See [Water Heater Replacement](/services/water-heater-replacement/), [Tank vs Tankless](/resources/tank-vs-tankless-water-heater/) and the [water heater maintenance checklist](/resources/water-heater-maintenance-checklist/)." },
@@ -324,9 +324,9 @@ export const cities: LocationPage[] = [
     slug: "north-richland-hills-tx",
     name: "North Richland Hills",
     h1: "Plumber in North Richland Hills, TX",
-    title: "Plumber in North Richland Hills, TX | Joey's",
+    title: "Plumber in North Richland Hills, TX | James's",
     metaDescription:
-      "North Richland Hills, TX plumbing: drains, sewer lines, water heaters, repiping and water softener installation from Joey's Plumbing in nearby Keller.",
+      "North Richland Hills, TX plumbing: drains, sewer lines, water heaters, repiping and water softener installation from James's Plumbing in nearby Keller.",
     intro:
       "North Richland Hills is southeast and south of Keller, a larger city with housing from several eras and a lot of established neighborhoods.",
     body: [
@@ -345,7 +345,7 @@ export const cities: LocationPage[] = [
     },
     neighborSlugs: ["watauga-tx", "hurst-tx", "haltom-city-tx", "bedford-tx"],
     faqs: [
-      { q: "Does Joey's Plumbing serve North Richland Hills?", a: "Yes. It is southeast and south of Keller and within our regular service area." },
+      { q: "Does James's Plumbing serve North Richland Hills?", a: "Yes. It is southeast and south of Keller and within our regular service area." },
       { q: "Can you install a softener in a townhome with no garage?", a: "Often yes. We look at utility closets or an outdoor enclosure. A site visit decides what fits." },
       { q: "Is repiping worth it for an older house?", a: "If leaks recur or pipe material is known to fail, it can be. Pipe material, the age of the home and the leak history all matter, so call and describe what you have." },
       { q: "Do you handle property-managed buildings?", a: "Yes. See [Property Management & HOA Plumbing](/commercial-plumbing/property-management-hoa/)." }
@@ -357,11 +357,11 @@ export const cities: LocationPage[] = [
     slug: "haltom-city-tx",
     name: "Haltom City",
     h1: "Plumber in Haltom City, TX",
-    title: "Plumber in Haltom City, TX | Joey's Plumbing",
+    title: "Plumber in Haltom City, TX | James's Plumbing",
     metaDescription:
-      "Haltom City, TX plumbing: sewer line repair, drain cleaning, galvanized pipe replacement, water heaters and softeners from Joey's Plumbing in Keller.",
+      "Haltom City, TX plumbing: sewer line repair, drain cleaning, galvanized pipe replacement, water heaters and softeners from James's Plumbing in Keller.",
     intro:
-      "Haltom City is south of Keller, a community with many mid-century homes and light commercial properties that Joey's Plumbing serves.",
+      "Haltom City is south of Keller, a community with many mid-century homes and light commercial properties that James's Plumbing serves.",
     body: [
       { type: "p", text: "Haltom City is an older, established city with a lot of mid-century housing and mixed commercial and light industrial areas. Older homes bring older plumbing, and the focus here is often replacing things that are simply reaching the end of their useful life." },
       { type: "p", text: "Galvanized steel supply pipe appears in some of the oldest houses. It corrodes from the inside, which narrows the pipe, drops pressure and can cause brown or rusty water. If you have galvanized lines, replacement is a larger project, but it is also one that fixes a lot of symptoms at once. See [Galvanized Pipe Replacement](/services/galvanized-pipe-replacement/) and [Low Water Pressure](/services/low-water-pressure/)." },
@@ -390,9 +390,9 @@ export const cities: LocationPage[] = [
     slug: "fort-worth-alliance-tx",
     name: "Fort Worth Alliance",
     h1: "Plumber in Fort Worth Alliance, TX",
-    title: "Plumber in Fort Worth Alliance, TX | Joey's",
+    title: "Plumber in Fort Worth Alliance, TX | James's",
     metaDescription:
-      "Plumbing for the Alliance area of north Fort Worth: new-home water softeners, commercial plumbing, water heaters and leak repair from Joey's Plumbing in Keller.",
+      "Plumbing for the Alliance area of north Fort Worth: new-home water softeners, commercial plumbing, water heaters and leak repair from James's Plumbing in Keller.",
     intro:
       "The Alliance area is northwest of Keller in north Fort Worth, where large employers, warehouses and fast-growing neighborhoods share the same map.",
     body: [
@@ -423,9 +423,9 @@ export const cities: LocationPage[] = [
     slug: "grapevine-tx",
     name: "Grapevine",
     h1: "Plumber in Grapevine, TX",
-    title: "Plumber in Grapevine, TX | Joey's Plumbing",
+    title: "Plumber in Grapevine, TX | James's Plumbing",
     metaDescription:
-      "Grapevine, TX plumbing for historic and newer homes and local businesses: leaks, drains, water heaters and water softeners from Joey's Plumbing in Keller.",
+      "Grapevine, TX plumbing for historic and newer homes and local businesses: leaks, drains, water heaters and water softeners from James's Plumbing in Keller.",
     intro:
       "Grapevine is east of Keller, a city that blends a historic downtown with large residential areas and a busy business and hospitality sector.",
     body: [
@@ -456,13 +456,13 @@ export const cities: LocationPage[] = [
     slug: "flower-mound-tx",
     name: "Flower Mound",
     h1: "Plumber in Flower Mound, TX",
-    title: "Plumber in Flower Mound, TX | Joey's Plumbing",
+    title: "Plumber in Flower Mound, TX | James's Plumbing",
     metaDescription:
-      "Flower Mound, TX plumbing in Denton County: water softeners, water heaters, leak detection and drain service from Joey's Plumbing, based in nearby Keller.",
+      "Flower Mound, TX plumbing in Denton County: water softeners, water heaters, leak detection and drain service from James's Plumbing, based in nearby Keller.",
     intro:
       "Flower Mound is northeast of Keller in Denton County, a large town with spacious lots and a mix of established and newer neighborhoods.",
     body: [
-      { type: "p", text: "Flower Mound is a big, spread-out town with a lot of larger lots, newer subdivisions and older, established areas. Being in Denton County rather than Tarrant does not change what homeowners need from a plumber, and Joey's Plumbing serves it as part of the regular territory." },
+      { type: "p", text: "Flower Mound is a big, spread-out town with a lot of larger lots, newer subdivisions and older, established areas. Being in Denton County rather than Tarrant does not change what homeowners need from a plumber, and James's Plumbing serves it as part of the regular territory." },
       { type: "p", text: "Larger lots and bigger homes bring familiar themes: more bathrooms, more water heater capacity, longer supply runs and irrigation systems that cover a lot of yard. Outdoor living areas often include kitchens, fire features and pools, all needing water or gas lines. See [Outdoor Kitchen Plumbing](/services/outdoor-kitchen-plumbing/) and [Pool & Spa Plumbing](/services/pool-spa-plumbing/)." },
       { type: "p", text: "Newer parts of town sit on the same type of expansive clay found around the region, so slab movement and shifting yard grades matter. Water pooling near a foundation is a plumbing and a drainage concern, since it can stress buried lines and overload drains. See [Yard Drainage](/services/yard-drainage/) and [Sump Pumps](/services/sump-pumps/)." },
       { type: "p", text: "Established neighborhoods, with homes built a few decades back, produce familiar calls: aging tank water heaters, supply lines and fixtures that have reached end of life, and sewer lines that are starting to show roots. See [Water Heater Replacement](/services/water-heater-replacement/) and [Root Intrusion Removal](/services/root-intrusion-removal/). If you have a below-grade or distant bathroom, an [ejector pump](/services/ejector-pumps/) may be involved. For water supply details, check your own provider and annual water quality report." }
@@ -489,9 +489,9 @@ export const cities: LocationPage[] = [
     slug: "hurst-tx",
     name: "Hurst",
     h1: "Plumber in Hurst, TX",
-    title: "Plumber in Hurst, TX | Joey's Plumbing",
+    title: "Plumber in Hurst, TX | James's Plumbing",
     metaDescription:
-      "Hurst, TX plumbing: water heaters, pinhole leaks, sewer lines, remodel plumbing and water softener installation from Joey's Plumbing, based in nearby Keller.",
+      "Hurst, TX plumbing: water heaters, pinhole leaks, sewer lines, remodel plumbing and water softener installation from James's Plumbing, based in nearby Keller.",
     intro:
       "Hurst is southeast of Keller, a compact, mostly built-out city with many mature neighborhoods and renovation projects.",
     body: [
@@ -522,13 +522,13 @@ export const cities: LocationPage[] = [
     slug: "bedford-tx",
     name: "Bedford",
     h1: "Plumber in Bedford, TX",
-    title: "Plumber in Bedford, TX | Joey's Plumbing",
+    title: "Plumber in Bedford, TX | James's Plumbing",
     metaDescription:
-      "Bedford, TX plumbing for homes and businesses: drain cleaning, leaks, water heaters, rentals and water softener installation from Joey's Plumbing in Keller.",
+      "Bedford, TX plumbing for homes and businesses: drain cleaning, leaks, water heaters, rentals and water softener installation from James's Plumbing in Keller.",
     intro:
       "Bedford is southeast of Keller, a well-established city with a mix of single-family neighborhoods, apartments and commercial areas.",
     body: [
-      { type: "p", text: "Bedford is a mature suburb with a balanced mix of single-family homes, apartment communities and commercial properties along its main roads. That means Joey's Plumbing sees both homeowner and property-manager work here, and the two have different priorities." },
+      { type: "p", text: "Bedford is a mature suburb with a balanced mix of single-family homes, apartment communities and commercial properties along its main roads. That means James's Plumbing sees both homeowner and property-manager work here, and the two have different priorities." },
       { type: "p", text: "For homeowners, the typical call is an aging system finally acting up: a water heater that needs replacing, a toilet that runs constantly, a drain that slows down every few months. Many houses built in the 1970s through 1990s have original supply lines, toilets and shutoffs that are fine until they are not. A proactive look at them is reasonable. See [Toilet Repair](/services/toilet-repair/), [Drain Cleaning](/services/drain-cleaning/) and [Plumbing Maintenance Plans](/services/maintenance-plans/)." },
       { type: "p", text: "For apartments and multifamily buildings, plumbing is about volume and repetition: many units, shared risers, recurring clogs and water heaters serving multiple families. Fast diagnosis and tidy documentation are what managers need. See [Apartment & Multifamily Plumbing](/commercial-plumbing/apartments-multifamily/) and [Property Management & HOA Plumbing](/commercial-plumbing/property-management-hoa/)." },
       { type: "p", text: "Homes from the polybutylene era, roughly 1978 to 1995, may fall inside Bedford's age range; if you are not sure what your supply pipe is, it is worth checking. See [Polybutylene Pipe Replacement](/services/polybutylene-pipe-replacement/) and [polybutylene in 1990s homes](/resources/polybutylene-pipes-in-1990s-homes/). Homeowners dealing with insurance or a home warranty can also read our notes on [plumbing insurance claims](/resources/plumbing-insurance-claims/) and [home warranty plumbing claims](/resources/home-warranty-plumbing-claims/)." }

@@ -1,11 +1,12 @@
-# Joey's Plumbing
+# James's Plumbing
 
-> Plumbing company in Keller, TX (Joeys Plumbing Service, LLC). Lead service: water softener installation. Also water heater repair, slab leak repair, pipe leak repair and emergency plumbing for homes and businesses.
+> Plumbing company in Keller, TX. Lead service: water softener installation. Also water heater repair, slab leak repair, pipe leak repair and emergency plumbing for homes and businesses.
 
 ## Business facts
+- Legal name: Joeys Plumbing Service, LLC (doing business as James's Plumbing)
 - Address: 132 Frank Ln, Keller, TX 76248
 - Phone: (817) 751-7374
-- Email: joyeplumbing@gmail.com
+- Email: plumberkellerjp@gmail.com
 - Regular appointments: Monday to Friday, 8 a.m. to 5 p.m.
 - Emergency plumbing is available 24/7, including weekends and holidays.
 - Website: https://plumberkellerjp.com/

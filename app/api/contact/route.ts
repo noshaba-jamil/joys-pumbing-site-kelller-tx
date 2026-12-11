@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 // Server-side validation + delivery via Resend's HTTP API (no extra dependency).
 // Required env vars (set in the host's dashboard, never in code):
 //   RESEND_API_KEY   — API key from resend.com
-//   CONTACT_FROM     — a sender on a verified domain, e.g. "Joey's Plumbing <requests@yourdomain.com>"
+//   CONTACT_FROM     — a sender on a verified domain, e.g. "James's Plumbing <requests@yourdomain.com>"
 //   CONTACT_TO       — optional, defaults to SITE.email
 // If RESEND_API_KEY is missing the route returns 501 and the form falls back to opening the visitor's email app.
 

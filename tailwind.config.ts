@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 
-// Joey's Plumbing palette — Forest Green + Fresh Green + Vibrant Orange (see DESIGN-HANDOFF).
+// James's Plumbing palette — Forest Green + Fresh Green + Vibrant Orange (see DESIGN-HANDOFF).
 // Token NAMES are unchanged from the original build so every component keeps working.
 const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],

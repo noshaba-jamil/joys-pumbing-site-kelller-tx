@@ -30,7 +30,7 @@ Per city: words, share of text found on another city page
 ## Exact duplicate paragraphs/answers across URLs: 3
 x3 "Our phone line is answered 24 hours a day, 7 days a week. Call (817) 775-5639 and describe..." /services/water-heater-repair/, /services/slab-leak-repair/, /services/pipe-leak-repair/
 x2 "It depends on your policy and the cause of the leak. Check your policy or ask your insurer..." /services/slab-leak-repair/, /services/pipe-leak-repair/
-x2 "Call Joey's Plumbing at (817) 775-5639 or request service and describe what you're seeing...." /services/repiping/, /services/faucet-repair-installation/
+x2 "Call James's Plumbing at (817) 775-5639 or request service and describe what you're seeing...." /services/repiping/, /services/faucet-repair-installation/
 
 ## Duplicate title: 0
 

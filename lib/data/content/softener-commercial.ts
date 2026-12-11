@@ -9,14 +9,14 @@ const softenerPages_RAW: ServicePage[] = [
     navLabel: "Water Softener Installation",
     title: "Water Softener Installation in Keller, TX",
     metaDescription:
-      "Water softener installation in Keller, TX for homes with hard water. Sizing, bypass, drain and power done right, with a written estimate. Call Joey's Plumbing.",
+      "Water softener installation in Keller, TX for homes with hard water. Sizing, bypass, drain and power done right, with a written estimate. Call James's Plumbing.",
     h1: "Water Softener Installation in Keller, TX",
     intro:
-      "Hard water leaves scale on fixtures, shortens the life of water heaters and dries out skin and hair. Joey's Plumbing sizes, plumbs and installs water softeners for Keller homes, starting with your water hardness and household size.",
+      "Hard water leaves scale on fixtures, shortens the life of water heaters and dries out skin and hair. James's Plumbing sizes, plumbs and installs water softeners for Keller homes, starting with your water hardness and household size.",
     body: [
       {
         type: "p",
-        text: "If you live in Keller or anywhere nearby in North Texas, there is a good chance you have already noticed what hard water does. White crust builds up around faucets and showerheads, glass shower doors never quite look clean, and soap seems to take twice as much effort to rinse away. A properly sized, professionally installed water softener is the most direct fix, and installation is the core of what Joey's Plumbing does.",
+        text: "If you live in Keller or anywhere nearby in North Texas, there is a good chance you have already noticed what hard water does. White crust builds up around faucets and showerheads, glass shower doors never quite look clean, and soap seems to take twice as much effort to rinse away. A properly sized, professionally installed water softener is the most direct fix, and installation is the core of what James's Plumbing does.",
       },
       {
         type: "p",
@@ -256,7 +256,7 @@ const softenerPages_RAW: ServicePage[] = [
     navLabel: "Water Softener Repair",
     title: "Water Softener Repair in Keller, TX",
     metaDescription:
-      "Water softener not working? Joey's Plumbing diagnoses and repairs salt-based softeners in Keller, TX: salt bridges, bad valves, resin problems and leaks. Call today.",
+      "Water softener not working? James's Plumbing diagnoses and repairs salt-based softeners in Keller, TX: salt bridges, bad valves, resin problems and leaks. Call today.",
     h1: "Water Softener Repair in Keller, TX",
     intro:
       "Scale is back, the water feels hard again or the unit is leaking onto the garage floor. We find out what failed and tell you plainly whether it is worth fixing.",
@@ -353,7 +353,7 @@ const softenerPages_RAW: ServicePage[] = [
     navLabel: "Water Softener Replacement",
     title: "Water Softener Replacement in Keller, TX",
     metaDescription:
-      "Time to replace an old water softener in Keller, TX? Joey's Plumbing removes the old unit, right-sizes a new one and installs it. Call for an estimate.",
+      "Time to replace an old water softener in Keller, TX? James's Plumbing removes the old unit, right-sizes a new one and installs it. Call for an estimate.",
     h1: "Water Softener Replacement in Keller, TX",
     intro:
       "An old, undersized or failing softener costs you in salt, water and scale. We help you decide when to replace it and install the right unit in its place.",
@@ -526,7 +526,7 @@ const softenerPages_RAW: ServicePage[] = [
     navLabel: "Whole-House Water Filtration",
     title: "Whole-House Water Filtration in Keller, TX",
     metaDescription:
-      "Whole-house water filtration in Keller, TX for chlorine taste, sediment and odor at every tap. Joey's Plumbing installs systems that pair with a softener.",
+      "Whole-house water filtration in Keller, TX for chlorine taste, sediment and odor at every tap. James's Plumbing installs systems that pair with a softener.",
     h1: "Whole-House Water Filtration in Keller, TX",
     intro:
       "A whole-house filter treats water at the point it enters your home, so every faucet, shower and appliance gets cleaner-tasting, better-smelling water.",
@@ -692,10 +692,10 @@ export const commercialHub: ServicePage = {
   navLabel: "Commercial Plumbing",
   title: "Commercial Plumbing in Keller, TX",
   metaDescription:
-    "Commercial plumbing in Keller and the DFW area: restaurants, medical offices, apartments, HOAs and retail. Joey's Plumbing keeps your business running.",
+    "Commercial plumbing in Keller and the DFW area: restaurants, medical offices, apartments, HOAs and retail. James's Plumbing keeps your business running.",
   h1: "Commercial Plumbing in Keller, TX and the DFW Area",
   intro:
-    "Restaurants, offices, apartment communities and HOAs need plumbing that works every day. Joey's Plumbing handles commercial service, repair and installation across Keller and nearby cities.",
+    "Restaurants, offices, apartment communities and HOAs need plumbing that works every day. James's Plumbing handles commercial service, repair and installation across Keller and nearby cities.",
   body: [
     {
       type: "p",
@@ -735,7 +735,7 @@ export const commercialHub: ServicePage = {
   faqs: [
     {
       q: "Do you work on both residential and commercial properties?",
-      a: "Yes. Joey's Plumbing serves homes and businesses in Keller and the surrounding DFW-area cities.",
+      a: "Yes. James's Plumbing serves homes and businesses in Keller and the surrounding DFW-area cities.",
     },
     {
       q: "Can you work with property managers and HOAs?",
@@ -835,7 +835,7 @@ export const commercialPages: ServicePage[] = [
     navLabel: "Property Management & HOA Plumbing",
     title: "Property Management & HOA Plumbing in Keller",
     metaDescription:
-      "Plumbing for property managers and HOAs in Keller, TX: common-area repairs, irrigation backflow, water heaters and shared lines. Call Joey's Plumbing.",
+      "Plumbing for property managers and HOAs in Keller, TX: common-area repairs, irrigation backflow, water heaters and shared lines. Call James's Plumbing.",
     h1: "Property Management and HOA Plumbing in Keller, TX",
     intro:
       "Property managers and HOA boards need a plumber who communicates clearly and can handle shared systems, not just single fixtures.",

@@ -3,7 +3,7 @@
 Rule applied: no fabricated reviews, ratings, licenses, credentials or business claims anywhere. This list is claims that appear on the site but are **not confirmed by evidence in the project**. Nothing here is a fake claim I invented; these need your yes or no before launch.
 Last code scan: Dec 3, 2026 (whole project: pages, components, footer, header, schema, metadata, images, llms.txt).
 
-> **Owner update (Dec 5, 2026):** the owner confirmed Joey's Plumbing offers ALL services listed on the site, so every service page is kept and the "unconfirmed service" items below are resolved. Google Business Profile and review-link fields were removed from `lib/site.ts`. Items about reviews, ratings, credentials, years, guarantees and prices remain off the site.
+> **Owner update (Dec 5, 2026):** the owner confirmed James's Plumbing offers ALL services listed on the site, so every service page is kept and the "unconfirmed service" items below are resolved. Google Business Profile and review-link fields were removed from `lib/site.ts`. Items about reviews, ratings, credentials, years, guarantees and prices remain off the site.
 
 ## Scan result
 | Area | Result |
@@ -30,8 +30,8 @@ The validator (`scripts/validate.mts`) now fails if any of these patterns return
 | 4 | Warranty | None published | Waiting for the warranty document |
 | 5 | Emergency scope and 24/7 | Emergency page, home, footer bar | Confirmed by you. Never worded as "open 24/7". |
 | 6 | Water-heater permit facts (City of Keller, 817-743-4110) | Water heater repair page | Public city info; verify the phone number and current rule. |
-| 7 | Email spelling joyeplumbing@gmail.com | Site, schema, llms.txt | Verify before launch |
-| 8 | Legal name "Joeys Plumbing Service, LLC" and ZIP+4 (site shows ZIP 76248 only) | Footer, terms, privacy | Verify registered spelling |
+| 7 | Email spelling plumberkellerjp@gmail.com | Site, schema, llms.txt | Verify before launch |
+| 8 | Legal name "James's Plumbing" and ZIP+4 (site shows ZIP 76248 only) | Footer, terms, privacy | Verify registered spelling |
 | 9 | Phone (817) 751-7374 | Whole site | Your latest instruction. Confirm it matches the Google Business Profile. |
 | 10 | Surrounding-city coverage (15 city pages) | /service-areas/ and city pages | Brief confirms Keller only. Pages stay, but service availability is not claimed. |
 | 11 | Contact form works end to end | Contact page (desktop only) | Untested |
@@ -48,7 +48,7 @@ You asked to keep every page that has a different search intent. They stay. Your
 | Separate leak detection | leak-detection, gas-leak-detection |
 | Bathroom plumbing | toilet, bidet, shower, tub pages (scope awaiting your confirmation) |
 | Other | backflow-testing, pool-spa-plumbing, ejector pumps, maintenance plans, inspections, commercial pages |
-Many of these pages describe how "we" do the work (for example, checking burners or pressure). Those process descriptions are general technical content, not verified Joey's Plumbing procedures.
+Many of these pages describe how "we" do the work (for example, checking burners or pressure). Those process descriptions are general technical content, not verified James's Plumbing procedures.
 
 ## Not done on purpose
 No review section, no rating, no license line, no team bios, no project photos of real work. Add them only when real material is supplied.

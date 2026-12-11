@@ -3,7 +3,7 @@
 
 export const SITE = {
   legalName: "Joeys Plumbing Service, LLC",
-  name: "Joey's Plumbing",
+  name: "James's Plumbing",
   // Confirmed production domain.
   domain: "plumberkellerjp.com",
   url: "https://plumberkellerjp.com",

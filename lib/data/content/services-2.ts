@@ -5,7 +5,7 @@ const p = (text: string): ContentBlock => ({ type: "p", text });
 const h2 = (text: string): ContentBlock => ({ type: "h2", text });
 const ul = (...items: string[]): ContentBlock => ({ type: "list", items });
 
-const CALL = "Call Joey's Plumbing at (817) 751-7374 and describe what you're seeing.";
+const CALL = "Call James's Plumbing at (817) 751-7374 and describe what you're seeing.";
 
 const servicesLeaksFixtures_RAW: ServicePage[] = [
   // ---------------- LEAKS & PIPES ----------------
@@ -15,7 +15,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Leak Detection",
     title: "Leak Detection in Keller, TX",
     metaDescription:
-      "Rising water bill or damp spot with no obvious source? Joey's Plumbing finds hidden leaks in Keller, TX homes before they become major damage.",
+      "Rising water bill or damp spot with no obvious source? James's Plumbing finds hidden leaks in Keller, TX homes before they become major damage.",
     h1: "Leak Detection in Keller, TX",
     intro: "Find the source of a hidden leak before it turns into rotted framing, damaged flooring or a runaway water bill.",
     body: [
@@ -61,7 +61,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Slab Leak Repair",
     title: "Slab Leak Repair in Keller, TX",
     metaDescription:
-      "Slab leak repair in Keller, TX. Joey's Plumbing offers spot repair, rerouting, tunneling and epoxy lining. Call (817) 751-7374.",
+      "Slab leak repair in Keller, TX. James's Plumbing offers spot repair, rerouting, tunneling and epoxy lining. Call (817) 751-7374.",
     h1: "Slab Leak Repair in Keller, TX",
     intro: "A leak in the lines under your concrete foundation needs accurate diagnosis and a clear plan, not guesswork.",
     body: [
@@ -78,7 +78,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
       h2("Why slab leaks happen here"),
       p("Expansive clay soil in North Texas swells and shrinks with moisture, which moves foundations slightly. That movement can rub a pipe against concrete or gravel, kink a line or stress a joint. Pinholes from corrosion in older copper, and high water pressure, can also wear a pipe from the inside."),
       h2("Your repair options"),
-      p("Once the leak is confirmed and located (see [leak detection](/services/leak-detection/)), Joey's Plumbing offers four slab leak repair methods:"),
+      p("Once the leak is confirmed and located (see [leak detection](/services/leak-detection/)), James's Plumbing offers four slab leak repair methods:"),
       ul(
         "**Spot repair:** repairing the damaged section of the line where the leak is.",
         "**Rerouting:** the damaged line is taken out of use, and a replacement route is installed. The route depends on the home's layout and the plumbing conditions. See [under-slab pipe rerouting](/services/under-slab-pipe-rerouting/).",
@@ -105,7 +105,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Under-Slab Pipe Rerouting",
     title: "Under-Slab Pipe Rerouting in Keller, TX",
     metaDescription:
-      "Rerouting water lines out of the slab avoids repeat foundation leaks. Joey's Plumbing explains when rerouting beats jackhammering in Keller, TX homes.",
+      "Rerouting water lines out of the slab avoids repeat foundation leaks. James's Plumbing explains when rerouting beats jackhammering in Keller, TX homes.",
     h1: "Under-Slab Pipe Rerouting in Keller, TX",
     intro: "Move failing water lines out from under the foundation and into walls or the attic, so the next leak is easy to reach.",
     body: [
@@ -141,7 +141,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Repiping",
     title: "Whole-House Repiping in Keller, TX",
     metaDescription:
-      "Repeated leaks, discolored water or failing pipe material? Joey's Plumbing explains whole-house repiping in Keller, TX and when it is worth it.",
+      "Repeated leaks, discolored water or failing pipe material? James's Plumbing explains whole-house repiping in Keller, TX and when it is worth it.",
     h1: "Whole-House Repiping in Keller, TX",
     intro: "Replace the water supply piping throughout your home when patching leaks no longer makes sense.",
     body: [
@@ -185,7 +185,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Polybutylene Pipe Replacement",
     title: "Polybutylene Pipe Replacement in Keller, TX",
     metaDescription:
-      "Does your Keller home have gray polybutylene pipe? Joey's Plumbing explains how to identify it and your options for replacing it before it fails.",
+      "Does your Keller home have gray polybutylene pipe? James's Plumbing explains how to identify it and your options for replacing it before it fails.",
     h1: "Polybutylene Pipe Replacement in Keller, TX",
     intro: "Polybutylene is a known problem pipe found in some homes from the late 1970s through the mid-1990s. Here is how to spot it and what to do.",
     body: [
@@ -220,7 +220,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Galvanized Pipe Replacement",
     title: "Galvanized Pipe Replacement in Keller, TX",
     metaDescription:
-      "Rusty water or weak pressure from old galvanized steel pipes? Joey's Plumbing replaces galvanized supply lines in Keller, TX homes.",
+      "Rusty water or weak pressure from old galvanized steel pipes? James's Plumbing replaces galvanized supply lines in Keller, TX homes.",
     h1: "Galvanized Pipe Replacement in Keller, TX",
     intro: "Old galvanized steel pipe corrodes from the inside out. If you see rusty water or falling pressure, replacement is worth considering.",
     body: [
@@ -257,7 +257,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Copper Pinhole Leak Repair",
     title: "Copper Pinhole Leak Repair in Keller, TX",
     metaDescription:
-      "Tiny leaks in copper pipes? Joey's Plumbing repairs copper pinhole leaks in Keller, TX and addresses causes like water quality and high pressure.",
+      "Tiny leaks in copper pipes? James's Plumbing repairs copper pinhole leaks in Keller, TX and addresses causes like water quality and high pressure.",
     h1: "Copper Pinhole Leak Repair in Keller, TX",
     intro: "Pinhole leaks in copper pipe are small, sneaky and often a sign that more of the system is wearing out.",
     body: [
@@ -297,7 +297,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Water Line Repair",
     title: "Water Line Repair in Keller, TX",
     metaDescription:
-      "Leaking or broken main water line between the meter and your house? Joey's Plumbing repairs and replaces water service lines in Keller, TX.",
+      "Leaking or broken main water line between the meter and your house? James's Plumbing repairs and replaces water service lines in Keller, TX.",
     h1: "Water Line Repair in Keller, TX",
     intro: "Repair or replace the underground line that brings water from the meter to your home.",
     body: [
@@ -338,7 +338,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Low Water Pressure",
     title: "Low Water Pressure Repair in Keller, TX",
     metaDescription:
-      "Weak showers or slow faucets? Joey's Plumbing diagnoses low water pressure in Keller, TX homes, from clogged aerators to corroded pipes and bad valves.",
+      "Weak showers or slow faucets? James's Plumbing diagnoses low water pressure in Keller, TX homes, from clogged aerators to corroded pipes and bad valves.",
     h1: "Low Water Pressure Repair in Keller, TX",
     intro: "Weak flow has a handful of common causes. Finding the right one is the quickest way to the right fix.",
     body: [
@@ -384,7 +384,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "High Water Pressure & PRV",
     title: "High Water Pressure & PRV Service in Keller, TX",
     metaDescription:
-      "Banging pipes, leaking fixtures or short appliance life? Joey's Plumbing tests water pressure and installs or replaces PRVs in Keller, TX homes.",
+      "Banging pipes, leaking fixtures or short appliance life? James's Plumbing tests water pressure and installs or replaces PRVs in Keller, TX homes.",
     h1: "High Water Pressure & PRV Service in Keller, TX",
     intro: "Too much pressure quietly wears out fixtures, appliances and pipes. A pressure reducing valve brings it back under control.",
     body: [
@@ -429,7 +429,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Water Hammer Fix",
     title: "Water Hammer Fix in Keller, TX",
     metaDescription:
-      "Pipes banging when a faucet or appliance shuts off? Joey's Plumbing fixes water hammer in Keller, TX with arrestors, pressure control and pipe securing.",
+      "Pipes banging when a faucet or appliance shuts off? James's Plumbing fixes water hammer in Keller, TX with arrestors, pressure control and pipe securing.",
     h1: "Water Hammer Fix in Keller, TX",
     intro: "That bang in the walls when a valve closes is a pressure surge, and it can damage pipes over time.",
     body: [
@@ -481,7 +481,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Toilet Repair",
     title: "Toilet Repair in Keller, TX",
     metaDescription:
-      "Running, clogged, leaking or weak-flushing toilet? Joey's Plumbing repairs toilets in Keller, TX and tells you honestly when replacement is smarter.",
+      "Running, clogged, leaking or weak-flushing toilet? James's Plumbing repairs toilets in Keller, TX and tells you honestly when replacement is smarter.",
     h1: "Toilet Repair in Keller, TX",
     intro: "Running, leaking, clogged or weak-flushing: most toilet problems come from a handful of worn parts.",
     body: [
@@ -528,7 +528,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Toilet Installation",
     title: "Toilet Installation in Keller, TX",
     metaDescription:
-      "Upgrading or replacing a toilet in Keller, TX? Joey's Plumbing installs toilets, checks flanges and shutoffs, and helps you choose the right fit.",
+      "Upgrading or replacing a toilet in Keller, TX? James's Plumbing installs toilets, checks flanges and shutoffs, and helps you choose the right fit.",
     h1: "Toilet Installation in Keller, TX",
     intro: "A properly set toilet should be level, leak-free and quiet. Details like the flange and shutoff matter as much as the toilet itself.",
     body: [
@@ -568,7 +568,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Bidet Installation",
     title: "Bidet Installation in Keller, TX",
     metaDescription:
-      "Add a bidet seat or attachment to your Keller, TX bathroom. Joey's Plumbing handles supply connections, shutoffs and any outlet needs for a clean install.",
+      "Add a bidet seat or attachment to your Keller, TX bathroom. James's Plumbing handles supply connections, shutoffs and any outlet needs for a clean install.",
     h1: "Bidet Installation in Keller, TX",
     intro: "From simple attachments to heated bidet seats, a bidet is a straightforward upgrade when the plumbing and power are planned.",
     body: [
@@ -603,7 +603,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Faucet Repair & Installation",
     title: "Faucet Repair & Installation in Keller, TX",
     metaDescription:
-      "Dripping, loose or low-flow faucet? Joey's Plumbing repairs and installs kitchen, bath and utility faucets in Keller, TX with proper shutoffs and connections.",
+      "Dripping, loose or low-flow faucet? James's Plumbing repairs and installs kitchen, bath and utility faucets in Keller, TX with proper shutoffs and connections.",
     h1: "Faucet Repair & Installation in Keller, TX",
     intro: "Fix the drip, or replace the faucet entirely, whichever makes more sense for the fixture and your budget.",
     body: [
@@ -648,7 +648,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Shower Valve & Showerhead",
     title: "Shower Valve & Showerhead Repair in Keller, TX",
     metaDescription:
-      "Shower won't mix right, drips or has weak spray? Joey's Plumbing repairs shower valves and installs showerheads in Keller, TX homes.",
+      "Shower won't mix right, drips or has weak spray? James's Plumbing repairs shower valves and installs showerheads in Keller, TX homes.",
     h1: "Shower Valve & Showerhead Repair in Keller, TX",
     intro: "Temperature swings, dripping spouts and weak spray usually trace back to the valve or the head.",
     body: [
@@ -684,7 +684,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Tub & Shower Installation",
     title: "Tub & Shower Installation in Keller, TX",
     metaDescription:
-      "Replacing a tub, shower pan or surround? Joey's Plumbing handles the plumbing for tub and shower installation in Keller, TX, from drains to valves.",
+      "Replacing a tub, shower pan or surround? James's Plumbing handles the plumbing for tub and shower installation in Keller, TX, from drains to valves.",
     h1: "Tub & Shower Installation in Keller, TX",
     intro: "A new tub or shower depends on the plumbing behind it: the drain, the valve and the rough-in.",
     body: [
@@ -721,7 +721,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Garbage Disposal",
     title: "Garbage Disposal Repair & Install in Keller, TX",
     metaDescription:
-      "Jammed, leaking or humming disposal? Joey's Plumbing repairs and installs garbage disposals in Keller, TX and tracks down related drain problems.",
+      "Jammed, leaking or humming disposal? James's Plumbing repairs and installs garbage disposals in Keller, TX and tracks down related drain problems.",
     h1: "Garbage Disposal Repair & Installation in Keller, TX",
     intro: "A disposal that hums, leaks or won't drain can often be fixed, but not always. We'll tell you which.",
     body: [
@@ -768,7 +768,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Washing Machine Hookup",
     title: "Washing Machine Hookup in Keller, TX",
     metaDescription:
-      "Installing or replacing a washer? Joey's Plumbing handles washing machine hookups in Keller, TX, including supply valves, drain boxes and hammer arrestors.",
+      "Installing or replacing a washer? James's Plumbing handles washing machine hookups in Keller, TX, including supply valves, drain boxes and hammer arrestors.",
     h1: "Washing Machine Hookup in Keller, TX",
     intro: "A good hookup uses sound valves, quality hoses and a properly vented drain, which keeps laundry-room floods away.",
     body: [
@@ -805,7 +805,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     navLabel: "Hose Bib Repair",
     title: "Hose Bib Repair in Keller, TX",
     metaDescription:
-      "Leaking or frozen outdoor spigot? Joey's Plumbing repairs and replaces hose bibs in Keller, TX, including frost-proof upgrades and vacuum breakers.",
+      "Leaking or frozen outdoor spigot? James's Plumbing repairs and replaces hose bibs in Keller, TX, including frost-proof upgrades and vacuum breakers.",
     h1: "Hose Bib Repair in Keller, TX",
     intro: "A leaking outdoor spigot wastes water, and a frozen one can crack and flood the wall behind it.",
     body: [

@@ -15,7 +15,7 @@ export const corePages: Record<string, PlainPage> = {
       },
       {
         type: "note",
-        text: "Every dollar figure on this page is a general market range for Texas and the DFW area, last reviewed December 2026. These are not quotes or fixed rates from Joey's Plumbing. A real price depends on your home, access, materials and permits, and is only known once the problem has been assessed.",
+        text: "Every dollar figure on this page is a general market range for Texas and the DFW area, last reviewed December 2026. These are not quotes or fixed rates from James's Plumbing. A real price depends on your home, access, materials and permits, and is only known once the problem has been assessed.",
       },
       { type: "h2", text: "How Plumbing Is Priced in North Texas" },
       {
@@ -191,13 +191,13 @@ export const corePages: Record<string, PlainPage> = {
       },
       {
         type: "p",
-        text: "Larger projects like repiping or a new water heater may be easier to budget with financing. See [financing and specials](/financing-and-specials/). When you are ready for a real number for your home, [contact Joey's Plumbing](/contact/) or call (817) 751-7374.",
+        text: "Larger projects like repiping or a new water heater may be easier to budget with financing. See [financing and specials](/financing-and-specials/). When you are ready for a real number for your home, [contact James's Plumbing](/contact/) or call (817) 751-7374.",
       },
     ],
     faqs: [
       {
         q: "How much does a plumber cost in Keller, TX?",
-        a: "Across North Texas, plumbers commonly charge about $75 to $200 per hour for labor, plus parts and sometimes a service fee. Larger jobs are quoted as a flat price. These are general market ranges, not Joey's Plumbing rates.",
+        a: "Across North Texas, plumbers commonly charge about $75 to $200 per hour for labor, plus parts and sometimes a service fee. Larger jobs are quoted as a flat price. These are general market ranges, not James's Plumbing rates.",
       },
       {
         q: "How much does a water softener cost to install in North Texas?",
@@ -234,7 +234,7 @@ export const corePages: Record<string, PlainPage> = {
   "financing-and-specials": {
     title: "Plumbing Financing & Specials in Keller, TX",
     metaDescription:
-      "Planning a repipe, water heater, or water softener? Learn what to ask about financing and how to get current specials from Joey's Plumbing in Keller, TX.",
+      "Planning a repipe, water heater, or water softener? Learn what to ask about financing and how to get current specials from James's Plumbing in Keller, TX.",
     h1: "Financing & Specials",
     intro:
       "Bigger plumbing projects are easier to plan for when you know your options. Current financing and specials are confirmed directly, so you get accurate information.",
@@ -246,7 +246,7 @@ export const corePages: Record<string, PlainPage> = {
       { type: "h2", text: "Current Options and Specials" },
       {
         type: "p",
-        text: "We don't post financing terms or promotional offers on this page because they can change and we'd rather give you current, accurate details. Call [(817) 751-7374](/contact/) or email joyeplumbing@gmail.com and ask what financing options and specials are available for your project.",
+        text: "We don't post financing terms or promotional offers on this page because they can change and we'd rather give you current, accurate details. Call [(817) 751-7374](/contact/) or email plumberkellerjp@gmail.com and ask what financing options and specials are available for your project.",
       },
       { type: "h2", text: "Jobs People Commonly Plan Financing For" },
       {
@@ -287,7 +287,7 @@ export const corePages: Record<string, PlainPage> = {
       },
       {
         q: "Are there specials right now?",
-        a: "Specials change, so the quickest way to find out is to call (817) 751-7374 or email joyeplumbing@gmail.com.",
+        a: "Specials change, so the quickest way to find out is to call (817) 751-7374 or email plumberkellerjp@gmail.com.",
       },
       {
         q: "How do I get a written water softener estimate?",
@@ -304,14 +304,14 @@ export const corePages: Record<string, PlainPage> = {
   "privacy-policy": {
     title: "Privacy Policy",
     metaDescription:
-      "How Joey's Plumbing (Joeys Plumbing Service, LLC) collects, uses, and protects information shared through this website, by phone, and by email.",
+      "How James's Plumbing collects, uses, and protects information shared through this website, by phone, and by email.",
     h1: "Privacy Policy",
     intro:
-      "This policy explains what information Joey's Plumbing collects when you use this website or contact us, and how we use it.",
+      "This policy explains what information James's Plumbing collects when you use this website or contact us, and how we use it.",
     body: [
       {
         type: "p",
-        text: "This website is operated by Joeys Plumbing Service, LLC, doing business as Joey's Plumbing (\"we,\" \"us,\" or \"our\"), 132 Frank Ln, Keller, TX 76248. By using this site or contacting us, you agree to the practices described here.",
+        text: "This website is operated by Joeys Plumbing Service, LLC, doing business as James's Plumbing (\"we,\" \"us,\" or \"our\"), 132 Frank Ln, Keller, TX 76248. By using this site or contacting us, you agree to the practices described here.",
       },
       { type: "h2", text: "Information We Collect" },
       {
@@ -361,7 +361,7 @@ export const corePages: Record<string, PlainPage> = {
       { type: "h2", text: "Your Choices and Requests" },
       {
         type: "p",
-        text: "You can ask to access, correct, or delete the personal information we hold about you by emailing joyeplumbing@gmail.com or calling (817) 751-7374. We'll respond as required by applicable law.",
+        text: "You can ask to access, correct, or delete the personal information we hold about you by emailing plumberkellerjp@gmail.com or calling (817) 751-7374. We'll respond as required by applicable law.",
       },
       { type: "h2", text: "Changes to This Policy" },
       {
@@ -374,14 +374,14 @@ export const corePages: Record<string, PlainPage> = {
   terms: {
     title: "Terms of Use",
     metaDescription:
-      "Terms of use for the Joey's Plumbing website (Joeys Plumbing Service, LLC), including informational content, estimates, and limitation of liability.",
+      "Terms of use for the James's Plumbing website, including informational content, estimates, and limitation of liability.",
     h1: "Terms of Use",
     intro:
       "These terms govern your use of this website. Please read them before using the site or relying on its content.",
     body: [
       {
         type: "p",
-        text: "This website is provided by Joeys Plumbing Service, LLC, doing business as Joey's Plumbing, 132 Frank Ln, Keller, TX 76248. By using it, you agree to these terms. If you don't agree, please don't use the site.",
+        text: "This website is provided by Joeys Plumbing Service, LLC, doing business as James's Plumbing, 132 Frank Ln, Keller, TX 76248. By using it, you agree to these terms. If you don't agree, please don't use the site.",
       },
       { type: "h2", text: "Informational Content Only" },
       {
@@ -391,7 +391,7 @@ export const corePages: Record<string, PlainPage> = {
       { type: "h2", text: "Estimates and Pricing" },
       {
         type: "p",
-        text: "Any cost ranges on this site are general market information, not quotes from Joey's Plumbing. A price for your job is only valid when provided to you as a written estimate. Actual cost depends on conditions found on site, materials, scope, and other factors.",
+        text: "Any cost ranges on this site are general market information, not quotes from James's Plumbing. A price for your job is only valid when provided to you as a written estimate. Actual cost depends on conditions found on site, materials, scope, and other factors.",
       },
       { type: "h2", text: "No Warranty on Website Content" },
       {
@@ -401,7 +401,7 @@ export const corePages: Record<string, PlainPage> = {
       { type: "h2", text: "Service Agreements" },
       {
         type: "p",
-        text: "Plumbing work is governed by the estimate, work order, or agreement you and Joey's Plumbing sign or approve for that job, not by this website. If something on the site conflicts with that document, the document controls.",
+        text: "Plumbing work is governed by the estimate, work order, or agreement you and James's Plumbing sign or approve for that job, not by this website. If something on the site conflicts with that document, the document controls.",
       },
       { type: "h2", text: "Intellectual Property" },
       {
@@ -431,7 +431,7 @@ export const corePages: Record<string, PlainPage> = {
       { type: "h2", text: "Changes and Contact" },
       {
         type: "p",
-        text: "We may update these terms at any time by posting a new version here. Questions? Email joyeplumbing@gmail.com, call (817) 751-7374, or see our [privacy policy](/privacy-policy/) and [contact page](/contact/).",
+        text: "We may update these terms at any time by posting a new version here. Questions? Email plumberkellerjp@gmail.com, call (817) 751-7374, or see our [privacy policy](/privacy-policy/) and [contact page](/contact/).",
       },
     ],
   },
@@ -439,14 +439,14 @@ export const corePages: Record<string, PlainPage> = {
   "our-team": {
     title: "Our Team & What to Expect From a Plumber",
     metaDescription:
-      "Joey's Plumbing in Keller, TX: what to expect when a plumber arrives at your home, and the questions worth asking any plumber before work begins.",
+      "James's Plumbing in Keller, TX: what to expect when a plumber arrives at your home, and the questions worth asking any plumber before work begins.",
     h1: "Our Team",
     intro:
       "You're inviting someone into your home, so you should know who they are and that they're qualified. Here's what to expect, and how to check any plumber.",
     body: [
       {
         type: "p",
-        text: "Joey's Plumbing is a Keller-based plumbing company serving homeowners and businesses across northeast Tarrant County and nearby DFW cities. Here's what you can count on when any plumber, from us or anyone else, arrives at your door.",
+        text: "James's Plumbing is a Keller-based plumbing company serving homeowners and businesses across northeast Tarrant County and nearby DFW cities. Here's what you can count on when any plumber, from us or anyone else, arrives at your door.",
       },
       { type: "h2", text: "What You Should Expect When a Plumber Arrives" },
       {
@@ -459,10 +459,10 @@ export const corePages: Record<string, PlainPage> = {
           "They protect your floors and belongings and clean up after themselves.",
         ],
       },
-      { type: "h2", text: "About Joey's Plumbing" },
+      { type: "h2", text: "About James's Plumbing" },
       {
         type: "p",
-        text: "Joeys Plumbing Service, LLC does business as Joey's Plumbing from 132 Frank Ln in Keller, TX. Water softener installation is our lead service, and we also handle residential and commercial plumbing across Keller and nearby cities. You can reach us any time at (817) 751-7374 or through the [contact page](/contact/), and read more [about our company](/about/).",
+        text: "James's Plumbing operates from 132 Frank Ln in Keller, TX. Water softener installation is our lead service, and we also handle residential and commercial plumbing across Keller and nearby cities. You can reach us any time at (817) 751-7374 or through the [contact page](/contact/), and read more [about our company](/about/).",
       },
       { type: "h2", text: "Questions Worth Asking Any Plumber" },
       {
@@ -476,7 +476,7 @@ export const corePages: Record<string, PlainPage> = {
       },
       {
         type: "p",
-        text: "For more on choosing a plumber, read [how to find a good plumber](/resources/how-to-find-a-good-plumber/). To talk to us directly, call (817) 751-7374 or visit our [contact page](/contact/). You can also learn more [about Joey's Plumbing](/about/) or look at our [services](/services/).",
+        text: "For more on choosing a plumber, read [how to find a good plumber](/resources/how-to-find-a-good-plumber/). To talk to us directly, call (817) 751-7374 or visit our [contact page](/contact/). You can also learn more [about James's Plumbing](/about/) or look at our [services](/services/).",
       },
     ],
     faqs: [
@@ -495,14 +495,14 @@ export const corePages: Record<string, PlainPage> = {
   projects: {
     title: "Plumbing Projects in Keller, TX",
     metaDescription:
-      "See the kinds of plumbing projects Joey's Plumbing takes on in Keller, TX, from water softeners to repipes, and what a project write-up covers.",
+      "See the kinds of plumbing projects James's Plumbing takes on in Keller, TX, from water softeners to repipes, and what a project write-up covers.",
     h1: "Plumbing Projects",
     intro:
       "A look at the types of work we do around Keller and nearby cities, and what each kind of project involves.",
     body: [
       {
         type: "p",
-        text: "Homeowners often want to see what a job actually involves before they call. Below you'll find the kinds of work Joey's Plumbing takes on, with links to the service pages that explain each one in detail.",
+        text: "Homeowners often want to see what a job actually involves before they call. Below you'll find the kinds of work James's Plumbing takes on, with links to the service pages that explain each one in detail.",
       },
       { type: "h2", text: "What Every Plumbing Project Involves" },
       {

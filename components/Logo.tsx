@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { SITE } from "@/lib/site";
 
-// Approved Joey's Plumbing logo (mascot + wordmark), from /public/brand/joeys-logo.png.
+// Approved James's Plumbing logo (mascot + wordmark), from /public/brand/joeys-logo.png.
 // Header: transparent PNG on white. Footer: use `plate` so it sits on a white rounded plate (dark artwork).
 export function Logo({ className = "h-14 w-auto", plate = false, priority = false }: { className?: string; plate?: boolean; priority?: boolean }) {
   const img = (

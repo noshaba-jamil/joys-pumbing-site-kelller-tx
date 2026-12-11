@@ -24,7 +24,7 @@ export function CoreServices() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-16">
       <SectionHeading kicker="What We Do">Plumbing Services in Keller, TX</SectionHeading>
-      <p className="mb-8 max-w-3xl text-ink/80">Joey&rsquo;s Plumbing is a residential and commercial plumbing company in Keller, Texas. Water softener installation is the lead service, alongside repair work for leaks and water heaters. Each service below has its own page with warning signs, repair options and answers to common questions.</p>
+      <p className="mb-8 max-w-3xl text-ink/80">James&rsquo;s Plumbing is a residential and commercial plumbing company in Keller, Texas. Water softener installation is the lead service, alongside repair work for leaks and water heaters. Each service below has its own page with warning signs, repair options and answers to common questions.</p>
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {cards.map((c, i) => (
           <Reveal key={c.href} delay={i * 50}>
@@ -115,7 +115,7 @@ export function SoftenerFeature() {
           <p className="mb-2 text-sm font-bold uppercase tracking-[0.14em] text-brand">Our Lead Service</p>
           <h2 className="mb-4 font-display text-3xl font-bold leading-tight tracking-tight text-navy md:text-4xl">Water Softener Installation in Keller</h2>
           <p className="mb-5 max-w-lg text-ink/80">
-            Hard water carries dissolved calcium and magnesium. A conventional water softener removes those minerals by ion exchange, which reduces scale on fixtures, in the water heater and inside pipes. Joey&rsquo;s Plumbing installs water softeners and repairs them, and the right setup depends on your home&rsquo;s water use and plumbing layout.
+            Hard water carries dissolved calcium and magnesium. A conventional water softener removes those minerals by ion exchange, which reduces scale on fixtures, in the water heater and inside pipes. James&rsquo;s Plumbing installs water softeners and repairs them, and the right setup depends on your home&rsquo;s water use and plumbing layout.
           </p>
           <ul className="mb-6 grid gap-2 text-sm text-ink/90 sm:grid-cols-2">
             {signs.map((s) => (
@@ -209,7 +209,7 @@ export function CommercialSection() {
     <section className="bg-surface py-16">
       <div className="mx-auto max-w-6xl px-4">
         <SectionHeading kicker="For Business">Commercial Plumbing</SectionHeading>
-        <p className="mb-6 max-w-2xl text-ink/80">Restaurants, property managers, apartments, clinics and offices all depend on plumbing that keeps running. Joey&rsquo;s Plumbing works on both homes and commercial properties; call to talk through your building. <Link href="/commercial-plumbing/" className="font-semibold text-brand underline">See all commercial plumbing</Link>.</p>
+        <p className="mb-6 max-w-2xl text-ink/80">Restaurants, property managers, apartments, clinics and offices all depend on plumbing that keeps running. James&rsquo;s Plumbing works on both homes and commercial properties; call to talk through your building. <Link href="/commercial-plumbing/" className="font-semibold text-brand underline">See all commercial plumbing</Link>.</p>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {commercial.map((c) => (
             <Link key={c.slug} href={commercialPath(c)} className="group rounded-2xl border border-black/10 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-fresh hover:shadow-md">
@@ -332,7 +332,7 @@ export function AreasSection() {
     <section className="bg-surface py-16">
       <div className="mx-auto max-w-6xl px-4">
         <SectionHeading kicker="Where We Work">Keller, TX and Nearby Communities</SectionHeading>
-        <p className="mb-6 max-w-3xl text-ink/80">Joey&rsquo;s Plumbing is based in Keller, Texas. The city guides below cover plumbing conditions in neighboring communities. To confirm service at your address, call {SITE.phoneDisplay}.</p>
+        <p className="mb-6 max-w-3xl text-ink/80">James&rsquo;s Plumbing is based in Keller, Texas. The city guides below cover plumbing conditions in neighboring communities. To confirm service at your address, call {SITE.phoneDisplay}.</p>
         <div className="flex flex-wrap gap-2">
           <Link href={locationPath(keller)} className="rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white hover:bg-dark">Keller (home base)</Link>
           {locations.map((l) => (
@@ -375,7 +375,7 @@ export function ResourcesDirectory() {
 
 export function CompanyLinks() {
   const items = [
-    { t: "About Joey's Plumbing", d: "Who we are and how we work.", href: "/about/" },
+    { t: "About James's Plumbing", d: "Who we are and how we work.", href: "/about/" },
     { t: "Our Team", d: "What to expect from your plumber.", href: "/about/our-team/" },
     { t: "Projects", d: "The kinds of jobs we take on.", href: "/projects/" },
     { t: "Pricing", d: "How plumbing estimates work.", href: "/pricing/" },
@@ -424,7 +424,7 @@ export function QuickContact() {
 export function LocationMap() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-16">
-      <SectionHeading kicker="Find Us">Find Joey&rsquo;s Plumbing in Keller, TX</SectionHeading>
+      <SectionHeading kicker="Find Us">Find James&rsquo;s Plumbing in Keller, TX</SectionHeading>
       <p className="mb-4 max-w-3xl text-ink/80">The shop is at {fullAddress}. Call {SITE.phoneDisplay} before you visit.</p>
       <div className="overflow-hidden rounded-2xl border border-black/10">
         <iframe title={`Map showing ${SITE.name} at ${fullAddress}`} src={`https://maps.google.com/maps?q=${encodeURIComponent(fullAddress)}&z=13&output=embed`} width="100%" height="360" loading="lazy" className="block" />

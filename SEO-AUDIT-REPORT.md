@@ -1,4 +1,4 @@
-# Joey's Plumbing: SEO / AEO / GEO / LLMO audit report
+# James's Plumbing: SEO / AEO / GEO / LLMO audit report
 Domain: https://plumberkellerjp.com · Audited from the project source (nothing was built or run in a browser; no network available).
 
 ## Headline result (scripts/audit.mts, 16 checks per URL)
@@ -14,10 +14,10 @@ Checks per URL: title present / ≤65 rendered chars / unique, description 120�
 ## Changed
 - Careers page removed (route, slug registry, footer, home directory, validator). Page count 138.
 - Placeholder text removed: "Team bios and license numbers will be added…", FAQ "License details will be listed once confirmed", Projects "write-ups will live", and template notes on Privacy/Terms.
-- Pricing page rewritten: local North Texas ranges for ~60 services in 8 tables, quick-answer paragraph, "last reviewed November 2026" note, 8 AEO FAQs, TSBPE citation, hedged as general market ranges, not Joey's quotes. Consistent with the cost guides.
+- Pricing page rewritten: local North Texas ranges for ~60 services in 8 tables, quick-answer paragraph, "last reviewed November 2026" note, 8 AEO FAQs, TSBPE citation, hedged as general market ranges, not James's quotes. Consistent with the cost guides.
 - Domain set to plumberkellerjp.com (canonicals, OG URLs, sitemap, robots).
 - 24/7 service enabled per owner confirmation: announcement bar, hours on Contact, LocalBusiness opening hours (all days 00:00–23:59), home hero chip, Emergency Plumber page.
-- Titles: rendered titles over 65 chars (25 pages) or already containing the brand no longer get a second " | Joey's Plumbing" suffix.
+- Titles: rendered titles over 65 chars (25 pages) or already containing the brand no longer get a second " | James's Plumbing" suffix.
 - Open Graph and Twitter: default 1200×630 image (logo + van), `summary_large_image`.
 - Headings: footer h3 → p, sidebar and related-links headings → h2, location pages get a proper H2 for the main section.
 - 6 duplicate FAQ questions made page-specific.
@@ -39,7 +39,7 @@ Site-wide consistency: regular hours Mon-Fri 8-5 with emergency plumbing 24/7 (n
 
 ## Conflicts with the developer brief that need an owner decision
 - Brief says service area is Keller only. The site still has 15 nearby-city pages, city menus and city chips from the earlier approved structure.
-- Brief says do not publish joyeplumbing@gmail.com until the spelling is confirmed. It is still shown (supplied earlier by the owner).
+- Brief says do not publish plumberkellerjp@gmail.com until the spelling is confirmed. It is still shown (supplied earlier by the owner).
 - Brief says no Contact link until the form is tested. The request form exists but needs RESEND_API_KEY and a live test.
 - Free estimates: stated on Home, Page 2 and Page 6 only, as written in the approved copy.
 - The van photo has "Licensed & Insured" printed on it; replace it with a clean photo.

@@ -1,6 +1,6 @@
 // All stock images are from Pexels (images.pexels.com): free for commercial use, no attribution required.
 // They are generic stock photography used to illustrate each topic — never labelled as
-// Joey's Plumbing's own team or completed work. Swap in real photos by editing this file.
+// James's Plumbing's own team or completed work. Swap in real photos by editing this file.
 
 export type SiteImage = { url: string; alt: string; source: string };
 
@@ -8,9 +8,9 @@ export type SiteImage = { url: string; alt: string; source: string };
 // "24/7 Emergency Service" line baked in (matches the confirmed emergency availability). An unverified
 // badge line was removed from the artwork. Original kept outside the project.
 // Home hero photo, cropped from the client's approved homepage mockup (baked-in badge/text removed).
-export const heroPlumber: SiteImage = { url: "/brand/hero-plumber.jpg", alt: "Plumber in a green Joey's Plumbing-style uniform tightening a pipe fitting with a wrench", source: "" };
+export const heroPlumber: SiteImage = { url: "/brand/hero-plumber.jpg", alt: "Plumber in a green James's Plumbing-style uniform tightening a pipe fitting with a wrench", source: "" };
 
-export const vanImage: SiteImage = { url: "/brand/joeys-van.jpg", alt: "Joey's Plumbing van design with mascot, phone number and service icons", source: "" };
+export const vanImage: SiteImage = { url: "/brand/joeys-van.jpg", alt: "James's Plumbing van design with mascot, phone number and service icons", source: "" };
 
 function pexels(id: number, alt: string): SiteImage {
   return {

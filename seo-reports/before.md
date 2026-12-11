@@ -17,7 +17,7 @@ Total failed checks: 39
 URLs: 139
 
 ## /services/emergency-plumber/ — PASS
-Title (49): Emergency Plumber in Keller, TX | Joey's Plumbing
+Title (49): Emergency Plumber in Keller, TX | James's Plumbing
 H1: Emergency Plumber in Keller, TX
 Words: 561
 
@@ -41,7 +41,7 @@ Words: 561
 | resource has published date | PASS |  |
 
 ## /services/burst-pipe-repair/ — PASS
-Title (49): Burst Pipe Repair in Keller, TX | Joey's Plumbing
+Title (49): Burst Pipe Repair in Keller, TX | James's Plumbing
 H1: Burst Pipe Repair in Keller, TX
 Words: 427
 
@@ -65,7 +65,7 @@ Words: 427
 | resource has published date | PASS |  |
 
 ## /services/frozen-pipe-repair/ — PASS
-Title (50): Frozen Pipe Repair in Keller, TX | Joey's Plumbing
+Title (50): Frozen Pipe Repair in Keller, TX | James's Plumbing
 H1: Frozen Pipe Repair in Keller, TX
 Words: 409
 
@@ -89,7 +89,7 @@ Words: 409
 | resource has published date | PASS |  |
 
 ## /services/water-damage-plumbing/ — PASS
-Title (53): Water Damage Plumbing in Keller, TX | Joey's Plumbing
+Title (53): Water Damage Plumbing in Keller, TX | James's Plumbing
 H1: Water Damage Plumbing in Keller, TX
 Words: 365
 
@@ -113,7 +113,7 @@ Words: 365
 | resource has published date | PASS |  |
 
 ## /services/drain-cleaning/ — PASS
-Title (46): Drain Cleaning in Keller, TX | Joey's Plumbing
+Title (46): Drain Cleaning in Keller, TX | James's Plumbing
 H1: Drain Cleaning in Keller, TX
 Words: 321
 
@@ -137,7 +137,7 @@ Words: 321
 | resource has published date | PASS |  |
 
 ## /services/main-line-clog-sewer-backup/ — PASS
-Title (57): Main Line Clog & Sewer Backup in Keller | Joey's Plumbing
+Title (57): Main Line Clog & Sewer Backup in Keller | James's Plumbing
 H1: Main Line Clog & Sewer Backup in Keller, TX
 Words: 359
 
@@ -161,7 +161,7 @@ Words: 359
 | resource has published date | PASS |  |
 
 ## /services/hydro-jetting/ — PASS
-Title (45): Hydro Jetting in Keller, TX | Joey's Plumbing
+Title (45): Hydro Jetting in Keller, TX | James's Plumbing
 H1: Hydro Jetting in Keller, TX
 Words: 342
 
@@ -185,7 +185,7 @@ Words: 342
 | resource has published date | PASS |  |
 
 ## /services/sewer-camera-inspection/ — PASS
-Title (55): Sewer Camera Inspection in Keller, TX | Joey's Plumbing
+Title (55): Sewer Camera Inspection in Keller, TX | James's Plumbing
 H1: Sewer Camera Inspection in Keller, TX
 Words: 322
 
@@ -209,7 +209,7 @@ Words: 322
 | resource has published date | PASS |  |
 
 ## /services/sewer-line-repair/ — PASS
-Title (49): Sewer Line Repair in Keller, TX | Joey's Plumbing
+Title (49): Sewer Line Repair in Keller, TX | James's Plumbing
 H1: Sewer Line Repair in Keller, TX
 Words: 313
 
@@ -233,7 +233,7 @@ Words: 313
 | resource has published date | PASS |  |
 
 ## /services/trenchless-sewer-repair/ — PASS
-Title (55): Trenchless Sewer Repair in Keller, TX | Joey's Plumbing
+Title (55): Trenchless Sewer Repair in Keller, TX | James's Plumbing
 H1: Trenchless Sewer Repair in Keller, TX
 Words: 310
 
@@ -257,7 +257,7 @@ Words: 310
 | resource has published date | PASS |  |
 
 ## /services/root-intrusion-removal/ — PASS
-Title (54): Root Intrusion Removal in Keller, TX | Joey's Plumbing
+Title (54): Root Intrusion Removal in Keller, TX | James's Plumbing
 H1: Root Intrusion Removal in Keller, TX
 Words: 321
 
@@ -281,7 +281,7 @@ Words: 321
 | resource has published date | PASS |  |
 
 ## /services/floor-drain-service/ — PASS
-Title (51): Floor Drain Service in Keller, TX | Joey's Plumbing
+Title (51): Floor Drain Service in Keller, TX | James's Plumbing
 H1: Floor Drain Service in Keller, TX
 Words: 333
 
@@ -305,7 +305,7 @@ Words: 333
 | resource has published date | PASS |  |
 
 ## /services/septic-to-city-sewer/ — FAIL
-Title (59): Septic to City Sewer Conversion in Keller | Joey's Plumbing
+Title (59): Septic to City Sewer Conversion in Keller | James's Plumbing
 H1: Septic to City Sewer Conversion in Keller, TX
 Words: 320
 
@@ -329,7 +329,7 @@ Words: 320
 | resource has published date | PASS |  |
 
 ## /services/grease-trap-cleaning/ — PASS
-Title (52): Grease Trap Cleaning in Keller, TX | Joey's Plumbing
+Title (52): Grease Trap Cleaning in Keller, TX | James's Plumbing
 H1: Grease Trap Cleaning in Keller, TX
 Words: 291
 
@@ -353,7 +353,7 @@ Words: 291
 | resource has published date | PASS |  |
 
 ## /services/water-heater-repair/ — PASS
-Title (51): Water Heater Repair in Keller, TX | Joey's Plumbing
+Title (51): Water Heater Repair in Keller, TX | James's Plumbing
 H1: Water Heater Repair in Keller, TX
 Words: 357
 
@@ -377,7 +377,7 @@ Words: 357
 | resource has published date | PASS |  |
 
 ## /services/water-heater-replacement/ — FAIL
-Title (56): Water Heater Replacement in Keller, TX | Joey's Plumbing
+Title (56): Water Heater Replacement in Keller, TX | James's Plumbing
 H1: Water Heater Replacement in Keller, TX
 Words: 346
 
@@ -401,7 +401,7 @@ Words: 346
 | resource has published date | PASS |  |
 
 ## /services/tankless-water-heaters/ — PASS
-Title (54): Tankless Water Heaters in Keller, TX | Joey's Plumbing
+Title (54): Tankless Water Heaters in Keller, TX | James's Plumbing
 H1: Tankless Water Heaters in Keller, TX
 Words: 342
 
@@ -425,7 +425,7 @@ Words: 342
 | resource has published date | PASS |  |
 
 ## /services/tankless-descaling/ — PASS
-Title (50): Tankless Descaling in Keller, TX | Joey's Plumbing
+Title (50): Tankless Descaling in Keller, TX | James's Plumbing
 H1: Tankless Descaling in Keller, TX
 Words: 298
 
@@ -449,7 +449,7 @@ Words: 298
 | resource has published date | PASS |  |
 
 ## /services/water-heater-leaking/ — PASS
-Title (52): Leaking Water Heater in Keller, TX | Joey's Plumbing
+Title (52): Leaking Water Heater in Keller, TX | James's Plumbing
 H1: Leaking Water Heater in Keller, TX
 Words: 335
 
@@ -473,7 +473,7 @@ Words: 335
 | resource has published date | PASS |  |
 
 ## /services/heat-pump-water-heaters/ — PASS
-Title (55): Heat Pump Water Heaters in Keller, TX | Joey's Plumbing
+Title (55): Heat Pump Water Heaters in Keller, TX | James's Plumbing
 H1: Heat Pump Water Heaters in Keller, TX
 Words: 322
 
@@ -497,7 +497,7 @@ Words: 322
 | resource has published date | PASS |  |
 
 ## /services/recirculating-pumps/ — PASS
-Title (51): Recirculating Pumps in Keller, TX | Joey's Plumbing
+Title (51): Recirculating Pumps in Keller, TX | James's Plumbing
 H1: Hot Water Recirculating Pumps in Keller, TX
 Words: 309
 
@@ -521,7 +521,7 @@ Words: 309
 | resource has published date | PASS |  |
 
 ## /services/leak-detection/ — PASS
-Title (46): Leak Detection in Keller, TX | Joey's Plumbing
+Title (46): Leak Detection in Keller, TX | James's Plumbing
 H1: Leak Detection in Keller, TX
 Words: 503
 
@@ -545,7 +545,7 @@ Words: 503
 | resource has published date | PASS |  |
 
 ## /services/slab-leak-repair/ — PASS
-Title (48): Slab Leak Repair in Keller, TX | Joey's Plumbing
+Title (48): Slab Leak Repair in Keller, TX | James's Plumbing
 H1: Slab Leak Repair in Keller, TX
 Words: 541
 
@@ -569,7 +569,7 @@ Words: 541
 | resource has published date | PASS |  |
 
 ## /services/under-slab-pipe-rerouting/ — PASS
-Title (57): Under-Slab Pipe Rerouting in Keller, TX | Joey's Plumbing
+Title (57): Under-Slab Pipe Rerouting in Keller, TX | James's Plumbing
 H1: Under-Slab Pipe Rerouting in Keller, TX
 Words: 441
 
@@ -593,7 +593,7 @@ Words: 441
 | resource has published date | PASS |  |
 
 ## /services/repiping/ — PASS
-Title (52): Whole-House Repiping in Keller, TX | Joey's Plumbing
+Title (52): Whole-House Repiping in Keller, TX | James's Plumbing
 H1: Whole-House Repiping in Keller, TX
 Words: 391
 
@@ -617,7 +617,7 @@ Words: 391
 | resource has published date | PASS |  |
 
 ## /services/polybutylene-pipe-replacement/ — PASS
-Title (61): Polybutylene Pipe Replacement in Keller, TX | Joey's Plumbing
+Title (61): Polybutylene Pipe Replacement in Keller, TX | James's Plumbing
 H1: Polybutylene Pipe Replacement in Keller, TX
 Words: 400
 
@@ -641,7 +641,7 @@ Words: 400
 | resource has published date | PASS |  |
 
 ## /services/galvanized-pipe-replacement/ — PASS
-Title (59): Galvanized Pipe Replacement in Keller, TX | Joey's Plumbing
+Title (59): Galvanized Pipe Replacement in Keller, TX | James's Plumbing
 H1: Galvanized Pipe Replacement in Keller, TX
 Words: 410
 
@@ -665,7 +665,7 @@ Words: 410
 | resource has published date | PASS |  |
 
 ## /services/copper-pinhole-leak-repair/ — PASS
-Title (58): Copper Pinhole Leak Repair in Keller, TX | Joey's Plumbing
+Title (58): Copper Pinhole Leak Repair in Keller, TX | James's Plumbing
 H1: Copper Pinhole Leak Repair in Keller, TX
 Words: 401
 
@@ -689,7 +689,7 @@ Words: 401
 | resource has published date | PASS |  |
 
 ## /services/water-line-repair/ — PASS
-Title (49): Water Line Repair in Keller, TX | Joey's Plumbing
+Title (49): Water Line Repair in Keller, TX | James's Plumbing
 H1: Water Line Repair in Keller, TX
 Words: 403
 
@@ -713,7 +713,7 @@ Words: 403
 | resource has published date | PASS |  |
 
 ## /services/low-water-pressure/ — PASS
-Title (57): Low Water Pressure Repair in Keller, TX | Joey's Plumbing
+Title (57): Low Water Pressure Repair in Keller, TX | James's Plumbing
 H1: Low Water Pressure Repair in Keller, TX
 Words: 391
 
@@ -737,7 +737,7 @@ Words: 391
 | resource has published date | PASS |  |
 
 ## /services/high-water-pressure-prv/ — PASS
-Title (65): High Water Pressure & PRV Service in Keller, TX | Joey's Plumbing
+Title (65): High Water Pressure & PRV Service in Keller, TX | James's Plumbing
 H1: High Water Pressure & PRV Service in Keller, TX
 Words: 352
 
@@ -761,7 +761,7 @@ Words: 352
 | resource has published date | PASS |  |
 
 ## /services/water-hammer-fix/ — PASS
-Title (48): Water Hammer Fix in Keller, TX | Joey's Plumbing
+Title (48): Water Hammer Fix in Keller, TX | James's Plumbing
 H1: Water Hammer Fix in Keller, TX
 Words: 319
 
@@ -785,7 +785,7 @@ Words: 319
 | resource has published date | PASS |  |
 
 ## /services/toilet-repair/ — PASS
-Title (45): Toilet Repair in Keller, TX | Joey's Plumbing
+Title (45): Toilet Repair in Keller, TX | James's Plumbing
 H1: Toilet Repair in Keller, TX
 Words: 378
 
@@ -809,7 +809,7 @@ Words: 378
 | resource has published date | PASS |  |
 
 ## /services/toilet-installation/ — PASS
-Title (51): Toilet Installation in Keller, TX | Joey's Plumbing
+Title (51): Toilet Installation in Keller, TX | James's Plumbing
 H1: Toilet Installation in Keller, TX
 Words: 333
 
@@ -833,7 +833,7 @@ Words: 333
 | resource has published date | PASS |  |
 
 ## /services/bidet-installation/ — PASS
-Title (50): Bidet Installation in Keller, TX | Joey's Plumbing
+Title (50): Bidet Installation in Keller, TX | James's Plumbing
 H1: Bidet Installation in Keller, TX
 Words: 343
 
@@ -857,7 +857,7 @@ Words: 343
 | resource has published date | PASS |  |
 
 ## /services/faucet-repair-installation/ — PASS
-Title (60): Faucet Repair & Installation in Keller, TX | Joey's Plumbing
+Title (60): Faucet Repair & Installation in Keller, TX | James's Plumbing
 H1: Faucet Repair & Installation in Keller, TX
 Words: 317
 
@@ -881,7 +881,7 @@ Words: 317
 | resource has published date | PASS |  |
 
 ## /services/shower-valve-showerhead/ — PASS
-Title (64): Shower Valve & Showerhead Repair in Keller, TX | Joey's Plumbing
+Title (64): Shower Valve & Showerhead Repair in Keller, TX | James's Plumbing
 H1: Shower Valve & Showerhead Repair in Keller, TX
 Words: 348
 
@@ -905,7 +905,7 @@ Words: 348
 | resource has published date | PASS |  |
 
 ## /services/tub-shower-installation/ — FAIL
-Title (57): Tub & Shower Installation in Keller, TX | Joey's Plumbing
+Title (57): Tub & Shower Installation in Keller, TX | James's Plumbing
 H1: Tub & Shower Installation in Keller, TX
 Words: 337
 
@@ -929,7 +929,7 @@ Words: 337
 | resource has published date | PASS |  |
 
 ## /services/garbage-disposal/ — PASS
-Title (65): Garbage Disposal Repair & Install in Keller, TX | Joey's Plumbing
+Title (65): Garbage Disposal Repair & Install in Keller, TX | James's Plumbing
 H1: Garbage Disposal Repair & Installation in Keller, TX
 Words: 379
 
@@ -953,7 +953,7 @@ Words: 379
 | resource has published date | PASS |  |
 
 ## /services/washing-machine-hookup/ — PASS
-Title (54): Washing Machine Hookup in Keller, TX | Joey's Plumbing
+Title (54): Washing Machine Hookup in Keller, TX | James's Plumbing
 H1: Washing Machine Hookup in Keller, TX
 Words: 349
 
@@ -977,7 +977,7 @@ Words: 349
 | resource has published date | PASS |  |
 
 ## /services/hose-bib-repair/ — PASS
-Title (47): Hose Bib Repair in Keller, TX | Joey's Plumbing
+Title (47): Hose Bib Repair in Keller, TX | James's Plumbing
 H1: Hose Bib Repair in Keller, TX
 Words: 381
 
@@ -1001,7 +1001,7 @@ Words: 381
 | resource has published date | PASS |  |
 
 ## /services/gas-line-installation-repair/ — PASS
-Title (62): Gas Line Installation & Repair in Keller, TX | Joey's Plumbing
+Title (62): Gas Line Installation & Repair in Keller, TX | James's Plumbing
 H1: Gas Line Installation & Repair in Keller, TX
 Words: 525
 
@@ -1025,7 +1025,7 @@ Words: 525
 | resource has published date | PASS |  |
 
 ## /services/gas-leak-detection/ — PASS
-Title (50): Gas Leak Detection in Keller, TX | Joey's Plumbing
+Title (50): Gas Leak Detection in Keller, TX | James's Plumbing
 H1: Gas Leak Detection in Keller, TX
 Words: 427
 
@@ -1049,7 +1049,7 @@ Words: 427
 | resource has published date | PASS |  |
 
 ## /services/outdoor-gas-lines/ — PASS
-Title (49): Outdoor Gas Lines in Keller, TX | Joey's Plumbing
+Title (49): Outdoor Gas Lines in Keller, TX | James's Plumbing
 H1: Outdoor Gas Lines in Keller, TX
 Words: 398
 
@@ -1073,7 +1073,7 @@ Words: 398
 | resource has published date | PASS |  |
 
 ## /services/generator-gas-hookup/ — PASS
-Title (52): Generator Gas Hookup in Keller, TX | Joey's Plumbing
+Title (52): Generator Gas Hookup in Keller, TX | James's Plumbing
 H1: Generator Gas Hookup in Keller, TX
 Words: 383
 
@@ -1097,7 +1097,7 @@ Words: 383
 | resource has published date | PASS |  |
 
 ## /services/natural-gas-propane-conversion/ — PASS
-Title (64): Natural Gas & Propane Conversion in Keller, TX | Joey's Plumbing
+Title (64): Natural Gas & Propane Conversion in Keller, TX | James's Plumbing
 H1: Natural Gas & Propane Conversion in Keller, TX
 Words: 378
 
@@ -1121,7 +1121,7 @@ Words: 378
 | resource has published date | PASS |  |
 
 ## /services/well-water-pumps/ — PASS
-Title (57): Well Water Pumps in the Keller, TX Area | Joey's Plumbing
+Title (57): Well Water Pumps in the Keller, TX Area | James's Plumbing
 H1: Well Water Pumps Near Keller, TX
 Words: 426
 
@@ -1145,7 +1145,7 @@ Words: 426
 | resource has published date | PASS |  |
 
 ## /services/backflow-testing/ — PASS
-Title (61): Backflow Testing & Prevention in Keller, TX | Joey's Plumbing
+Title (61): Backflow Testing & Prevention in Keller, TX | James's Plumbing
 H1: Backflow Testing in Keller, TX
 Words: 427
 
@@ -1169,7 +1169,7 @@ Words: 427
 | resource has published date | PASS |  |
 
 ## /services/outdoor-kitchen-plumbing/ — PASS
-Title (56): Outdoor Kitchen Plumbing in Keller, TX | Joey's Plumbing
+Title (56): Outdoor Kitchen Plumbing in Keller, TX | James's Plumbing
 H1: Outdoor Kitchen Plumbing in Keller, TX
 Words: 400
 
@@ -1193,7 +1193,7 @@ Words: 400
 | resource has published date | PASS |  |
 
 ## /services/pool-spa-plumbing/ — PASS
-Title (51): Pool & Spa Plumbing in Keller, TX | Joey's Plumbing
+Title (51): Pool & Spa Plumbing in Keller, TX | James's Plumbing
 H1: Pool & Spa Plumbing in Keller, TX
 Words: 376
 
@@ -1217,7 +1217,7 @@ Words: 376
 | resource has published date | PASS |  |
 
 ## /services/yard-drainage/ — PASS
-Title (55): Yard Drainage Solutions in Keller, TX | Joey's Plumbing
+Title (55): Yard Drainage Solutions in Keller, TX | James's Plumbing
 H1: Yard Drainage in Keller, TX
 Words: 378
 
@@ -1241,7 +1241,7 @@ Words: 378
 | resource has published date | PASS |  |
 
 ## /services/sump-pumps/ — PASS
-Title (63): Sump Pump Installation & Repair in Keller, TX | Joey's Plumbing
+Title (63): Sump Pump Installation & Repair in Keller, TX | James's Plumbing
 H1: Sump Pumps in Keller, TX
 Words: 401
 
@@ -1265,7 +1265,7 @@ Words: 401
 | resource has published date | PASS |  |
 
 ## /services/ejector-pumps/ — FAIL
-Title (66): Ejector Pump Installation & Repair in Keller, TX | Joey's Plumbing
+Title (66): Ejector Pump Installation & Repair in Keller, TX | James's Plumbing
 H1: Ejector Pumps in Keller, TX
 Words: 369
 
@@ -1289,7 +1289,7 @@ Words: 369
 | resource has published date | PASS |  |
 
 ## /services/bathroom-remodel-plumbing/ — PASS
-Title (57): Bathroom Remodel Plumbing in Keller, TX | Joey's Plumbing
+Title (57): Bathroom Remodel Plumbing in Keller, TX | James's Plumbing
 H1: Bathroom Remodel Plumbing in Keller, TX
 Words: 391
 
@@ -1313,7 +1313,7 @@ Words: 391
 | resource has published date | PASS |  |
 
 ## /services/kitchen-remodel-plumbing/ — PASS
-Title (56): Kitchen Remodel Plumbing in Keller, TX | Joey's Plumbing
+Title (56): Kitchen Remodel Plumbing in Keller, TX | James's Plumbing
 H1: Kitchen Remodel Plumbing in Keller, TX
 Words: 369
 
@@ -1337,7 +1337,7 @@ Words: 369
 | resource has published date | PASS |  |
 
 ## /services/new-construction-plumbing/ — PASS
-Title (57): New Construction Plumbing in Keller, TX | Joey's Plumbing
+Title (57): New Construction Plumbing in Keller, TX | James's Plumbing
 H1: New Construction Plumbing in Keller, TX
 Words: 344
 
@@ -1361,7 +1361,7 @@ Words: 344
 | resource has published date | PASS |  |
 
 ## /services/basement-bathroom-upflush/ — PASS
-Title (65): Basement Bathroom Upflush Systems in Keller, TX | Joey's Plumbing
+Title (65): Basement Bathroom Upflush Systems in Keller, TX | James's Plumbing
 H1: Basement Bathroom Upflush Systems in Keller, TX
 Words: 360
 
@@ -1385,7 +1385,7 @@ Words: 360
 | resource has published date | PASS |  |
 
 ## /services/ada-accessible-bathroom/ — PASS
-Title (64): ADA Accessible Bathroom Plumbing in Keller, TX | Joey's Plumbing
+Title (64): ADA Accessible Bathroom Plumbing in Keller, TX | James's Plumbing
 H1: ADA Accessible Bathroom Plumbing in Keller, TX
 Words: 367
 
@@ -1409,7 +1409,7 @@ Words: 367
 | resource has published date | PASS |  |
 
 ## /services/pre-purchase-plumbing-inspection/ — PASS
-Title (64): Pre-Purchase Plumbing Inspection in Keller, TX | Joey's Plumbing
+Title (64): Pre-Purchase Plumbing Inspection in Keller, TX | James's Plumbing
 H1: Pre-Purchase Plumbing Inspection in Keller, TX
 Words: 358
 
@@ -1433,7 +1433,7 @@ Words: 358
 | resource has published date | PASS |  |
 
 ## /services/home-sale-plumbing-certification/ — PASS
-Title (64): Home Sale Plumbing Certification in Keller, TX | Joey's Plumbing
+Title (64): Home Sale Plumbing Certification in Keller, TX | James's Plumbing
 H1: Home Sale Plumbing Certification in Keller, TX
 Words: 364
 
@@ -1457,7 +1457,7 @@ Words: 364
 | resource has published date | PASS |  |
 
 ## /services/landlord-rental-plumbing/ — FAIL
-Title (67): Landlord & Rental Property Plumbing in Keller, TX | Joey's Plumbing
+Title (67): Landlord & Rental Property Plumbing in Keller, TX | James's Plumbing
 H1: Landlord & Rental Plumbing in Keller, TX
 Words: 367
 
@@ -1481,7 +1481,7 @@ Words: 367
 | resource has published date | PASS |  |
 
 ## /services/senior-aging-in-place-plumbing/ — PASS
-Title (64): Senior & Aging-in-Place Plumbing in Keller, TX | Joey's Plumbing
+Title (64): Senior & Aging-in-Place Plumbing in Keller, TX | James's Plumbing
 H1: Senior & Aging-in-Place Plumbing in Keller, TX
 Words: 354
 
@@ -1505,7 +1505,7 @@ Words: 354
 | resource has published date | PASS |  |
 
 ## /services/maintenance-plans/ — PASS
-Title (58): Plumbing Maintenance Plans in Keller, TX | Joey's Plumbing
+Title (58): Plumbing Maintenance Plans in Keller, TX | James's Plumbing
 H1: Plumbing Maintenance Plans in Keller, TX
 Words: 367
 
@@ -1529,7 +1529,7 @@ Words: 367
 | resource has published date | PASS |  |
 
 ## /services/water-softener-installation/ — FAIL
-Title (59): Water Softener Installation in Keller, TX | Joey's Plumbing
+Title (59): Water Softener Installation in Keller, TX | James's Plumbing
 H1: Water Softener Installation in Keller, TX
 Words: 2332
 
@@ -1553,7 +1553,7 @@ Words: 2332
 | resource has published date | PASS |  |
 
 ## /services/water-softener-repair/ — PASS
-Title (53): Water Softener Repair in Keller, TX | Joey's Plumbing
+Title (53): Water Softener Repair in Keller, TX | James's Plumbing
 H1: Water Softener Repair in Keller, TX
 Words: 712
 
@@ -1577,7 +1577,7 @@ Words: 712
 | resource has published date | PASS |  |
 
 ## /services/water-softener-replacement/ — PASS
-Title (58): Water Softener Replacement in Keller, TX | Joey's Plumbing
+Title (58): Water Softener Replacement in Keller, TX | James's Plumbing
 H1: Water Softener Replacement in Keller, TX
 Words: 553
 
@@ -1601,7 +1601,7 @@ Words: 553
 | resource has published date | PASS |  |
 
 ## /services/salt-free-water-conditioners/ — PASS
-Title (60): Salt-Free Water Conditioners in Keller, TX | Joey's Plumbing
+Title (60): Salt-Free Water Conditioners in Keller, TX | James's Plumbing
 H1: Salt-Free Water Conditioners in Keller, TX
 Words: 555
 
@@ -1625,7 +1625,7 @@ Words: 555
 | resource has published date | PASS |  |
 
 ## /services/whole-house-water-filtration/ — PASS
-Title (60): Whole-House Water Filtration in Keller, TX | Joey's Plumbing
+Title (60): Whole-House Water Filtration in Keller, TX | James's Plumbing
 H1: Whole-House Water Filtration in Keller, TX
 Words: 516
 
@@ -1649,7 +1649,7 @@ Words: 516
 | resource has published date | PASS |  |
 
 ## /services/reverse-osmosis/ — PASS
-Title (55): Reverse Osmosis Systems in Keller, TX | Joey's Plumbing
+Title (55): Reverse Osmosis Systems in Keller, TX | James's Plumbing
 H1: Reverse Osmosis Systems in Keller, TX
 Words: 537
 
@@ -1673,7 +1673,7 @@ Words: 537
 | resource has published date | PASS |  |
 
 ## /commercial-plumbing/ — PASS
-Title (51): Commercial Plumbing in Keller, TX | Joey's Plumbing
+Title (51): Commercial Plumbing in Keller, TX | James's Plumbing
 H1: Commercial Plumbing in Keller, TX and the DFW Area
 Words: 426
 
@@ -1697,7 +1697,7 @@ Words: 426
 | resource has published date | PASS |  |
 
 ## /commercial-plumbing/restaurant-grease-interceptors/ — PASS
-Title (62): Restaurant Grease Interceptors in Keller, TX | Joey's Plumbing
+Title (62): Restaurant Grease Interceptors in Keller, TX | James's Plumbing
 H1: Restaurant Grease Interceptors in Keller, TX
 Words: 439
 
@@ -1721,7 +1721,7 @@ Words: 439
 | resource has published date | PASS |  |
 
 ## /commercial-plumbing/property-management-hoa/ — PASS
-Title (62): Property Management & HOA Plumbing in Keller | Joey's Plumbing
+Title (62): Property Management & HOA Plumbing in Keller | James's Plumbing
 H1: Property Management and HOA Plumbing in Keller, TX
 Words: 377
 
@@ -1745,7 +1745,7 @@ Words: 377
 | resource has published date | PASS |  |
 
 ## /commercial-plumbing/apartments-multifamily/ — PASS
-Title (64): Apartment & Multifamily Plumbing in Keller, TX | Joey's Plumbing
+Title (64): Apartment & Multifamily Plumbing in Keller, TX | James's Plumbing
 H1: Apartment and Multifamily Plumbing in Keller, TX
 Words: 411
 
@@ -1769,7 +1769,7 @@ Words: 411
 | resource has published date | PASS |  |
 
 ## /commercial-plumbing/medical-dental-offices/ — PASS
-Title (64): Medical & Dental Office Plumbing in Keller, TX | Joey's Plumbing
+Title (64): Medical & Dental Office Plumbing in Keller, TX | James's Plumbing
 H1: Medical and Dental Office Plumbing in Keller, TX
 Words: 390
 
@@ -1793,7 +1793,7 @@ Words: 390
 | resource has published date | PASS |  |
 
 ## /commercial-plumbing/commercial-water-softeners/ — PASS
-Title (58): Commercial Water Softeners in Keller, TX | Joey's Plumbing
+Title (58): Commercial Water Softeners in Keller, TX | James's Plumbing
 H1: Commercial Water Softeners in Keller, TX
 Words: 521
 
@@ -1817,7 +1817,7 @@ Words: 521
 | resource has published date | PASS |  |
 
 ## /keller-tx-plumber/ — FAIL
-Title (67): Plumber in Keller, TX | Water Softeners & Repairs | Joey's Plumbing
+Title (67): Plumber in Keller, TX | Water Softeners & Repairs | James's Plumbing
 H1: Plumber in Keller, TX
 Words: 914
 
@@ -1841,7 +1841,7 @@ Words: 914
 | resource has published date | PASS |  |
 
 ## /service-areas/southlake-tx/ — PASS
-Title (60): Plumber in Southlake, TX | Joey's Plumbing | Joey's Plumbing
+Title (60): Plumber in Southlake, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Southlake, TX
 Words: 550
 
@@ -1865,7 +1865,7 @@ Words: 550
 | resource has published date | PASS |  |
 
 ## /service-areas/colleyville-tx/ — PASS
-Title (62): Plumber in Colleyville, TX | Joey's Plumbing | Joey's Plumbing
+Title (62): Plumber in Colleyville, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Colleyville, TX
 Words: 528
 
@@ -1889,7 +1889,7 @@ Words: 528
 | resource has published date | PASS |  |
 
 ## /service-areas/roanoke-tx/ — PASS
-Title (58): Plumber in Roanoke, TX | Joey's Plumbing | Joey's Plumbing
+Title (58): Plumber in Roanoke, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Roanoke, TX
 Words: 456
 
@@ -1913,7 +1913,7 @@ Words: 456
 | resource has published date | PASS |  |
 
 ## /service-areas/westlake-tx/ — PASS
-Title (59): Plumber in Westlake, TX | Joey's Plumbing | Joey's Plumbing
+Title (59): Plumber in Westlake, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Westlake, TX
 Words: 457
 
@@ -1937,7 +1937,7 @@ Words: 457
 | resource has published date | PASS |  |
 
 ## /service-areas/watauga-tx/ — PASS
-Title (58): Plumber in Watauga, TX | Joey's Plumbing | Joey's Plumbing
+Title (58): Plumber in Watauga, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Watauga, TX
 Words: 480
 
@@ -1961,7 +1961,7 @@ Words: 480
 | resource has published date | PASS |  |
 
 ## /service-areas/haslet-tx/ — PASS
-Title (57): Plumber in Haslet, TX | Joey's Plumbing | Joey's Plumbing
+Title (57): Plumber in Haslet, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Haslet, TX
 Words: 461
 
@@ -1985,7 +1985,7 @@ Words: 461
 | resource has published date | PASS |  |
 
 ## /service-areas/saginaw-tx/ — PASS
-Title (58): Plumber in Saginaw, TX | Joey's Plumbing | Joey's Plumbing
+Title (58): Plumber in Saginaw, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Saginaw, TX
 Words: 483
 
@@ -2009,7 +2009,7 @@ Words: 483
 | resource has published date | PASS |  |
 
 ## /service-areas/trophy-club-tx/ — PASS
-Title (62): Plumber in Trophy Club, TX | Joey's Plumbing | Joey's Plumbing
+Title (62): Plumber in Trophy Club, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Trophy Club, TX
 Words: 487
 
@@ -2033,7 +2033,7 @@ Words: 487
 | resource has published date | PASS |  |
 
 ## /service-areas/north-richland-hills-tx/ — PASS
-Title (62): Plumber in North Richland Hills, TX | Joey's | Joey's Plumbing
+Title (62): Plumber in North Richland Hills, TX | James's | James's Plumbing
 H1: Plumber in North Richland Hills, TX
 Words: 467
 
@@ -2057,7 +2057,7 @@ Words: 467
 | resource has published date | PASS |  |
 
 ## /service-areas/haltom-city-tx/ — PASS
-Title (62): Plumber in Haltom City, TX | Joey's Plumbing | Joey's Plumbing
+Title (62): Plumber in Haltom City, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Haltom City, TX
 Words: 456
 
@@ -2081,7 +2081,7 @@ Words: 456
 | resource has published date | PASS |  |
 
 ## /service-areas/fort-worth-alliance-tx/ — PASS
-Title (61): Plumber in Fort Worth Alliance, TX | Joey's | Joey's Plumbing
+Title (61): Plumber in Fort Worth Alliance, TX | James's | James's Plumbing
 H1: Plumber in Fort Worth Alliance, TX
 Words: 461
 
@@ -2105,7 +2105,7 @@ Words: 461
 | resource has published date | PASS |  |
 
 ## /service-areas/grapevine-tx/ — PASS
-Title (60): Plumber in Grapevine, TX | Joey's Plumbing | Joey's Plumbing
+Title (60): Plumber in Grapevine, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Grapevine, TX
 Words: 417
 
@@ -2129,7 +2129,7 @@ Words: 417
 | resource has published date | PASS |  |
 
 ## /service-areas/flower-mound-tx/ — PASS
-Title (63): Plumber in Flower Mound, TX | Joey's Plumbing | Joey's Plumbing
+Title (63): Plumber in Flower Mound, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Flower Mound, TX
 Words: 440
 
@@ -2153,7 +2153,7 @@ Words: 440
 | resource has published date | PASS |  |
 
 ## /service-areas/hurst-tx/ — PASS
-Title (56): Plumber in Hurst, TX | Joey's Plumbing | Joey's Plumbing
+Title (56): Plumber in Hurst, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Hurst, TX
 Words: 430
 
@@ -2177,7 +2177,7 @@ Words: 430
 | resource has published date | PASS |  |
 
 ## /service-areas/bedford-tx/ — PASS
-Title (58): Plumber in Bedford, TX | Joey's Plumbing | Joey's Plumbing
+Title (58): Plumber in Bedford, TX | James's Plumbing | James's Plumbing
 H1: Plumber in Bedford, TX
 Words: 437
 
@@ -2201,7 +2201,7 @@ Words: 437
 | resource has published date | PASS |  |
 
 ## /resources/water-softener-cost-keller/ — FAIL
-Title (68): How Much Does a Water Softener Cost in Keller, TX? | Joey's Plumbing
+Title (68): How Much Does a Water Softener Cost in Keller, TX? | James's Plumbing
 H1: How Much Does a Water Softener Cost in Keller, TX?
 Words: 611
 
@@ -2225,7 +2225,7 @@ Words: 611
 | resource has published date | PASS |  |
 
 ## /resources/hard-water-in-keller/ — FAIL
-Title (71): Hard Water in Keller, TX: What It Is and What It Does | Joey's Plumbing
+Title (71): Hard Water in Keller, TX: What It Is and What It Does | James's Plumbing
 H1: Hard Water in Keller, TX: What It Is and What It Does
 Words: 505
 
@@ -2249,7 +2249,7 @@ Words: 505
 | resource has published date | PASS |  |
 
 ## /resources/how-to-size-a-water-softener/ — PASS
-Title (60): How to Size a Water Softener for Your Home | Joey's Plumbing
+Title (60): How to Size a Water Softener for Your Home | James's Plumbing
 H1: How to Size a Water Softener for Your Home
 Words: 517
 
@@ -2273,7 +2273,7 @@ Words: 517
 | resource has published date | PASS |  |
 
 ## /resources/salt-based-vs-salt-free-softener/ — FAIL
-Title (74): Salt-Based vs Salt-Free Water Softeners: Which Is Right? | Joey's Plumbing
+Title (74): Salt-Based vs Salt-Free Water Softeners: Which Is Right? | James's Plumbing
 H1: Salt-Based vs Salt-Free Water Softeners: Which Is Right?
 Words: 460
 
@@ -2297,7 +2297,7 @@ Words: 460
 | resource has published date | PASS |  |
 
 ## /resources/signs-you-have-hard-water/ — PASS
-Title (54): 10 Signs You Have Hard Water at Home | Joey's Plumbing
+Title (54): 10 Signs You Have Hard Water at Home | James's Plumbing
 H1: 10 Signs You Have Hard Water at Home
 Words: 388
 
@@ -2321,7 +2321,7 @@ Words: 388
 | resource has published date | PASS |  |
 
 ## /resources/water-softener-maintenance-and-salt/ — FAIL
-Title (78): Water Softener Maintenance: Salt Types, Refills and Cleaning | Joey's Plumbing
+Title (78): Water Softener Maintenance: Salt Types, Refills and Cleaning | James's Plumbing
 H1: Water Softener Maintenance: Salt Types, Refills and Cleaning
 Words: 480
 
@@ -2345,7 +2345,7 @@ Words: 480
 | resource has published date | PASS |  |
 
 ## /resources/water-softener-and-tankless-water-heater-scale/ — FAIL
-Title (78): Water Softeners and Tankless Water Heaters: Preventing Scale | Joey's Plumbing
+Title (78): Water Softeners and Tankless Water Heaters: Preventing Scale | James's Plumbing
 H1: Water Softeners and Tankless Water Heaters: Preventing Scale
 Words: 402
 
@@ -2369,7 +2369,7 @@ Words: 402
 | resource has published date | PASS |  |
 
 ## /resources/does-a-water-softener-need-a-drain-and-power/ — PASS
-Title (63): Does a Water Softener Need a Drain and Power? | Joey's Plumbing
+Title (63): Does a Water Softener Need a Drain and Power? | James's Plumbing
 H1: Does a Water Softener Need a Drain and Power?
 Words: 486
 
@@ -2393,7 +2393,7 @@ Words: 486
 | resource has published date | PASS |  |
 
 ## /resources/water-softener-vs-water-filter/ — FAIL
-Title (73): Water Softener vs Water Filter: What Is the Difference? | Joey's Plumbing
+Title (73): Water Softener vs Water Filter: What Is the Difference? | James's Plumbing
 H1: Water Softener vs Water Filter: What Is the Difference?
 Words: 383
 
@@ -2417,7 +2417,7 @@ Words: 383
 | resource has published date | PASS |  |
 
 ## /resources/plumber-cost-per-hour-texas/ — PASS
-Title (65): How Much Does a Plumber Cost per Hour in Texas? | Joey's Plumbing
+Title (65): How Much Does a Plumber Cost per Hour in Texas? | James's Plumbing
 H1: How Much Does a Plumber Cost per Hour in Texas?
 Words: 479
 
@@ -2441,7 +2441,7 @@ Words: 479
 | resource has published date | PASS |  |
 
 ## /resources/how-much-does-a-plumber-cost-for-3-hours/ — FAIL
-Title (67): How Much Does a Plumber Cost for 3 Hours of Work? | Joey's Plumbing
+Title (67): How Much Does a Plumber Cost for 3 Hours of Work? | James's Plumbing
 H1: How Much Does a Plumber Cost for 3 Hours of Work?
 Words: 466
 
@@ -2465,7 +2465,7 @@ Words: 466
 | resource has published date | PASS |  |
 
 ## /resources/slab-leak-repair-cost-keller/ — FAIL
-Title (69): Slab Leak Repair Cost in Keller, TX: What to Expect | Joey's Plumbing
+Title (69): Slab Leak Repair Cost in Keller, TX: What to Expect | James's Plumbing
 H1: Slab Leak Repair Cost in Keller, TX: What to Expect
 Words: 438
 
@@ -2489,7 +2489,7 @@ Words: 438
 | resource has published date | PASS |  |
 
 ## /resources/water-heater-replacement-cost-keller/ — FAIL
-Title (61): Water Heater Replacement Cost in Keller, TX | Joey's Plumbing
+Title (61): Water Heater Replacement Cost in Keller, TX | James's Plumbing
 H1: Water Heater Replacement Cost in Keller, TX
 Words: 446
 
@@ -2513,7 +2513,7 @@ Words: 446
 | resource has published date | PASS |  |
 
 ## /resources/sewer-line-replacement-cost/ — FAIL
-Title (71): Sewer Line Replacement Cost: Texas Ranges and Options | Joey's Plumbing
+Title (71): Sewer Line Replacement Cost: Texas Ranges and Options | James's Plumbing
 H1: Sewer Line Replacement Cost: Texas Ranges and Options
 Words: 467
 
@@ -2537,7 +2537,7 @@ Words: 467
 | resource has published date | PASS |  |
 
 ## /resources/clay-soil-foundation-shifts-and-plumbing/ — FAIL
-Title (74): Clay Soil, Foundation Shifts and Your Plumbing in Keller | Joey's Plumbing
+Title (74): Clay Soil, Foundation Shifts and Your Plumbing in Keller | James's Plumbing
 H1: Clay Soil, Foundation Shifts and Your Plumbing in Keller
 Words: 799
 
@@ -2561,7 +2561,7 @@ Words: 799
 | resource has published date | PASS |  |
 
 ## /resources/prevent-frozen-pipes-north-texas/ — PASS
-Title (60): How to Prevent Frozen Pipes in North Texas | Joey's Plumbing
+Title (60): How to Prevent Frozen Pipes in North Texas | James's Plumbing
 H1: How to Prevent Frozen Pipes in North Texas
 Words: 770
 
@@ -2585,7 +2585,7 @@ Words: 770
 | resource has published date | PASS |  |
 
 ## /resources/polybutylene-pipes-in-1990s-homes/ — PASS
-Title (65): Polybutylene Pipes in 1990s Homes: What to Know | Joey's Plumbing
+Title (65): Polybutylene Pipes in 1990s Homes: What to Know | James's Plumbing
 H1: Polybutylene Pipes in 1990s Homes: What to Know
 Words: 729
 
@@ -2609,7 +2609,7 @@ Words: 729
 | resource has published date | PASS |  |
 
 ## /resources/high-water-pressure-new-subdivisions/ — FAIL
-Title (73): High Water Pressure in New Subdivisions: Why It Happens | Joey's Plumbing
+Title (73): High Water Pressure in New Subdivisions: Why It Happens | James's Plumbing
 H1: High Water Pressure in New Subdivisions: Why It Happens
 Words: 673
 
@@ -2633,7 +2633,7 @@ Words: 673
 | resource has published date | PASS |  |
 
 ## /resources/is-keller-tx-a-wealthy-area/ — FAIL
-Title (74): Is Keller, TX a Wealthy Area? What It Means for Plumbing | Joey's Plumbing
+Title (74): Is Keller, TX a Wealthy Area? What It Means for Plumbing | James's Plumbing
 H1: Is Keller, TX a Wealthy Area? What It Means for Plumbing
 Words: 704
 
@@ -2657,7 +2657,7 @@ Words: 704
 | resource has published date | PASS |  |
 
 ## /resources/how-to-find-a-good-plumber/ — FAIL
-Title (67): How to Find a Good Plumber: A Practical Checklist | Joey's Plumbing
+Title (67): How to Find a Good Plumber: A Practical Checklist | James's Plumbing
 H1: How to Find a Good Plumber: A Practical Checklist
 Words: 645
 
@@ -2681,7 +2681,7 @@ Words: 645
 | resource has published date | PASS |  |
 
 ## /resources/tank-vs-tankless-water-heater/ — FAIL
-Title (79): Tank vs. Tankless Water Heater: Which Is Right for Your Home? | Joey's Plumbing
+Title (79): Tank vs. Tankless Water Heater: Which Is Right for Your Home? | James's Plumbing
 H1: Tank vs. Tankless Water Heater: Which Is Right for Your Home?
 Words: 647
 
@@ -2705,7 +2705,7 @@ Words: 647
 | resource has published date | PASS |  |
 
 ## /resources/signs-of-a-slab-leak/ — PASS
-Title (58): Signs of a Slab Leak and What to Do Next | Joey's Plumbing
+Title (58): Signs of a Slab Leak and What to Do Next | James's Plumbing
 H1: Signs of a Slab Leak and What to Do Next
 Words: 683
 
@@ -2729,7 +2729,7 @@ Words: 683
 | resource has published date | PASS |  |
 
 ## /resources/when-to-repipe-your-house/ — FAIL
-Title (72): When to Repipe Your House: Signs, Materials and Timing | Joey's Plumbing
+Title (72): When to Repipe Your House: Signs, Materials and Timing | James's Plumbing
 H1: When to Repipe Your House: Signs, Materials and Timing
 Words: 668
 
@@ -2753,7 +2753,7 @@ Words: 668
 | resource has published date | PASS |  |
 
 ## /resources/what-to-do-when-a-pipe-bursts/ — PASS
-Title (61): What to Do When a Pipe Bursts: Step-by-Step | Joey's Plumbing
+Title (61): What to Do When a Pipe Bursts: Step-by-Step | James's Plumbing
 H1: What to Do When a Pipe Bursts: Step-by-Step
 Words: 780
 
@@ -2777,7 +2777,7 @@ Words: 780
 | resource has published date | PASS |  |
 
 ## /resources/water-heater-maintenance-checklist/ — FAIL
-Title (73): Water Heater Maintenance Checklist for Texas Homeowners | Joey's Plumbing
+Title (73): Water Heater Maintenance Checklist for Texas Homeowners | James's Plumbing
 H1: Water Heater Maintenance Checklist for Texas Homeowners
 Words: 803
 
@@ -2801,7 +2801,7 @@ Words: 803
 | resource has published date | PASS |  |
 
 ## /resources/dishwasher-ice-maker-line-hookup/ — FAIL
-Title (78): Dishwasher and Ice Maker Line Hookups: What the Job Involves | Joey's Plumbing
+Title (78): Dishwasher and Ice Maker Line Hookups: What the Job Involves | James's Plumbing
 H1: Dishwasher and Ice Maker Line Hookups: What the Job Involves
 Words: 719
 
@@ -2825,7 +2825,7 @@ Words: 719
 | resource has published date | PASS |  |
 
 ## /resources/code-violation-corrections-texas/ — PASS
-Title (62): Plumbing Code Violation Corrections in Texas | Joey's Plumbing
+Title (62): Plumbing Code Violation Corrections in Texas | James's Plumbing
 H1: Plumbing Code Violation Corrections in Texas
 Words: 661
 
@@ -2849,7 +2849,7 @@ Words: 661
 | resource has published date | PASS |  |
 
 ## /resources/plumbing-insurance-claims/ — FAIL
-Title (72): Plumbing Insurance Claims: What Homeowners Should Know | Joey's Plumbing
+Title (72): Plumbing Insurance Claims: What Homeowners Should Know | James's Plumbing
 H1: Plumbing Insurance Claims: What Homeowners Should Know
 Words: 700
 
@@ -2873,7 +2873,7 @@ Words: 700
 | resource has published date | PASS |  |
 
 ## /resources/rainwater-harvesting-hookups/ — FAIL
-Title (71): Rainwater Harvesting Hookups: Plumbing Considerations | Joey's Plumbing
+Title (71): Rainwater Harvesting Hookups: Plumbing Considerations | James's Plumbing
 H1: Rainwater Harvesting Hookups: Plumbing Considerations
 Words: 662
 
@@ -2897,7 +2897,7 @@ Words: 662
 | resource has published date | PASS |  |
 
 ## /resources/home-warranty-plumbing-claims/ — PASS
-Title (63): Home Warranty Plumbing Claims: What to Expect | Joey's Plumbing
+Title (63): Home Warranty Plumbing Claims: What to Expect | James's Plumbing
 H1: Home Warranty Plumbing Claims: What to Expect
 Words: 688
 
@@ -2921,7 +2921,7 @@ Words: 688
 | resource has published date | PASS |  |
 
 ## /resources/pot-filler-and-utility-sink-installation/ — PASS
-Title (65): Pot Filler and Utility Sink Installation Basics | Joey's Plumbing
+Title (65): Pot Filler and Utility Sink Installation Basics | James's Plumbing
 H1: Pot Filler and Utility Sink Installation Basics
 Words: 792
 
@@ -2945,7 +2945,7 @@ Words: 792
 | resource has published date | PASS |  |
 
 ## /resources/water-heater-pilot-light-and-not-heating/ — FAIL
-Title (80): Water Heater Pilot Light Out or Not Heating? Safe First Checks | Joey's Plumbing
+Title (80): Water Heater Pilot Light Out or Not Heating? Safe First Checks | James's Plumbing
 H1: Water Heater Pilot Light Out or Not Heating? Safe First Checks
 Words: 748
 
@@ -2969,7 +2969,7 @@ Words: 748
 | resource has published date | PASS |  |
 
 ## /resources/running-toilet-fixes/ — FAIL
-Title (70): Running Toilet Fixes: Flapper, Fill Valve, and Float | Joey's Plumbing
+Title (70): Running Toilet Fixes: Flapper, Fill Valve, and Float | James's Plumbing
 H1: Running Toilet Fixes: Flapper, Fill Valve, and Float
 Words: 753
 
@@ -2993,7 +2993,7 @@ Words: 753
 | resource has published date | PASS |  |
 
 ## /resources/irrigation-vs-plumbing-licenses-texas/ — FAIL
-Title (75): Irrigation vs Plumbing Licenses in Texas: Who Can Do What | Joey's Plumbing
+Title (75): Irrigation vs Plumbing Licenses in Texas: Who Can Do What | James's Plumbing
 H1: Irrigation vs Plumbing Licenses in Texas: Who Can Do What
 Words: 599
 
@@ -3017,7 +3017,7 @@ Words: 599
 | resource has published date | PASS |  |
 
 ## /pricing/ — PASS
-Title (65): Plumbing Pricing in Keller, TX: How Quotes Work | Joey's Plumbing
+Title (65): Plumbing Pricing in Keller, TX: How Quotes Work | James's Plumbing
 H1: Plumbing Pricing in Keller, TX
 Words: 630
 
@@ -3041,7 +3041,7 @@ Words: 630
 | resource has published date | PASS |  |
 
 ## /financing-and-specials/ — FAIL
-Title (61): Plumbing Financing & Specials in Keller, TX | Joey's Plumbing
+Title (61): Plumbing Financing & Specials in Keller, TX | James's Plumbing
 H1: Financing & Specials
 Words: 389
 
@@ -3065,7 +3065,7 @@ Words: 389
 | resource has published date | PASS |  |
 
 ## /privacy-policy/ — PASS
-Title (32): Privacy Policy | Joey's Plumbing
+Title (32): Privacy Policy | James's Plumbing
 H1: Privacy Policy
 Words: 455
 
@@ -3089,7 +3089,7 @@ Words: 455
 | resource has published date | PASS |  |
 
 ## /terms/ — PASS
-Title (30): Terms of Use | Joey's Plumbing
+Title (30): Terms of Use | James's Plumbing
 H1: Terms of Use
 Words: 458
 
@@ -3113,7 +3113,7 @@ Words: 458
 | resource has published date | PASS |  |
 
 ## /about/our-team/ — FAIL
-Title (58): Our Team & How to Verify a Texas Plumber | Joey's Plumbing
+Title (58): Our Team & How to Verify a Texas Plumber | James's Plumbing
 H1: Our Team
 Words: 384
 
@@ -3137,7 +3137,7 @@ Words: 384
 | resource has published date | PASS |  |
 
 ## /projects/ — FAIL
-Title (49): Plumbing Projects in Keller, TX | Joey's Plumbing
+Title (49): Plumbing Projects in Keller, TX | James's Plumbing
 H1: Plumbing Projects
 Words: 206
 
@@ -3185,8 +3185,8 @@ Words: 0
 | resource has published date | PASS |  |
 
 ## /about/ — PASS
-Title (60): About Joey's Plumbing | Keller, TX Plumber | Joey's Plumbing
-H1: About Joey's Plumbing
+Title (60): About James's Plumbing | Keller, TX Plumber | James's Plumbing
+H1: About James's Plumbing
 Words: 6
 
 | Check | Status | Detail |
@@ -3209,7 +3209,7 @@ Words: 6
 | resource has published date | PASS |  |
 
 ## /contact/ — PASS
-Title (54): Contact Joey's Plumbing | Keller, TX | Joey's Plumbing
+Title (54): Contact James's Plumbing | Keller, TX | James's Plumbing
 H1: Contact Us
 Words: 1
 
@@ -3233,7 +3233,7 @@ Words: 1
 | resource has published date | PASS |  |
 
 ## /careers/ — FAIL
-Title (18):  | Joey's Plumbing
+Title (18):  | James's Plumbing
 H1: 
 Words: 0
 
@@ -3257,7 +3257,7 @@ Words: 0
 | resource has published date | PASS |  |
 
 ## /sitemap/ — FAIL
-Title (25): Sitemap | Joey's Plumbing
+Title (25): Sitemap | James's Plumbing
 H1: Sitemap
 Words: 0
 
@@ -3281,7 +3281,7 @@ Words: 0
 | resource has published date | PASS |  |
 
 ## /services/ — PASS
-Title (49): Plumbing Services in Keller, TX | Joey's Plumbing
+Title (49): Plumbing Services in Keller, TX | James's Plumbing
 H1: Plumbing Services in Keller, TX
 Words: 0
 
@@ -3305,7 +3305,7 @@ Words: 0
 | resource has published date | PASS |  |
 
 ## /service-areas/ — PASS
-Title (62): Service Areas: Keller & 15 Nearby DFW Cities | Joey's Plumbing
+Title (62): Service Areas: Keller & 15 Nearby DFW Cities | James's Plumbing
 H1: Plumbing Service Areas
 Words: 0
 
@@ -3329,7 +3329,7 @@ Words: 0
 | resource has published date | PASS |  |
 
 ## /resources/ — PASS
-Title (60): Plumbing Resources & Guides for Keller, TX | Joey's Plumbing
+Title (60): Plumbing Resources & Guides for Keller, TX | James's Plumbing
 H1: Plumbing Resources & Guides
 Words: 0
 

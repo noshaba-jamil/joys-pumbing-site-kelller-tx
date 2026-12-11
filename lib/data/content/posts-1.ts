@@ -15,7 +15,7 @@ export const postsSoftenersCosts: ResourcePost[] = [
     publishDate: DATE,
     body: [
       { type: "p", text: "Ask three people what a water softener costs and you will hear three very different numbers. That is because the price is really a bundle: the equipment, the labor and plumbing changes to install it, and the ongoing cost of salt, water and electricity. This guide breaks the bundle apart so you can compare quotes fairly." },
-      { type: "note", text: "All dollar figures below are general market estimates for Texas and the DFW area, shown only to help you plan. They are not quotes from Joey's Plumbing. Your actual price depends on the home and a written estimate." },
+      { type: "note", text: "All dollar figures below are general market estimates for Texas and the DFW area, shown only to help you plan. They are not quotes from James's Plumbing. Your actual price depends on the home and a written estimate." },
       { type: "h2", text: "The three parts of a softener budget" },
       { type: "table", head: ["Cost piece", "General market range", "What drives it"], rows: [
         ["Equipment", "Roughly $500 to $2,500+", "Capacity, valve type, brand tier, bypass and extras"],
@@ -462,7 +462,7 @@ export const postsSoftenersCosts: ResourcePost[] = [
     excerpt: "Hourly rates vary widely. Here is what shapes them, what is typical and how to avoid surprises.",
     publishDate: DATE,
     body: [
-      { type: "note", text: "Figures here are general Texas and DFW market estimates for planning. They are not Joey's Plumbing's rates or quotes. Actual pricing comes from a written estimate." },
+      { type: "note", text: "Figures here are general Texas and DFW market estimates for planning. They are not James's Plumbing's rates or quotes. Actual pricing comes from a written estimate." },
       { type: "p", text: "Plumbers in Texas commonly charge roughly $75 to $200 per hour, with after-hours work often priced at a premium. Many companies quote a flat rate for a defined job instead. Plumbers in Texas commonly charge either by the hour or by flat rate for a defined job. Both are normal. What matters is understanding what is included so you can compare fairly." },
       { type: "h2", text: "What are typical plumber hourly rates in Texas?" },
       { type: "table", head: ["Type of work", "General market range (per hour)", "Notes"], rows: [
@@ -514,7 +514,7 @@ export const postsSoftenersCosts: ResourcePost[] = [
     excerpt: "A worked example of what a three-hour plumbing visit might add up to, and the pieces that change the total.",
     publishDate: DATE,
     body: [
-      { type: "note", text: "These are general market estimates for Texas and the DFW area, used to illustrate how a bill is built. They are not Joey's Plumbing quotes. A written estimate is the only real answer for your job." },
+      { type: "note", text: "These are general market estimates for Texas and the DFW area, used to illustrate how a bill is built. They are not James's Plumbing quotes. A written estimate is the only real answer for your job." },
       { type: "p", text: "A 3-hour plumbing job in Texas commonly totals roughly $250 to $1,100 or more, combining labor of about $225 to $600, any trip fee, and parts. The scope of the work decides where in that range a bill lands. Three hours is a common length for a mid-sized repair: replacing a faucet and shutoff valves, swapping a garbage disposal, or fixing a leaking supply line and testing the system. Here is how the cost might break down." },
       { type: "h2", text: "What does a 3-hour plumbing job cost?" },
       { type: "table", head: ["Line item", "Illustrative range", "Comment"], rows: [
@@ -564,11 +564,11 @@ export const postsSoftenersCosts: ResourcePost[] = [
     category: "Costs",
     title: "Slab Leak Repair Cost in Keller, TX: What to Expect",
     metaDescription:
-      "General market estimates for slab leak repair in Texas: detection, spot repair, rerouting and repiping, plus what changes the cost. Not a Joey's quote.",
+      "General market estimates for slab leak repair in Texas: detection, spot repair, rerouting and repiping, plus what changes the cost. Not a James's quote.",
     excerpt: "Slab leaks are among the pricier plumbing repairs. Here is how the cost depends on the method you choose.",
     publishDate: DATE,
     body: [
-      { type: "note", text: "Dollar amounts are general Texas and DFW market estimates, shown to help you plan and to understand the options. They are not quotes from Joey's Plumbing. A written estimate after leak detection is what sets your real price." },
+      { type: "note", text: "Dollar amounts are general Texas and DFW market estimates, shown to help you plan and to understand the options. They are not quotes from James's Plumbing. A written estimate after leak detection is what sets your real price." },
       { type: "p", text: "A slab leak is a leak in a water line that runs in or under your concrete foundation. In North Texas, shifting clay soil can stress pipes, and slab leaks are a known issue. The cost depends mostly on which repair method fits your home." },
       { type: "h2", text: "Step 1: Find the leak" },
       { type: "p", text: "Before any repair, the leak must be located. Detection may use acoustic listening gear, pressure testing and thermal methods. This step often has its own fee, which some companies credit toward repair. See [leak detection](/services/leak-detection/) and [signs of a slab leak](/resources/signs-of-a-slab-leak/)." },
@@ -608,11 +608,11 @@ export const postsSoftenersCosts: ResourcePost[] = [
     category: "Costs",
     title: "Water Heater Replacement Cost in Keller, TX",
     metaDescription:
-      "General Texas market estimates for replacing a tank or tankless water heater, what installation involves and what changes the price. Not a Joey's quote.",
+      "General Texas market estimates for replacing a tank or tankless water heater, what installation involves and what changes the price. Not a James's quote.",
     excerpt: "Tank or tankless, gas or electric: the choices that move the price of a new water heater.",
     publishDate: DATE,
     body: [
-      { type: "note", text: "Figures are general market estimates for Texas and DFW to help you plan. They are not quotes from Joey's Plumbing. Your price comes from a written estimate for your home." },
+      { type: "note", text: "Figures are general market estimates for Texas and DFW to help you plan. They are not quotes from James's Plumbing. Your price comes from a written estimate for your home." },
       { type: "p", text: "Most replacement quotes combine the heater itself, installation labor and the extras required to meet code or fit your space. Understanding those pieces makes it easier to compare offers." },
       { type: "h2", text: "General ranges by type" },
       { type: "table", head: ["Type", "Installed, general market range", "Notes"], rows: [
@@ -655,7 +655,7 @@ export const postsSoftenersCosts: ResourcePost[] = [
     excerpt: "Sewer work ranges from a modest spot repair to a major project. Here is how the options and costs compare.",
     publishDate: DATE,
     body: [
-      { type: "note", text: "Dollar figures are general Texas and DFW market estimates for planning. They are not quotes from Joey's Plumbing. Sewer work needs a camera inspection and a written estimate before a real number exists." },
+      { type: "note", text: "Dollar figures are general Texas and DFW market estimates for planning. They are not quotes from James's Plumbing. Sewer work needs a camera inspection and a written estimate before a real number exists." },
       { type: "p", text: "Few plumbing problems cause more anxiety than a failing sewer line, mostly because the cost is hard to guess. The good news is that the scope is usually knowable once a camera goes inside the pipe." },
       { type: "h2", text: "Start with a camera inspection" },
       { type: "p", text: "A [sewer camera inspection](/services/sewer-camera-inspection/) shows what is wrong: roots, a belly or sag, a crack, a collapse or an offset joint. It also shows how long the damaged section is and where it sits. A general market range for inspection is roughly $150 to $500, and it makes any later estimate far more reliable." },

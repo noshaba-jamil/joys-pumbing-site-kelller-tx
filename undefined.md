@@ -30,7 +30,7 @@ Per city: words, share of text found on another city page
 ## Exact duplicate paragraphs/answers across URLs: 3
 x3 "Emergency plumbing is available 24/7, including weekends and holidays. Call (817) 751-7374..." /services/water-heater-repair/, /services/slab-leak-repair/, /services/pipe-leak-repair/
 x2 "It depends on your policy and the cause of the leak. Check your policy or ask your insurer..." /services/slab-leak-repair/, /services/pipe-leak-repair/
-x2 "Call Joey's Plumbing at (817) 751-7374 and describe what you're seeing...." /services/repiping/, /services/faucet-repair-installation/
+x2 "Call James's Plumbing at (817) 751-7374 and describe what you're seeing...." /services/repiping/, /services/faucet-repair-installation/
 
 ## Duplicate title: 0
 
