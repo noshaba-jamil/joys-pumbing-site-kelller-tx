@@ -3,6 +3,13 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   trailingSlash: true, // approved URL structure uses trailing slashes
+  async redirects() {
+    return [
+      // The old Keller page is consolidated into the homepage. Both forms are listed so either URL matches.
+      { source: "/keller-tx-plumber", destination: "/", statusCode: 301 },
+      { source: "/keller-tx-plumber/", destination: "/", statusCode: 301 },
+    ];
+  },
   async headers() {
     return [
       {

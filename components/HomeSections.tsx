@@ -308,7 +308,7 @@ export function ProblemSolution() {
   const steps = [
     { title: "Call and describe it", body: "Say what you see, where it is, and whether water is actively running." },
     { title: "Make it safe", body: "If water is flowing, shut off the main valve. If you smell gas, leave the building first." },
-    { title: "Share the details", body: "Pipe material, the age of the home and when it started all help narrow the cause." },
+    { title: "Share the details", body: "When it started, whether one fixture or several are affected, any change in pressure or hot water, and the age of the home all help narrow the cause." },
     { title: "Ask about availability", body: "Ask when a plumber can be scheduled for your situation." },
   ];
   return (
@@ -334,7 +334,7 @@ export function AreasSection() {
         <SectionHeading kicker="Where We Work">Keller, TX and Nearby Communities</SectionHeading>
         <p className="mb-6 max-w-3xl text-ink/80">James&rsquo;s Plumbing is based in Keller, Texas. The city guides below cover plumbing conditions in neighboring communities. To confirm service at your address, call {SITE.phoneDisplay}.</p>
         <div className="flex flex-wrap gap-2">
-          <Link href={locationPath(keller)} className="rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white hover:bg-dark">Keller (home base)</Link>
+          <span className="rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white">Keller (home base)</span>
           {locations.map((l) => (
             <Link key={l.slug} href={locationPath(l)} className="rounded-full border border-fresh/30 bg-white px-5 py-2.5 text-sm font-medium text-navy transition hover:border-fresh hover:bg-fresh hover:text-white">
               {l.name}

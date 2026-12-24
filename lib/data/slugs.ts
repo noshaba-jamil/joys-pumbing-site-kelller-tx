@@ -5,7 +5,6 @@ export type PageDef = { path: string; label: string; group?: string };
 
 export const CORE: PageDef[] = [
   { path: "/", label: "Home" },
-  { path: "/keller-tx-plumber/", label: "Keller, TX Plumber" },
   { path: "/about/", label: "About" },
   { path: "/about/our-team/", label: "Our Team" },
   { path: "/contact/", label: "Contact" },
@@ -119,7 +118,7 @@ export const COMMERCIAL: PageDef[] = [
   { path: "/commercial-plumbing/commercial-water-softeners/", label: "Commercial Water Softeners" },
 ];
 
-// The 15 service-area cities (Keller itself is /keller-tx-plumber/ in CORE)
+// The 15 service-area cities (Keller is covered by the homepage)
 export const CITIES: PageDef[] = [
   ["southlake-tx", "Southlake"], ["colleyville-tx", "Colleyville"], ["roanoke-tx", "Roanoke"],
   ["westlake-tx", "Westlake"], ["watauga-tx", "Watauga"], ["haslet-tx", "Haslet"],

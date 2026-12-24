@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { SITE } from "@/lib/site";
-import { servicesMenu, softenerMenu, locations, locationPath, keller } from "@/lib/pages";
+import { servicesMenu, softenerMenu, locations, locationPath } from "@/lib/pages";
 import { Logo } from "@/components/Logo";
 
 type Open = null | "services" | "softeners" | "areas";
@@ -85,7 +85,7 @@ export default function Header() {
             {open === "areas" && (
               <div className="absolute left-0 top-full w-[440px] rounded-b-2xl border border-black/10 bg-white p-5 shadow-xl">
                 <div className="grid grid-cols-2 gap-x-4 gap-y-2">
-                  <Link href={locationPath(keller)} onClick={close} className="text-sm font-semibold text-navy hover:text-brand">Keller (home base)</Link>
+                  <Link href="/" onClick={close} className="text-sm font-semibold text-navy hover:text-brand">Keller (home base)</Link>
                   {locations.map((l) => (
                     <Link key={l.slug} href={locationPath(l)} onClick={close} className="text-sm text-ink hover:text-brand">{l.name}</Link>
                   ))}
@@ -147,7 +147,7 @@ export default function Header() {
             </Accordion>
 
             <Accordion label="Service Areas" open={mobileSection === "areas"} onToggle={() => setMobileSection(mobileSection === "areas" ? null : "areas")}>
-              <Link href={locationPath(keller)} className="block py-1.5 font-semibold text-ink" onClick={close}>Keller (home base)</Link>
+              <Link href="/" className="block py-1.5 font-semibold text-ink" onClick={close}>Keller (home base)</Link>
               {locations.map((l) => (
                 <Link key={l.slug} href={locationPath(l)} className="block py-1.5 text-ink" onClick={close}>{l.name}</Link>
               ))}

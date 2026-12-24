@@ -1,22 +1,31 @@
 import Link from "next/link";
 import { SITE, fullAddress, socialLinks } from "@/lib/site";
-import { softener, locations, locationPath, keller } from "@/lib/pages";
+import { locations, locationPath } from "@/lib/pages";
 import { Logo } from "@/components/Logo";
+import { FaFacebookF, FaInstagram, FaTiktok, FaPinterestP, FaYoutube, FaXTwitter } from "react-icons/fa6";
+import type { IconType } from "react-icons";
+
+const socialIcons: Record<string, IconType> = {
+  facebook: FaFacebookF,
+  instagram: FaInstagram,
+  tiktok: FaTiktok,
+  pinterest: FaPinterestP,
+  youtube: FaYoutube,
+  x: FaXTwitter,
+};
+
+const softenerLinks: [string, string][] = [
+  ["Water Softener Installation", "/services/water-softener-installation/"],
+  ["Water Softener Repair", "/services/water-softener-repair/"],
+];
 
 const topServices: [string, string][] = [
-  ["Emergency Plumber", "/services/emergency-plumber/"],
-  ["Drain Cleaning", "/services/drain-cleaning/"],
   ["Water Heater Repair", "/services/water-heater-repair/"],
-  ["Water Heater Replacement", "/services/water-heater-replacement/"],
-  ["Leak Detection", "/services/leak-detection/"],
   ["Slab Leak Repair", "/services/slab-leak-repair/"],
-  ["Repiping", "/services/repiping/"],
-  ["Sewer Line Repair", "/services/sewer-line-repair/"],
+  ["Pipe Leak Repair", "/services/pipe-leak-repair/"],
+  ["Kitchen Plumbing", "/services/faucet-repair-installation/"],
+  ["Emergency Plumber", "/services/emergency-plumber/"],
   ["Commercial Plumbing", "/commercial-plumbing/"],
-  ["Restaurant Grease Interceptors", "/commercial-plumbing/restaurant-grease-interceptors/"],
-  ["Property Management & HOA", "/commercial-plumbing/property-management-hoa/"],
-  ["Apartments & Multifamily", "/commercial-plumbing/apartments-multifamily/"],
-  ["Medical & Dental Offices", "/commercial-plumbing/medical-dental-offices/"],
 ];
 
 export default function Footer() {
@@ -28,8 +37,10 @@ export default function Footer() {
             <Logo plate className="h-14 w-auto" />
           </div>
           <p className="mb-2 text-sm font-semibold text-accent">{SITE.tagline}</p>
-          <p className="text-sm leading-relaxed text-white/60">Water softener installation and full-service residential and commercial plumbing in Keller, TX and nearby cities.</p>
+          <p className="text-sm leading-relaxed text-white/60">Water softener installation and repair, plus residential and commercial plumbing in Keller, TX.</p>
           <address className="mt-4 text-sm not-italic text-white/70">
+            <strong className="text-white">{SITE.name}</strong>
+            <br />
             {SITE.legalName}
             <br />
             {fullAddress}
@@ -39,10 +50,17 @@ export default function Footer() {
             <a href={`mailto:${SITE.email}`} className="hover:text-white">{SITE.email}</a>
           </address>
           {socialLinks.length > 0 && (
-            <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-              {socialLinks.map((x) => (
-                <li key={x.key}><a href={x.url} rel="me noopener" target="_blank" className="hover:text-white">{x.label}</a></li>
-              ))}
+            <ul className="mt-4 flex flex-wrap gap-3">
+              {socialLinks.map((x) => {
+                const SocialIcon = socialIcons[x.key];
+                return (
+                  <li key={x.key}>
+                    <a href={x.url} rel="me noopener" target="_blank" aria-label={x.label} title={x.label} className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white/80 transition hover:border-accent hover:bg-accent hover:text-black">
+                      {SocialIcon ? <SocialIcon className="h-4 w-4" aria-hidden="true" /> : x.label}
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           )}
         </div>
@@ -50,10 +68,9 @@ export default function Footer() {
         <div>
           <p className="mb-3 text-sm font-bold uppercase tracking-wider text-accent">Water Softeners</p>
           <ul className="space-y-2 text-sm">
-            {softener.map((s) => (
-              <li key={s.slug}><Link href={`/services/${s.slug}/`} className="hover:text-white">{s.navLabel}</Link></li>
+            {softenerLinks.map(([label, href]) => (
+              <li key={href}><Link href={href} className="hover:text-white">{label}</Link></li>
             ))}
-            <li><Link href="/commercial-plumbing/commercial-water-softeners/" className="hover:text-white">Commercial Water Softeners</Link></li>
             <li><Link href={SITE.quotePath} className="font-semibold text-accent hover:underline">Get a Softener Estimate</Link></li>
           </ul>
         </div>
@@ -71,7 +88,7 @@ export default function Footer() {
         <div>
           <p className="mb-3 text-sm font-bold uppercase tracking-wider text-accent">Service Areas</p>
           <ul className="grid grid-cols-1 gap-2 text-sm">
-            <li><Link href={locationPath(keller)} className="font-semibold text-white hover:underline">Keller</Link></li>
+            <li><Link href="/" className="font-semibold text-white hover:underline">Keller</Link></li>
             {locations.map((l) => (
               <li key={l.slug}><Link href={locationPath(l)} className="hover:text-white">{l.name}</Link></li>
             ))}
@@ -90,7 +107,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-6 text-xs text-white/50 md:flex-row">
-          <p>© {new Date().getFullYear()} {SITE.legalName}. Serving Keller, TX and the surrounding area.</p>
+          <p>© {new Date().getFullYear()} {SITE.name}. Keller, TX.</p>
           <p className="flex gap-4">
             <Link href="/privacy-policy/" className="hover:text-white">Privacy Policy</Link>
             <Link href="/terms/" className="hover:text-white">Terms</Link>

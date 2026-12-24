@@ -5,6 +5,9 @@ export const IDS = { business: `${SITE.url}/#business`, website: `${SITE.url}/#w
 export const OG_IMAGE = "/brand/og-joeys-plumbing.jpg";
 export const abs = (path: string) => `${SITE.url}${path === "/" ? "" : path}`;
 
+// Owner-confirmed service area: Keller plus 15 nearby cities.
+const SERVICE_CITIES = ["Keller", "Southlake", "Colleyville", "Roanoke", "Westlake", "Watauga", "Haslet", "Saginaw", "Trophy Club", "North Richland Hills", "Haltom City", "Fort Worth Alliance", "Grapevine", "Flower Mound", "Hurst", "Bedford"];
+
 export function businessSchema() {
   return {
     "@type": "Plumber",
@@ -26,7 +29,7 @@ export function businessSchema() {
       addressCountry: "US",
     },
     ...(socialLinks.length > 0 ? { sameAs: socialLinks.map((x) => x.url) } : {}),
-    areaServed: { "@type": "City", name: "Keller, TX" },
+    areaServed: SERVICE_CITIES.map((city) => ({ "@type": "Place", name: `${city}, TX` })),
     contactPoint: { "@type": "ContactPoint", telephone: SITE.phoneTel, email: SITE.email, contactType: "customer service" },
   };
 }

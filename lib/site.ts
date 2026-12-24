@@ -20,20 +20,13 @@ export const SITE = {
   // Content freshness date shown on guides and used as schema dateModified.
   lastReviewed: "2026-12-02",
   lastReviewedLabel: "December 2, 2026",
-  // Real profile URLs only (Facebook, Instagram, etc.). Leave empty until the owner supplies them.
-  // Add real profile URLs below (leave "" until you have them). Anything non-empty is shown in the footer
+  // Real profile URLs only. Anything non-empty is shown in the footer
   // and added to the business schema sameAs automatically.
   social: {
-    facebook: "",
-    instagram: "",
-    youtube: "",
-    x: "",
-    linkedin: "",
-    nextdoor: "",
-    yelp: "",
-    angi: "",
-    bbb: "",
-    tiktok: "",
+    facebook: "https://www.facebook.com/profile.php?id=61597880794977",
+    instagram: "https://www.instagram.com/jamesplumbingkeller",
+    pinterest: "https://pin.it/2iSL3PvJ6",
+    youtube: "https://youtube.com/@jamesplumbingkeller",
   },
   tagline: "Fixing Problems. Delivering Peace of Mind.",
   quotePath: "/contact/",
@@ -46,14 +39,8 @@ export const socialLinks: { key: string; label: string; url: string }[] = (
   [
     ["facebook", "Facebook"],
     ["instagram", "Instagram"],
+    ["pinterest", "Pinterest"],
     ["youtube", "YouTube"],
-    ["x", "X"],
-    ["linkedin", "LinkedIn"],
-    ["nextdoor", "Nextdoor"],
-    ["yelp", "Yelp"],
-    ["angi", "Angi"],
-    ["bbb", "BBB"],
-    ["tiktok", "TikTok"],
   ] as const
 )
   .map(([key, label]) => ({ key, label, url: SITE.social[key].trim() }))
