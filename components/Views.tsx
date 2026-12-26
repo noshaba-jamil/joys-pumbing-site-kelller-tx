@@ -39,6 +39,15 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   const groupTitle = path.startsWith("/commercial-plumbing/") ? "More Commercial Plumbing" : `More ${page.group} Services`;
   const steps = groupSteps[page.group];
   const fact = groupFacts[page.group];
+  // Page-specific closing text; pages listed here also get an FAQ link in "On this page".
+  const ctaText = ({
+    "water-heater-replacement": "Whether you're replacing an aging tank, installing a tankless system or considering a gas-to-electric conversion, James's Plumbing can help you discuss your replacement options.",
+    "tankless-water-heaters": "Replacing a traditional tank or an older tankless unit? James's Plumbing can help you discuss equipment options, hot water demand and installation requirements.",
+    "slab-leak-repair": "Suspect a leak beneath your concrete slab? James's Plumbing repairs slab leaks in hot-water, cold-water and drain lines.",
+    "pipe-leak-repair": "Seeing a drip, a stain or signs of a hidden leak? Tell James's Plumbing what you have noticed.",
+    "water-softener-installation": "If hard water scale is building up on your faucets or showerheads, call (817) 751-7374 about installation. Regular appointments: Monday to Friday, 8 a.m. to 5 p.m.",
+    "water-softener-repair": "Hard water back, salt not dropping or water around the unit? Tell James's Plumbing what you're seeing.",
+  } as Record<string, string>)[page.slug];
   return (
     <>
       <Ld data={servicePageSchema(page, path)} />
@@ -59,7 +68,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
           {!page.locked && (
             <p className="mb-6 text-sm text-slate-600">By {SITE.name}, Keller, TX · Last reviewed <time dateTime={SITE.lastReviewed}>{SITE.lastReviewedLabel}</time></p>
           )}
-          <TableOfContents blocks={page.body} />
+          <TableOfContents blocks={page.body} extra={ctaText ? [{ id: "faqs", text: "Frequently Asked Questions" }] : undefined} />
           <ContentBlocks blocks={page.body} />
           {!page.locked && steps && (
             <ContentBlocks
@@ -73,7 +82,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
           {!page.locked && fact && (
             <ContentBlocks blocks={[{ type: "h2", text: "What do the numbers say?", id: "data-and-sources" }, ...factBlocks(fact)]} />
           )}
-          <h2 className="mb-3 mt-12 font-display text-2xl font-bold tracking-tight text-navy md:text-3xl">Frequently Asked Questions</h2>
+          <h2 id="faqs" className="mb-3 mt-12 font-display text-2xl font-bold tracking-tight text-navy md:text-3xl">Frequently Asked Questions</h2>
           <FAQAccordion items={page.faqs} />
         </div>
         <aside className="mt-10 space-y-6 md:sticky md:top-28 md:mt-0 md:self-start">
@@ -93,7 +102,10 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
       </div>
       {!page.locked && <MoreLinks title={groupTitle} items={siblings} />}
       {!page.locked && <AreaChips items={allAreaLinks} />}
-      <CTABand label={page.ctaLabel} />
+      <CTABand
+        label={page.ctaLabel}
+        text={ctaText}
+      />
     </>
   );
 }
@@ -208,7 +220,9 @@ export function ResourceView({ post }: { post: ResourcePost }) {
         </aside>
       </div>
       <MoreLinks title={`More in ${post.category}`} items={more} />
-      <MoreLinks title="Services Related to This Guide" items={relatedSvc.filter((s) => !linked.has(s.href)).slice(0, 6)} />
+      {post.slug !== "water-heater-pilot-light-and-not-heating" && (
+        <MoreLinks title="Services Related to This Guide" items={relatedSvc.filter((s) => !linked.has(s.href)).slice(0, 6)} />
+      )}
       <AreaChips items={allAreaLinks} />
       <CTABand label="Have a Plumbing Question?" />
     </>

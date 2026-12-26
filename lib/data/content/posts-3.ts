@@ -534,91 +534,59 @@ export const postsNiches: ResourcePost[] = [
   {
     slug: "water-heater-pilot-light-and-not-heating",
     category: "Small Niches",
-    title: "Water Heater Pilot Light Out or Not Heating? Safe First Checks",
+    title: "Do Water Heaters Have Pilot Lights? Pilot Out or No Hot Water",
     metaDescription:
-      "No hot water? Here are safe first checks for gas and electric water heaters, how a pilot light works, and when to stop and call a plumber instead.",
+      "Do water heaters have pilot lights? Learn how gas, electric and tankless models differ, safe checks, and when to call a Keller plumber.",
     excerpt:
-      "A cold shower is usually one of a few simple causes. Here is what you can safely check, and where to stop.",
+      "Some water heaters have a pilot light and many do not. Find out which kind you have, what you can safely check and where to stop.",
     publishDate: "2026-11-27",
     body: [
-      {
-        type: "p",
-        text: "When the hot water stops, the cause is often simple: a pilot light that went out, a tripped breaker, or a setting that got bumped. A few checks are safe for any homeowner. Some situations, especially anything involving gas, mean you should stop and call for help.",
-      },
+      { type: "p", text: "Not all water heaters have a pilot light. Some gas heaters do, electric heaters do not, and most modern tankless units use electronic ignition. If you have no hot water, the safe checks depend on which kind you have. For hands-on help, see [water heater repair in Keller](/services/water-heater-repair/)." },
       { type: "h2", text: "Safety first: gas smell means leave" },
-      {
-        type: "p",
-        text: "If you smell gas, which smells like rotten eggs, do not try to relight anything. Do not flip switches or use a phone inside. Leave the house, then call your gas utility or 911 from outside. Do not go back in until you are told it is safe. This is not a plumbing project to push through.",
-      },
-      { type: "h2", text: "First, figure out what kind of heater you have" },
-      {
-        type: "list",
-        items: [
-          "**Gas tank:** has a burner at the bottom and a flue pipe or vent on top. Many have a small window or access panel near the bottom, with a gas control valve.",
-          "**Electric tank:** no flue, wired to a breaker, usually with two access panels on the side.",
-          "**Tankless:** a wall-mounted unit, often with a display. These usually show an error code, and the code is worth writing down.",
-        ],
-      },
-      { type: "h2", text: "Gas heater: pilot light checks" },
-      {
-        type: "p",
-        text: "A standing pilot is a small flame that ignites the main burner when the thermostat calls for heat. If it goes out, you get no hot water. Many newer units have electronic ignition instead and no standing flame, so the steps vary. The best source is the label on the heater itself, which usually has lighting instructions printed on it.",
-      },
-      {
-        type: "list",
-        items: [
-          "Check that the gas valve to the heater is open and that the control knob is set to on or pilot, not off.",
-          "Check that the thermostat dial is set to a temperature, not the lowest setting.",
-          "If the label shows a safe relighting procedure, and you do not smell gas, you may follow it exactly as printed.",
-          "If it will not stay lit after a couple of tries, stop. A pilot that keeps going out can point to a failing thermocouple, a gas supply issue, a draft problem, or a blocked flue.",
-        ],
-      },
-      {
-        type: "p",
-        text: "Do not repeatedly attempt to relight a pilot that will not stay lit. If you see soot around the burner area, scorch marks, or a yellow, lazy flame, turn the heater off and call a plumber.",
-      },
-      { type: "h2", text: "Electric heater checks" },
-      {
-        type: "list",
-        items: [
-          "Look at your breaker panel. If the water heater breaker has tripped, reset it once. If it trips again, stop and have it checked.",
-          "Many electric heaters also have a reset button on the upper thermostat. It can trip on overheating. Turn off the power at the breaker before opening any access panel, and call a plumber or electrician if you are not comfortable going further.",
-          "If you get lukewarm water, one of the two heating elements may have failed. That is a repair, not a reset.",
-        ],
-      },
-      { type: "h2", text: "Other common reasons for no hot water" },
-      {
-        type: "list",
-        items: [
-          "Sediment buildup that insulates the burner or elements. Hard water makes this worse, and our guide on [water heater maintenance](/resources/water-heater-maintenance-checklist/) covers flushing.",
-          "A failed thermostat or gas control valve.",
-          "A leak. If you see water around the base, shut off the water supply to the heater and read about a [leaking water heater](/services/water-heater-leaking/).",
-          "A tankless unit that is scaled up or showing an error code, which may need [descaling](/services/tankless-descaling/).",
-        ],
-      },
-      { type: "h2", text: "When to call a plumber" },
-      {
-        type: "p",
-        text: "Call if the pilot will not stay lit, if the breaker keeps tripping, if you see rust-colored water or leaking, if the unit makes popping or banging noises, or if you simply are not comfortable. If the tank is old and keeps having problems, a [water heater replacement](/services/water-heater-replacement/) may be a better use of money than repeated repairs. See [water heater repair](/services/water-heater-repair/) for what a diagnosis looks like.",
-      },
-      {
-        type: "p",
-        text: "James's Plumbing serves Keller and nearby cities. Call (817) 751-7374 to describe what your heater is doing.",
-      },
+      { type: "p", text: "If you smell gas, which smells like rotten eggs, do not try to relight anything. Do not flip switches or use a phone inside. Leave the house, then call your gas utility or 911 from outside. Do not go back in until you are told it is safe." },
+      { type: "h2", text: "Which kind of water heater do you have?" },
+      { type: "table", head: ["Type", "How to recognize it", "Pilot light?"], rows: [
+        ["Gas tank", "Burner at the bottom, vent pipe, gas control valve", "Some have a standing pilot; others use electronic ignition"],
+        ["Electric tank", "No vent pipe, wired to a breaker, access panels on the side", "No"],
+        ["Tankless", "Wall-mounted, often with a display", "Gas models mostly use electronic ignition; electric models have none"],
+      ] },
+      { type: "h2", text: "Do tankless water heaters have pilot lights?" },
+      { type: "p", text: "Most modern tankless water heaters do not have a standing pilot light. In a gas model, opening a hot water tap starts water flowing, and a sensor then fires the burner. Some older models may have a pilot, so check your manual. If there is no hot water, note any error code on the display. Seeing no flame does not mean the unit is faulty." },
+      { type: "citation", text: "How gas tankless heaters fire is described by", url: "https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it-works", source: "ENERGY STAR" },
+      { type: "h2", text: "Do electric water heaters have pilot lights?" },
+      { type: "p", text: "No. Electric water heaters use heating elements and thermostats, so there is no flame to light." },
+      { type: "h2", text: "How to tell if your pilot light is out" },
+      { type: "p", text: "On a gas heater with a standing pilot, you can usually see a small flame through the viewing window near the bottom of the unit. If there is no flame, the pilot may be out. Heaters with electronic ignition may show no flame between heating cycles, so read the label or manual for your model before assuming there is a problem." },
+      { type: "list", items: [
+        "Relight only if the manufacturer's instructions allow homeowners to do it and you can follow them exactly. Never try if you smell gas, see damage or are unsure.",
+        "Do not try to relight repeatedly. A pilot that will not stay lit can point to a thermocouple, gas supply, draft or venting problem.",
+        "Do not remove covers or adjust gas parts.",
+        "Soot, scorch marks or a yellow, lazy flame can mean a combustion or venting problem. Stop using the heater and have a qualified professional inspect it. If a carbon monoxide alarm sounds or anyone has symptoms of possible carbon monoxide exposure, leave the property immediately. Call 911 from outside and do not go back in until emergency responders say it is safe.",
+      ] },
+      { type: "h2", text: "Electric water heater not heating" },
+      { type: "list", items: [
+        "Check the breaker panel, only if it and the floor around you are dry. If the water heater breaker has tripped, reset it once.",
+        "If it trips again, stop resetting it and have it checked.",
+        "Do not open the heater's access panels. A failed thermostat or heating element needs diagnosis.",
+      ] },
+      { type: "h2", text: "Pilot light is on but there is no hot water" },
+      { type: "p", text: "A lit pilot does not mean the main burner is heating the water. Possible causes include a faulty thermostat or gas control, a burner problem, a gas supply problem or heavy sediment in the tank. Lukewarm water can also come from a setting that is too low. If checking the temperature setting does not help, have the heater inspected." },
+      { type: "h2", text: "Common symptoms and next steps" },
+      { type: "table", head: ["What you notice", "Possible cause", "Next step"], rows: [
+        ["Gas heater, no hot water", "Pilot, ignition or burner problem", "Check the manufacturer's guidance; arrange an inspection if it is not solved"],
+        ["Pilot keeps going out", "Thermocouple, venting or gas supply", "Stop relighting and arrange an inspection"],
+        ["Electric heater, no hot water", "Breaker, thermostat or heating element", "Check the breaker once from a dry spot"],
+        ["Lukewarm water", "Setting, heating element or sediment", "Check the setting, then arrange diagnosis"],
+        ["Water around the tank", "Leaking fitting, valve or tank", "Shut off the water supply if safe and call"],
+      ] },
+      { type: "p", text: "For water on the floor, read about a [leaking water heater](/services/water-heater-leaking/). To limit sediment, see the [water heater maintenance checklist](/resources/water-heater-maintenance-checklist/)." },
+      { type: "h2", text: "Still no hot water?" },
+      { type: "p", text: "James's Plumbing repairs gas and electric water heaters in Keller and nearby cities. Call (817) 751-7374 and describe what your heater is doing, or see [water heater repair](/services/water-heater-repair/). If an old tank keeps having problems, compare [water heater replacement](/services/water-heater-replacement/)." },
     ],
     faqs: [
-      {
-        q: "Why does my pilot light keep going out?",
-        a: "Common causes include a worn thermocouple, a dirty pilot orifice, drafts, or a venting problem. Because gas is involved, have it checked rather than relighting repeatedly.",
-      },
-      {
-        q: "Is it safe to relight a pilot light myself?",
-        a: "If you smell no gas and the heater's label gives instructions, many homeowners do. If you smell gas, or you are unsure, leave and call your gas utility or a plumber.",
-      },
-      {
-        q: "My electric water heater has no hot water. What is the first thing to check?",
-        a: "Check the breaker. Reset it once if tripped. If it trips again or the water is still cold, call for help.",
-      },
+      { q: "Why does my pilot light keep going out?", a: "Common causes include a worn thermocouple, a dirty pilot opening, drafts or a venting problem. Because gas is involved, have it checked instead of relighting it repeatedly." },
+      { q: "Is it safe to relight a pilot light myself?", a: "Only if the manufacturer's instructions allow it and you can follow them exactly. Never try if you smell gas, see damage or are unsure. If you smell gas, leave and call your gas utility or 911." },
+      { q: "My electric water heater has no hot water. What should I check first?", a: "Check the breaker, only from a dry spot. Reset it once if it has tripped. If it trips again or the water stays cold, call for help." },
     ],
     related: [
       "/services/water-heater-repair/",

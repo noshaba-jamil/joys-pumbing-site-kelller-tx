@@ -737,7 +737,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     metaDescription:
       "Tankless water heater flush and descaling in Keller, TX removes mineral buildup, restores flow, and helps prevent error codes. Call (817) 751-7374.",
     h1: "Tankless Descaling in Keller, TX",
-    intro: "If your tankless unit is throwing errors, running lukewarm, or losing flow, scale inside the heat exchanger is the first thing to check.",
+    intro: "If your tankless water heater shows error codes, runs lukewarm or has reduced flow, mineral scale is one possible cause. Other problems can look similar, so proper diagnosis matters.",
     body: [
       { type: "p", text: "Minerals in hard water bake onto the inside of a tankless heater's heat exchanger every time it fires. Over time that scale narrows the passages, so the unit works harder to heat less water, and eventually it shuts down on errors." },
       { type: "h2", text: "Signs your unit needs descaling" },

@@ -35,7 +35,7 @@ export function Hero({
     <section className="relative isolate overflow-hidden bg-dark text-white">
       {/* Photo sits on the right and fades into the dark green on the left (full-bleed behind text on mobile) */}
       <div className="absolute inset-y-0 right-0 -z-20 w-full lg:w-[64%]">
-        <Image src={image.url} alt="" fill priority sizes="(min-width: 1024px) 64vw, 100vw" className="object-cover object-[50%_30%]" />
+        <Image src={image.url} alt={image.alt} fill loading="eager" fetchPriority="high" sizes="(min-width: 1024px) 64vw, 100vw" className="object-cover object-[50%_30%]" />
       </div>
       <div className="absolute inset-0 -z-10 bg-dark/80 lg:bg-transparent" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-dark via-dark/70 to-transparent lg:via-dark/55 lg:from-[36%]" />
@@ -90,13 +90,13 @@ export function SectionHeading({ children, kicker }: { children: ReactNode; kick
   );
 }
 
-export function CTABand({ label }: { label: string }) {
+export function CTABand({ label, text = SITE.tagline }: { label: string; text?: string }) {
   return (
     <section className="bg-navy text-white">
       <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 py-14 md:flex-row md:items-center">
         <div>
           <h2 className="max-w-xl font-display text-3xl font-bold tracking-tight md:text-4xl">{label}</h2>
-          <p className="mt-2 text-white/75">{SITE.tagline}</p>
+          <p className="mt-2 max-w-xl text-white/75">{text}</p>
         </div>
         <div className="flex flex-wrap gap-3">
           <a href={`tel:${SITE.phoneTel}`} className="rounded-xl bg-accent px-6 py-3.5 font-semibold text-black transition hover:brightness-95">

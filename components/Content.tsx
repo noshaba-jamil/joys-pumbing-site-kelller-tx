@@ -44,8 +44,8 @@ export function Inline({ text }: { text: string }): JSX.Element {
 export const slugify = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // "On this page" jump links — shown only for longer pages (4+ sections).
-export function TableOfContents({ blocks }: { blocks: ContentBlock[] }) {
-  const heads = blocks.filter((b): b is Extract<ContentBlock, { type: "h2" }> => b.type === "h2");
+export function TableOfContents({ blocks, extra = [] }: { blocks: ContentBlock[]; extra?: { id: string; text: string }[] }) {
+  const heads: { id?: string; text: string }[] = [...blocks.filter((b): b is Extract<ContentBlock, { type: "h2" }> => b.type === "h2"), ...extra];
   if (heads.length < 4) return null;
   return (
     <nav aria-label="On this page" className="mb-8 rounded-2xl border border-fresh/20 bg-surface p-5">

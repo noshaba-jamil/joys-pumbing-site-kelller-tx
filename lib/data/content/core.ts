@@ -171,7 +171,7 @@ export const corePages: Record<string, PlainPage> = {
           "**Access.** Slab foundations, crawlspaces, tight attics and finished walls add labor.",
           "**Materials.** Pipe type, fixture grade and equipment brand tier change the total.",
           "**Permits and code.** Water heaters, gas, sewer and repipe work may need a permit through the city.",
-          "**Timing.** Evening, weekend and urgent calls can cost more at many companies. Ask before you book.",
+          "**Timing.** Evening, weekend and urgent calls can cost more at many companies. James's Plumbing has no extra charge for emergency service, including nights, weekends and holidays. The repair itself is still charged.",
         ],
       },
       { type: "h2", text: "How to Read a Plumbing Estimate" },
@@ -221,7 +221,7 @@ export const corePages: Record<string, PlainPage> = {
       },
       {
         q: "Does an emergency call cost more?",
-        a: "At many companies urgent, evening or weekend work costs more. Ask about this when you call so there are no surprises.",
+        a: "Not for emergency service at James's Plumbing. There is no extra charge for nights, weekends or holidays. The repair itself is still charged and depends on the work, so ask about the price before it starts. Some other companies do charge more, so ask when you call around.",
       },
       {
         q: "How do I know a plumbing quote is fair?",

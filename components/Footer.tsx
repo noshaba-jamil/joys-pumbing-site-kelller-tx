@@ -21,6 +21,7 @@ const softenerLinks: [string, string][] = [
 
 const topServices: [string, string][] = [
   ["Water Heater Repair", "/services/water-heater-repair/"],
+  ["Water Heater Replacement", "/services/water-heater-replacement/"],
   ["Slab Leak Repair", "/services/slab-leak-repair/"],
   ["Pipe Leak Repair", "/services/pipe-leak-repair/"],
   ["Kitchen Plumbing", "/services/faucet-repair-installation/"],

@@ -17,7 +17,7 @@ export const groupSteps: Record<string, GroupSteps> = {
   },
   "Water Heaters": {
     lead: "When a water heater misbehaves, make it safe first, then identify the symptom. Leaks, no hot water and unusual noises each point to different causes, so the first few steps below keep you safe while you gather clues.",
-    steps: ["If water is leaking, turn off power to an electric unit or set a gas unit to off, and close the cold supply valve.", "Note the symptom: no hot water, lukewarm water, noise, leak or odor.", "Check the breaker or pilot light status without opening any panels.", CALL, "Keep the model label details handy, such as capacity and fuel type."],
+    steps: ["If water is leaking, keep away from wet electrical equipment and do not touch switches or controls in a wet area. Close the cold supply valve only if you can reach it safely. If you smell gas, leave and call 911 or your gas utility from outside.", "Note the symptom: no hot water, lukewarm water, noise, leak or odor.", "Do not remove access panels or attempt electrical or gas system checks.", CALL, "Keep the model label details handy, such as capacity and fuel type."],
   },
   "Leaks & Pipes": {
     lead: "To confirm and contain a leak, find the shutoff, check the meter and limit damage. A quick meter test tells you whether water is escaping somewhere in the system, even when nothing is visibly wet.",
