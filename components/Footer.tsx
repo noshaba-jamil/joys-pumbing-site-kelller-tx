@@ -17,6 +17,11 @@ const socialIcons: Record<string, IconType> = {
 const softenerLinks: [string, string][] = [
   ["Water Softener Installation", "/services/water-softener-installation/"],
   ["Water Softener Repair", "/services/water-softener-repair/"],
+  ["Water Softener Replacement", "/services/water-softener-replacement/"],
+  ["Salt-Free Water Conditioners", "/services/salt-free-water-conditioners/"],
+  ["Whole-House Water Filtration", "/services/whole-house-water-filtration/"],
+  ["Reverse Osmosis Systems", "/services/reverse-osmosis/"],
+  ["Commercial Water Softeners", "/commercial-plumbing/commercial-water-softeners/"],
 ];
 
 const topServices: [string, string][] = [
@@ -38,7 +43,7 @@ export default function Footer() {
             <Logo plate className="h-14 w-auto" />
           </div>
           <p className="mb-2 text-sm font-semibold text-accent">{SITE.tagline}</p>
-          <p className="text-sm leading-relaxed text-white/60">Water softener installation and repair, plus residential and commercial plumbing in Keller, TX.</p>
+          <p className="text-sm leading-relaxed text-white/60">Water treatment and softener services, plus residential and commercial plumbing in Keller, TX.</p>
           <address className="mt-4 text-sm not-italic text-white/70">
             <strong className="text-white">{SITE.name}</strong>
             <br />
@@ -67,12 +72,12 @@ export default function Footer() {
         </div>
 
         <div>
-          <p className="mb-3 text-sm font-bold uppercase tracking-wider text-accent">Water Softeners</p>
+          <p className="mb-3 text-sm font-bold uppercase tracking-wider text-accent">Water Treatment</p>
           <ul className="space-y-2 text-sm">
             {softenerLinks.map(([label, href]) => (
               <li key={href}><Link href={href} className="hover:text-white">{label}</Link></li>
             ))}
-            <li><Link href={SITE.quotePath} className="font-semibold text-accent hover:underline">Get a Softener Estimate</Link></li>
+            <li><Link href={SITE.quotePath} className="font-semibold text-accent hover:underline">Request a Water Treatment Estimate</Link></li>
           </ul>
         </div>
 

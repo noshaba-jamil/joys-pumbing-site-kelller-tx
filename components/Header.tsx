@@ -62,7 +62,7 @@ export default function Header() {
 
           <div className="relative" onMouseEnter={() => setOpen("softeners")}>
             <Link href="/services/water-softener-installation/" className={`flex items-center gap-1 ${linkCls("/services/water-softener")}`} onClick={close}>
-              Water Softeners <Chevron />
+              Water Treatment <Chevron />
             </Link>
             {open === "softeners" && (
               <div className="absolute left-0 top-full w-72 rounded-b-2xl border border-black/10 bg-white p-5 shadow-xl">
@@ -72,7 +72,7 @@ export default function Header() {
                   ))}
                 </ul>
                 <Link href={SITE.quotePath} onClick={close} className="mt-4 block rounded-xl bg-accent px-4 py-2.5 text-center text-sm font-semibold text-black">
-                  Get a Softener Estimate
+                  Request a Water Treatment Estimate
                 </Link>
               </div>
             )}
@@ -139,11 +139,11 @@ export default function Header() {
               <Link href="/services/" className="block py-1.5 font-semibold text-brand" onClick={close}>View all services →</Link>
             </Accordion>
 
-            <Accordion label="Water Softeners" open={mobileSection === "softeners"} onToggle={() => setMobileSection(mobileSection === "softeners" ? null : "softeners")}>
+            <Accordion label="Water Treatment" open={mobileSection === "softeners"} onToggle={() => setMobileSection(mobileSection === "softeners" ? null : "softeners")}>
               {softenerMenu.map((l) => (
                 <Link key={l.path} href={l.path} className="block py-1.5 text-ink" onClick={close}>{l.label}</Link>
               ))}
-              <Link href={SITE.quotePath} className="mt-2 block font-semibold text-brand" onClick={close}>Get a Softener Estimate →</Link>
+              <Link href={SITE.quotePath} className="mt-2 block font-semibold text-brand" onClick={close}>Request a Water Treatment Estimate →</Link>
             </Accordion>
 
             <Accordion label="Service Areas" open={mobileSection === "areas"} onToggle={() => setMobileSection(mobileSection === "areas" ? null : "areas")}>

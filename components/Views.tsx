@@ -47,6 +47,12 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
     "pipe-leak-repair": "Seeing a drip, a stain or signs of a hidden leak? Tell James's Plumbing what you have noticed.",
     "water-softener-installation": "If hard water scale is building up on your faucets or showerheads, call (817) 751-7374 about installation. Regular appointments: Monday to Friday, 8 a.m. to 5 p.m.",
     "water-softener-repair": "Hard water back, salt not dropping or water around the unit? Tell James's Plumbing what you're seeing.",
+    "water-softener-replacement": "Tell James's Plumbing about your current softener, its age and the problems you've noticed.",
+    "salt-free-water-conditioners": "Tell James's Plumbing about your water concerns and your current plumbing setup.",
+    "whole-house-water-filtration": "Tell James's Plumbing what you've noticed about your water's taste, smell or sediment.",
+    "reverse-osmosis": "Tell James's Plumbing about your drinking water concerns and the space under your sink.",
+    "commercial-water-softeners": "Tell James's Plumbing about your business, your water use and any problems with your current system.",
+    "apartments-multifamily": "Managing an apartment property with a plumbing problem? Call James's Plumbing about the affected units or shared systems.",
   } as Record<string, string>)[page.slug];
   return (
     <>
@@ -61,7 +67,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
         urgent={page.slug === "emergency-plumber"}
         image={imageForService(page.slug, page.group)}
         softener={page.slug === "water-softener-installation"}
-        eyebrow={isSoftener ? "Water Softeners" : page.group}
+        eyebrow={page.slug === "reverse-osmosis" || page.slug === "whole-house-water-filtration" || page.slug === "commercial-water-softeners" ? "Water Treatment" : isSoftener ? "Water Softeners" : page.group}
       />
       <div className="mx-auto max-w-6xl px-4 py-12 md:grid md:grid-cols-3 md:gap-12">
         <div className="md:col-span-2">
@@ -87,7 +93,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
         </div>
         <aside className="mt-10 space-y-6 md:sticky md:top-28 md:mt-0 md:self-start">
           <ContactCard />
-          <RelatedLinks paths={page.related} title="Related Services & Guides" />
+          <RelatedLinks paths={page.related} title={page.slug === "commercial-water-softeners" ? "Related Plumbing & Water Treatment Services" : "Related Services & Guides"} />
           {!isSoftener && !page.locked && <SoftenerPromo />}
           <div className="rounded-2xl border border-black/10 bg-white p-5 text-sm">
             <p className="font-display text-lg font-semibold text-navy">Explore the site</p>

@@ -57,3 +57,6 @@ main a:not([class]) {
     animation-duration: 0.01ms !important;
   }
 }
+
+.bg-dark .text-accent { color: #ffb066; }
+footer a[href^="tel:"], footer a[href^="mailto:"] { display: inline-block; padding-block: 4px; }

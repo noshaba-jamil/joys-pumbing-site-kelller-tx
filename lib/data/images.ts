@@ -1,4 +1,6 @@
 // Your photos live in /public/images/ as .webp files.
+import { serviceAlts } from "./own-images";
+
 export type SiteImage = { url: string; alt: string; source: string };
 
 // Edit each alt text so it matches what the photo actually shows.
@@ -56,6 +58,10 @@ const bySlug: Record<string, keyof typeof lib> = {
 
 export const images = lib;
 export function imageForService(slug: string, group: string): SiteImage {
+  // A page's own photo wins; otherwise the category photo is used.
+  if (Object.prototype.hasOwnProperty.call(serviceAlts, slug)) {
+    return { url: `/images/services/${slug}.webp`, alt: serviceAlts[slug], source: "" };
+  }
   return lib[bySlug[slug] ?? byGroup[group] ?? "plumber"];
 }
 

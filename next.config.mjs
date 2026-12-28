@@ -8,6 +8,8 @@ const nextConfig = {
       // The old Keller page is consolidated into the homepage. Both forms are listed so either URL matches.
       { source: "/keller-tx-plumber", destination: "/", statusCode: 301 },
       { source: "/keller-tx-plumber/", destination: "/", statusCode: 301 },
+      // Alternate address for the reverse osmosis page.
+      { source: "/services/reverse-osmosis-systems/", destination: "/services/reverse-osmosis/", statusCode: 301 },
     ];
   },
   async headers() {

@@ -196,7 +196,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     metaDescription:
       "Slow or clogged drains in Keller, TX? James's Plumbing clears sinks, tubs, showers, and lines with the right tool for the blockage. Call (817) 751-7374.",
     h1: "Drain Cleaning in Keller, TX",
-    intro: "A slow drain is a warning. We clear the blockage and find out why it formed, so it doesn't come back in a month.",
+    intro: "A slow or recurring drain may mean buildup or a blockage in the line. Drain cleaning addresses the restriction and helps restore proper drainage.",
     body: [
       { type: "p", text: "Pouring a bottle of chemical cleaner down a drain might open a path for a day, but it rarely removes what built up on the pipe wall, and the chemicals can damage older pipes and hurt anyone who has to work on the line later. Mechanical cleaning removes the material itself." },
       { type: "h2", text: "Signs a drain needs cleaning" },
@@ -290,7 +290,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     metaDescription:
       "Hydro jetting in Keller, TX uses high-pressure water to scour grease, scale, and roots from drain and sewer lines. Call James's Plumbing at (817) 751-7374.",
     h1: "Hydro Jetting in Keller, TX",
-    intro: "High-pressure water cleans the entire pipe wall instead of poking a hole through the clog, which makes it the best fix for heavy buildup and recurring blockages.",
+    intro: "Hydro jetting uses high-pressure water to clean buildup from suitable drain and sewer lines. It can help with grease, debris and recurring blockages, after the pipe's condition is considered.",
     body: [
       { type: "p", text: "A cable machine punches through a clog. It leaves a channel but often leaves the grease, scale, and sludge stuck to the pipe wall. Hydro jetting sends a hose with a specialized nozzle through the line and uses pressurized water to scour the pipe clean all the way around." },
       { type: "h2", text: "When hydro jetting makes sense" },
@@ -335,7 +335,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     metaDescription:
       "See what's really wrong with your sewer line. James's Plumbing in Keller, TX offers sewer camera inspections for clogs, buyers, and repair planning.",
     h1: "Sewer Camera Inspection in Keller, TX",
-    intro: "A waterproof camera on a flexible cable shows the inside of your sewer line, so repairs are based on what's there, not on guesses.",
+    intro: "A sewer camera inspection helps examine the inside of a sewer line and identify conditions that may need repair.",
     body: [
       { type: "p", text: "Your sewer line is buried, which makes guessing expensive. A camera inspection answers the key questions: where is the blockage, what is causing it, is the pipe damaged, and how much of the line needs work." },
       { type: "h2", text: "What the camera can find" },
@@ -381,7 +381,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     metaDescription:
       "Cracked, collapsed, or sagging sewer line in Keller, TX? James's Plumbing diagnoses the damage and repairs or replaces it. Call (817) 751-7374.",
     h1: "Sewer Line Repair in Keller, TX",
-    intro: "A damaged sewer line won't fix itself. We locate the failure, explain the options, and repair only as much pipe as the problem requires.",
+    intro: "A damaged sewer line can cause recurring backups and drainage problems. Repair depends on the condition and location of the damage.",
     body: [
       { type: "p", text: "Sewer lines fail slowly, then suddenly. A hairline crack becomes root intrusion, which becomes a clog, which becomes a backup. Repair makes sense when cleaning no longer holds, or when a camera shows damage that cleaning can't fix." },
       { type: "h2", text: "Signs of a damaged sewer line" },
@@ -574,7 +574,7 @@ const servicesEmergencyDrainsHeaters_RAW: ServicePage[] = [
     metaDescription:
       "Keep your restaurant's kitchen drains flowing and stay on top of inspections. James's Plumbing handles grease trap cleaning in Keller, TX and nearby.",
     h1: "Grease Trap Cleaning in Keller, TX",
-    intro: "A full grease trap means smell, slow sinks, and potential fines. Scheduled cleaning keeps your kitchen drains moving and your inspections clean.",
+    intro: "Grease traps collect fats, oils and grease from commercial kitchen wastewater. Regular cleaning helps manage buildup and keep drains flowing.",
     body: [
       { type: "p", text: "Grease traps and interceptors catch fats, oils, and grease before they reach the sewer. When they fill, grease passes through, hardens in the pipes, and causes blockages that affect both your building and the city's lines. Many cities regulate how often they must be cleaned." },
       { type: "h2", text: "Signs it's time" },
