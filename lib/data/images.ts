@@ -26,7 +26,7 @@ const lib = {
   pump: own("outdoor-pump", "Plumber servicing a water pump outside a house"),
   plumber: own("plumber-at-work", "Plumber measuring a pipe with tools nearby"),
   about: own("about-plumber", "Plumber standing in a residential driveway"),
-  commercial: own("commercial", "Plumber working on pipes in a commercial kitchen"),
+  commercial: { url: "/images/commercial.jpeg", alt: "Plumber working on pipes in a commercial kitchen", source: "" },
 };
 
 const byGroup: Record<string, keyof typeof lib> = {

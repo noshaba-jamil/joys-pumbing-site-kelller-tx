@@ -182,7 +182,7 @@ export function ServiceCard({ service, href }: { service: ServicePage; href: str
       className="group block overflow-hidden rounded-xl border border-black/10 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md"
     >
       <div className="relative h-36 w-full overflow-hidden bg-surface">
-        <Image src={img.url} alt="" fill sizes="(min-width: 1024px) 360px, 90vw" className="object-cover transition duration-300 group-hover:scale-105" />
+        <Image src={img.url} alt={img.alt} fill sizes="(min-width: 1024px) 360px, 90vw" className="object-cover transition duration-300 group-hover:scale-105" />
       </div>
       <div className="p-5">
         <h3 className="flex items-center justify-between font-display text-xl font-bold text-navy group-hover:text-brand">
