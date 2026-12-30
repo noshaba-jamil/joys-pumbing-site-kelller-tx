@@ -196,8 +196,8 @@ export function ServiceCard({ service, href }: { service: ServicePage; href: str
 }
 
 // Compact link list for any `related` paths.
-export function RelatedLinks({ paths, title = "Related" }: { paths: string[]; title?: string }) {
-  const items = paths.map(getInfo).filter(Boolean);
+export function RelatedLinks({ paths, title = "Related", overrides = {} }: { paths: string[]; title?: string; overrides?: Record<string, { label?: string; blurb?: string }> }) {
+  const items = paths.map(getInfo).filter(Boolean).map((it) => ({ ...it!, ...overrides[it!.path] }));
   if (items.length === 0) return null;
   return (
     <div className="rounded-xl border border-black/10 bg-white p-5">

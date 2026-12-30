@@ -39,6 +39,11 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   const groupTitle = path.startsWith("/commercial-plumbing/") ? "More Commercial Plumbing" : `More ${page.group} Services`;
   const steps = groupSteps[page.group];
   const fact = groupFacts[page.group];
+  // Pages with their own steps and related list skip the auto steps, statistics and extra links.
+  const tidy = page.slug === "drain-cleaning" || page.slug === "sewer-line-repair";
+  // Review date for this page only; other pages keep the site-wide date.
+  const reviewed = tidy ? "2026-12-30" : SITE.lastReviewed;
+  const reviewedLabel = tidy ? "December 30, 2026" : SITE.lastReviewedLabel;
   // Page-specific closing text; pages listed here also get an FAQ link in "On this page".
   const ctaText = ({
     "water-heater-replacement": "Whether you're replacing an aging tank, installing a tankless system or considering a gas-to-electric conversion, James's Plumbing can help you discuss your replacement options.",
@@ -57,7 +62,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   return (
     <>
       <Ld data={servicePageSchema(page, path)} />
-      {!page.locked && <Ld data={pageFreshnessSchema(page.h1, path)} />}
+      {!page.locked && <Ld data={{ ...pageFreshnessSchema(page.h1, path), dateModified: reviewed }} />}
       <Ld data={faqPageSchema(page.faqs)} />
       <Ld data={breadcrumbSchema([...items.slice(0, -1), { label: page.navLabel, href: path }])} />
       <Breadcrumbs items={items} />
@@ -72,11 +77,11 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
       <div className="mx-auto max-w-6xl px-4 py-12 md:grid md:grid-cols-3 md:gap-12">
         <div className="md:col-span-2">
           {!page.locked && (
-            <p className="mb-6 text-sm text-slate-600">By {SITE.name}, Keller, TX · Last reviewed <time dateTime={SITE.lastReviewed}>{SITE.lastReviewedLabel}</time></p>
+            <p className="mb-6 text-sm text-slate-600">By {SITE.name}, Keller, TX · Last reviewed <time dateTime={reviewed}>{reviewedLabel}</time></p>
           )}
           <TableOfContents blocks={page.body} extra={ctaText ? [{ id: "faqs", text: "Frequently Asked Questions" }] : undefined} />
           <ContentBlocks blocks={page.body} />
-          {!page.locked && steps && (
+          {!page.locked && !tidy && steps && (
             <ContentBlocks
               blocks={[
                 { type: "h2", text: `What are the first steps to take for ${page.navLabel.toLowerCase()}?`, id: "first-steps" },
@@ -85,7 +90,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
               ]}
             />
           )}
-          {!page.locked && fact && (
+          {!page.locked && !tidy && fact && (
             <ContentBlocks blocks={[{ type: "h2", text: "What do the numbers say?", id: "data-and-sources" }, ...factBlocks(fact)]} />
           )}
           <h2 id="faqs" className="mb-3 mt-12 font-display text-2xl font-bold tracking-tight text-navy md:text-3xl">Frequently Asked Questions</h2>
@@ -93,7 +98,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
         </div>
         <aside className="mt-10 space-y-6 md:sticky md:top-28 md:mt-0 md:self-start">
           <ContactCard />
-          <RelatedLinks paths={page.related} title={page.slug === "commercial-water-softeners" ? "Related Plumbing & Water Treatment Services" : "Related Services & Guides"} />
+          <RelatedLinks paths={page.related} overrides={tidy ? { "/services/garbage-disposal/": { label: "Garbage Disposal Repair", blurb: "A disposal that hums, leaks or stops draining may need repair. James's Plumbing provides garbage disposal repair." } } : undefined} title={page.slug === "commercial-water-softeners" ? "Related Plumbing & Water Treatment Services" : tidy ? "Related Drain & Sewer Services" : "Related Services & Guides"} />
           {!isSoftener && !page.locked && <SoftenerPromo />}
           <div className="rounded-2xl border border-black/10 bg-white p-5 text-sm">
             <p className="font-display text-lg font-semibold text-navy">Explore the site</p>
@@ -106,7 +111,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
           </div>
         </aside>
       </div>
-      {!page.locked && <MoreLinks title={groupTitle} items={siblings} />}
+      {!page.locked && !tidy && <MoreLinks title={groupTitle} items={siblings} />}
       {!page.locked && <AreaChips items={allAreaLinks} />}
       <CTABand
         label={page.ctaLabel}
