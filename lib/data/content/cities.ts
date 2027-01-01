@@ -324,7 +324,7 @@ export const cities: LocationPage[] = [
     slug: "north-richland-hills-tx",
     name: "North Richland Hills",
     h1: "Plumber in North Richland Hills, TX",
-    title: "Plumber in North Richland Hills, TX | James's",
+    title: "Plumber in North Richland Hills, TX | James's Plumbing",
     metaDescription:
       "North Richland Hills, TX plumbing: drains, sewer lines, water heaters, repiping and water softener installation from James's Plumbing in nearby Keller.",
     intro:
@@ -390,7 +390,7 @@ export const cities: LocationPage[] = [
     slug: "fort-worth-alliance-tx",
     name: "Fort Worth Alliance",
     h1: "Plumber in Fort Worth Alliance, TX",
-    title: "Plumber in Fort Worth Alliance, TX | James's",
+    title: "Plumber in Fort Worth Alliance, TX | James's Plumbing",
     metaDescription:
       "Plumbing for the Alliance area of north Fort Worth: new-home water softeners, commercial plumbing, water heaters and leak repair from James's Plumbing in Keller.",
     intro:

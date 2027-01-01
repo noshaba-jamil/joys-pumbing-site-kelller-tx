@@ -10,7 +10,6 @@ import { postsSoftenersCosts } from "@/lib/data/content/posts-1";
 import { postsConditionsDecisions } from "@/lib/data/content/posts-2";
 import { postsNiches } from "@/lib/data/content/posts-3";
 import { corePages } from "@/lib/data/content/core";
-import { enrichFaqs, cityRelated } from "@/lib/data/enrich";
 
 export { keller, cities, commercialHub, corePages };
 
@@ -54,13 +53,6 @@ for (const l of locations) pageIndex[locationPath(l)] = { path: locationPath(l),
 for (const r of resources) pageIndex[resourcePath(r)] = { path: resourcePath(r), label: r.title, blurb: r.excerpt, kind: "resource" };
 
 export const getInfo = (path: string) => pageIndex[path];
-
-// Lengthen short FAQ answers with a useful related link (skips owner-approved locked pages).
-for (const s of [...allServicePages, ...commercial]) {
-  if (!s.locked) s.faqs = enrichFaqs(s.faqs, s.related, s.slug, (p) => pageIndex[p]?.label);
-}
-for (const l of [keller, ...locations]) l.faqs = enrichFaqs(l.faqs, cityRelated, locationPath(l), (p) => pageIndex[p]?.label);
-for (const r of resources) if (r.faqs) r.faqs = enrichFaqs(r.faqs, r.related, r.slug, (p) => pageIndex[p]?.label);
 
 // ---- Menu structure: 10 groups in the Services mega menu ----
 export type MenuLink = { path: string; label: string };

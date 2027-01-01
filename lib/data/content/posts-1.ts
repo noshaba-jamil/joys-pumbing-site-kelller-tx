@@ -483,12 +483,12 @@ export const postsSoftenersCosts: ResourcePost[] = [
     category: "Costs",
     title: "How Much Does a Plumber Cost per Hour in Texas?",
     metaDescription:
-      "General market estimates for plumber hourly rates in Texas and the DFW area, why flat-rate pricing is common, and what affects what you pay. Not a quote.",
-    excerpt: "Hourly rates vary widely. Here is what shapes them, what is typical and how to avoid surprises.",
+      "Texas plumbers commonly charge about $75 to $200 an hour, and more after hours. See what the rate covers, common extra fees and how to compare estimates.",
+    excerpt: "Commonly about $75 to $200 an hour, more after hours. Here is what the rate covers and how to avoid surprises.",
     publishDate: DATE,
     body: [
       { type: "note", text: "Figures here are general Texas and DFW market estimates for planning. They are not James's Plumbing's rates or quotes. Actual pricing comes from a written estimate." },
-      { type: "p", text: "Plumbers in Texas commonly charge roughly $75 to $200 per hour, with after-hours work often priced at a premium. Many companies quote a flat rate for a defined job instead. Plumbers in Texas commonly charge either by the hour or by flat rate for a defined job. Both are normal. What matters is understanding what is included so you can compare fairly." },
+      { type: "p", text: "**Plumbers in Texas commonly charge about $75 to $200 per hour.** Nights, weekends and holidays often cost 1.5 to 2 times that. Many companies quote a flat price for the whole job instead of an hourly rate. Both are normal, so ask what is included before you compare." },
       { type: "h2", text: "What are typical plumber hourly rates in Texas?" },
       { type: "table", head: ["Type of work", "General market range (per hour)", "Notes"], rows: [
         ["Standard repair or service call", "Roughly $75 to $200", "Varies by company size and overhead"],
@@ -497,6 +497,9 @@ export const postsSoftenersCosts: ResourcePost[] = [
         ["After-hours or emergency", "Commonly a premium, sometimes 1.5x to 2x", "Ask before the visit"],
       ] },
       { type: "p", text: "In larger metro areas like DFW, rates trend toward the middle and upper parts of typical ranges, but this is a broad observation, not a rule." },
+      { type: "h2", text: "Why is the rate higher than a plumber's wage?" },
+      { type: "p", text: "The hourly rate is not what the plumber takes home. Across the United States, plumbers, pipefitters and steamfitters earned an average of **$34.70 an hour** in May 2025. The rest of the rate goes toward the truck, tools, insurance, office staff, travel between jobs and the company's profit." },
+      { type: "citation", text: "Wage figure from the", url: "https://www.bls.gov/news.release/ocwage.htm", source: "U.S. Bureau of Labor Statistics, Occupational Employment and Wages, May 2025" },
       { type: "h2", text: "Hourly vs flat rate" },
       { type: "list", items: [
         "**Hourly:** you pay for time. Better for open-ended diagnostic work. Ask about minimums and how travel time is counted.",
@@ -589,12 +592,13 @@ export const postsSoftenersCosts: ResourcePost[] = [
     category: "Costs",
     title: "Slab Leak Repair Cost in Keller, TX: What to Expect",
     metaDescription:
-      "General market estimates for slab leak repair in Texas: detection, spot repair, rerouting and repiping, plus what changes the cost. Not a James's quote.",
-    excerpt: "Slab leaks are among the pricier plumbing repairs. Here is how the cost depends on the method you choose.",
+      "Slab leak repair commonly runs about $1,500 to $6,000 in Texas, plus $150 to $600 to find the leak. Compare spot repair, rerouting and repiping costs.",
+    excerpt: "Commonly about $1,500 to $6,000 for one leak. Here is how the cost depends on the method you choose.",
     publishDate: DATE,
     body: [
       { type: "note", text: "Dollar amounts are general Texas and DFW market estimates, shown to help you plan and to understand the options. They are not quotes from James's Plumbing. A written estimate after leak detection is what sets your real price." },
-      { type: "p", text: "A slab leak is a leak in a water line that runs in or under your concrete foundation. In North Texas, shifting clay soil can stress pipes, and slab leaks are a known issue. The cost depends mostly on which repair method fits your home." },
+      { type: "p", text: "**Fixing one slab leak in Texas commonly costs about $1,500 to $6,000.** Opening the slab to repair one spot is usually at the lower end, and running a new pipe overhead is usually higher. Finding the leak often adds $150 to $600. Repiping the whole house can pass $10,000." },
+      { type: "p", text: "A slab leak is a leak in a water line that runs in or under your concrete foundation. In North Texas, shifting clay soil can stress those pipes. The cost depends mostly on which repair method fits your home." },
       { type: "h2", text: "Step 1: Find the leak" },
       { type: "p", text: "Before any repair, the leak must be located. Detection may use acoustic listening gear, pressure testing and thermal methods. This step often has its own fee, which some companies credit toward repair. See [leak detection](/services/leak-detection/) and [signs of a slab leak](/resources/signs-of-a-slab-leak/)." },
       { type: "table", head: ["Stage", "General market range", "Notes"], rows: [
@@ -608,6 +612,12 @@ export const postsSoftenersCosts: ResourcePost[] = [
         ["Whole-house repipe", "Often several thousand to $10,000+", "Multiple leaks or failing pipe throughout"],
       ] },
       { type: "p", text: "See [slab leak repair](/services/slab-leak-repair/), [under-slab pipe rerouting](/services/under-slab-pipe-rerouting/) and [repiping](/services/repiping/) for how each works." },
+      { type: "h2", text: "Which repair makes sense for your home?" },
+      { type: "list", items: [
+        "**First leak, pipes in good shape:** ask for a spot repair price and a reroute price, then compare both with the cost of fixing the floor.",
+        "**Leak under tile, cabinets or a shower:** a reroute may cost more in plumbing but leave the floor alone.",
+        "**Second or third leak on old copper:** price a repipe too. Paying for one spot repair after another can add up to more.",
+      ] },
       { type: "h2", text: "What changes the total" },
       { type: "list", items: [
         "Depth, location and how much flooring or tile must be removed and replaced.",
@@ -622,7 +632,7 @@ export const postsSoftenersCosts: ResourcePost[] = [
       { type: "p", text: "A hidden leak wastes water, can undermine flooring and invites mold. If you notice a spike in your water bill, warm spots on the floor or the sound of running water when everything is off, call about a possible leak. See [pipe leak repair](/services/pipe-leak-repair/) and [slab leak repair](/services/slab-leak-repair/). Call (817) 751-7374." },
     ],
     faqs: [
-      { q: "Can a slab leak be fixed without breaking the concrete?", a: "Sometimes by rerouting lines overhead or lining pipes, depending on the situation." },
+      { q: "Can a slab leak be fixed without breaking the concrete?", a: "Sometimes. A plumber may be able to run a new line through the walls or attic and leave the old pipe unused. Lining the pipe is another option if its condition allows." },
       { q: "Does a slab leak mean I need to repipe?", a: "Not always. One isolated leak may be repaired, but repeated leaks suggest the pipe is aging out." },
       { q: "Will the leak get worse?", a: "It usually does, and water can damage floors and the foundation area over time." },
     ],
@@ -633,12 +643,12 @@ export const postsSoftenersCosts: ResourcePost[] = [
     category: "Costs",
     title: "Water Heater Replacement Cost in Keller, TX",
     metaDescription:
-      "General Texas market estimates for replacing a tank or tankless water heater, what installation involves and what changes the price. Not a James's quote.",
-    excerpt: "Tank or tankless, gas or electric: the choices that move the price of a new water heater.",
+      "A standard tank water heater commonly costs about $1,200 to $2,800 installed, and gas tankless $3,000 to $6,500 or more. See Keller permit rules and extras.",
+    excerpt: "Commonly about $1,200 to $2,800 for a standard tank and $3,000 to $6,500 or more for gas tankless. Here is what moves the price.",
     publishDate: DATE,
     body: [
       { type: "note", text: "Figures are general market estimates for Texas and DFW to help you plan. They are not quotes from James's Plumbing. Your price comes from a written estimate for your home." },
-      { type: "p", text: "Most replacement quotes combine the heater itself, installation labor and the extras required to meet code or fit your space. Understanding those pieces makes it easier to compare offers." },
+      { type: "p", text: "**Replacing a standard 40 to 50 gallon tank water heater commonly costs about $1,200 to $2,800 installed. A gas tankless unit commonly costs about $3,000 to $6,500 or more.** The price covers the heater, labor and any extras needed to meet code or fit your space. In Keller, you also need a city permit." },
       { type: "h2", text: "General ranges by type" },
       { type: "table", head: ["Type", "Installed, general market range", "Notes"], rows: [
         ["Standard tank, 40 to 50 gal", "Roughly $1,200 to $2,800", "Gas or electric; most common replacement"],
@@ -650,11 +660,16 @@ export const postsSoftenersCosts: ResourcePost[] = [
       { type: "list", items: [
         "**The unit:** size, brand tier, efficiency rating and warranty length.",
         "**Labor:** removal, set, connections, testing.",
-        "**Code upgrades:** expansion tank, drain pan, thermal expansion control, seismic or venting corrections where required.",
+        "**Code upgrades:** expansion tank, drain pan, or venting corrections where required.",
         "**Location:** attic and closet installs are harder than garage floors.",
         "**Gas, venting and electrical:** a switch from tank to tankless often needs larger gas lines or new venting.",
         "**Permit and disposal of the old unit.**",
       ] },
+      { type: "h2", text: "Do you need a permit in Keller?", id: "keller-permit" },
+      { type: "p", text: "**Yes.** The City of Keller requires a permit to replace a water heater, and the new unit must meet current codes. The city's fee schedule lists $50 for a miscellaneous plumbing permit, which covers water heaters. Ask whether your estimate includes it." },
+      { type: "p", text: "Two rules can add work to an older garage setup. A gas unit in a garage must sit at least 18 inches above the floor, and the temperature and pressure relief valve must drain outside. Fees and rules can change, so confirm with the city at 817-743-4110." },
+      { type: "citation", text: "Permit rules from the", url: "https://www.cityofkeller.com/services/community-development/building-inspections/frequently-asked-questions", source: "City of Keller building inspections FAQ" },
+      { type: "citation", text: "Fee from the", url: "https://www.cityofkeller.com/services/finance/fee-schedule/building-services-fee-schedule", source: "City of Keller building services fee schedule" },
       { type: "h2", text: "Repair or replace?" },
       { type: "p", text: "As a rough guide, tank water heaters commonly last around a decade or so, though this varies a lot with water quality and maintenance. If yours is older and leaking from the tank itself, replacement is usually the sensible route. A failed thermostat, element or pilot assembly may be a cheaper repair. Compare in [water heater repair](/services/water-heater-repair/) and [water heater replacement](/services/water-heater-replacement/)." },
       { type: "h2", text: "The hard water factor in Keller" },
@@ -666,7 +681,7 @@ export const postsSoftenersCosts: ResourcePost[] = [
     ],
     faqs: [
       { q: "How long does installation take?", a: "A straightforward tank swap is commonly a few hours. Tankless conversions or relocations can take longer." },
-      { q: "Is a permit required when replacing a water heater in Keller?", a: "Often yes for water heater replacements. Your plumber should know local requirements." },
+      { q: "Is a permit required when replacing a water heater in Keller?", a: "Yes. The City of Keller requires a permit to replace a water heater, and the new unit must meet current codes. Ask whether the permit is included in your estimate." },
       { q: "Is it okay to replace gas with electric?", a: "Sometimes, but it depends on electrical capacity and space. Ask for a plan before deciding." },
     ],
     related: ["/services/water-heater-replacement/", "/resources/tank-vs-tankless-water-heater/", "/services/tankless-water-heaters/", INSTALL],
@@ -676,12 +691,12 @@ export const postsSoftenersCosts: ResourcePost[] = [
     category: "Costs",
     title: "Sewer Line Replacement Cost: Texas Ranges and Options",
     metaDescription:
-      "General Texas market estimates for sewer line repair and replacement: camera inspection, spot repair, trenchless and open trench, and what drives the price.",
-    excerpt: "Sewer work ranges from a modest spot repair to a major project. Here is how the options and costs compare.",
+      "Sewer line replacement commonly runs $5,000 to $20,000 or more in Texas. Spot repairs start near $1,500. Compare trenchless, open trench and lining costs.",
+    excerpt: "Commonly about $5,000 to $20,000 or more for a full replacement, and far less for a spot repair. Here is how the options compare.",
     publishDate: DATE,
     body: [
       { type: "note", text: "Dollar figures are general Texas and DFW market estimates for planning. They are not quotes from James's Plumbing. Sewer work needs a camera inspection and a written estimate before a real number exists." },
-      { type: "p", text: "Few plumbing problems cause more anxiety than a failing sewer line, mostly because the cost is hard to guess. The good news is that the scope is usually knowable once a camera goes inside the pipe." },
+      { type: "p", text: "**Replacing a full sewer line in Texas commonly costs about $5,000 to $20,000 or more.** Repairing one damaged section costs less, often $1,500 to $5,000. Length, depth and what sits on top of the pipe matter most. A camera inspection, commonly $150 to $500, shows which one you need." },
       { type: "h2", text: "Start with a camera inspection" },
       { type: "p", text: "A [sewer camera inspection](/services/sewer-camera-inspection/) shows what is wrong: roots, a belly or sag, a crack, a collapse or an offset joint. It also shows how long the damaged section is and where it sits. A general market range for inspection is roughly $150 to $500, and it makes any later estimate far more reliable." },
       { type: "h2", text: "Repair options and general ranges" },
@@ -693,6 +708,9 @@ export const postsSoftenersCosts: ResourcePost[] = [
         ["Full open-trench replacement", "Roughly $5,000 to $20,000+", "Long runs, collapsed pipe, deep lines"],
       ] },
       { type: "p", text: "Ranges overlap because length, depth and obstacles matter more than the method name." },
+      { type: "h2", text: "Do you need a full replacement?" },
+      { type: "p", text: "Often not. Ask to see the camera video and where the damage starts and stops. One broken joint in a sound pipe may only need a spot repair. Several cracks along the same run, a collapsed section or a long sag point toward replacing the line." },
+      { type: "p", text: "Lining follows the shape of the old pipe, so it does not fix a sag or a collapse. If a quote offers lining, ask what the camera showed about the slope of the pipe." },
       { type: "h2", text: "What changes the price" },
       { type: "list", items: [
         "**Length** of pipe to be repaired or replaced.",

@@ -1,7 +1,7 @@
-// Page-level enrichments applied to every non-locked service page: step-by-step guidance, verified data points
-// with cited sources, and FAQ answers long enough to stand alone as direct answers (20-60 words).
+// Page-level enrichments applied to every non-locked service page: step-by-step guidance and verified data
+// points with cited sources.
 // Only facts verified against the cited source belong in `groupFacts`.
-import type { FAQItem, ContentBlock } from "@/lib/types";
+import type { ContentBlock } from "@/lib/types";
 
 export type GroupSteps = { lead: string; steps: string[] };
 const CALL = "Call (817) 751-7374 and describe what you see, hear or smell so the problem can be sized up.";
@@ -103,23 +103,3 @@ export const factBlocks = (f: Fact): ContentBlock[] => [
   { type: "p", text: f.text },
   ...f.cites.map((c) => ({ type: "citation" as const, text: c.text, url: c.url, source: c.source })),
 ];
-
-// Default related paths for city pages, which have no `related` list of their own.
-export const cityRelated = ["/services/water-softener-installation/", "/services/emergency-plumber/", "/resources/hard-water-in-keller/", "/services/drain-cleaning/", "/services/water-heater-repair/"];
-
-const words = (s: string) => s.trim().split(/\s+/).length;
-const LEADS = ["For more detail, see", "Related reading:", "You can also read"];
-
-// Lengthen answers under 20 words with a genuinely useful internal link so each one can stand alone as a direct answer.
-export function enrichFaqs(faqs: FAQItem[], related: string[], self: string, label: (p: string) => string | undefined): FAQItem[] {
-  return faqs.map((f, i) => {
-    if (words(f.a) >= 20) return f;
-    let a = f.a.trim();
-    const cands = related.filter((p) => p !== self && !a.includes(p) && label(p));
-    for (let k = 0; k < cands.length && words(a) < 20; k++) {
-      const sep = /[.!?]$/.test(a) ? " " : ". ";
-      a = `${a}${sep}${LEADS[(i + k) % LEADS.length]} [${label(cands[k])}](${cands[k]}).`;
-    }
-    return { ...f, a };
-  });
-}

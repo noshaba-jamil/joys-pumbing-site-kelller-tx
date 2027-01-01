@@ -11,7 +11,7 @@ import { postsConditionsDecisions as p2 } from "../lib/data/content/posts-2.ts";
 import { postsNiches as p3 } from "../lib/data/content/posts-3.ts";
 import { corePages } from "../lib/data/content/core.ts";
 import { SITE } from "../lib/site.ts";
-import { groupSteps, groupFacts, enrichFaqs, cityRelated } from "../lib/data/enrich.ts";
+import { groupSteps, groupFacts } from "../lib/data/enrich.ts";
 
 const out = process.argv[2] || "audit-report";
 const BRAND = ` | ${SITE.name}`;
@@ -96,7 +96,6 @@ const results = rows.map((r) => {
     ["FAQ or direct-answer content", r.faqs.length >= 2 || ["hub", "home", "core"].includes(r.kind) && r.path !== "/pricing/", `${r.faqs.length} FAQs`],
     ["no duplicate FAQ question sitewide", r.faqs.every((f) => faqQ[f.q.toLowerCase()].length === 1), r.faqs.filter((f) => faqQ[f.q.toLowerCase()].length > 1).map((f) => f.q).join("; ")],
     ["AEO: >=2 question headings (FAQ or body)", !["service", "commercial", "location", "resource"].includes(r.kind) || LOCKED.has(r.path) || (r.faqs.length + r.blocks.filter((b: any) => (b.type === "h2" || b.type === "h3") && /\?$/.test(b.text)).length) >= 2, ""],
-    ["AEO: >=80% of FAQ answers are 20-60 words (after enrichment)", !["service", "commercial", "location", "resource"].includes(r.kind) || LOCKED.has(r.path) || (() => { const e = enrichFaqs(r.faqs, r.related.length ? r.related : cityRelated, r.path, () => "x"); return e.length === 0 || e.filter((f: any) => { const n = f.a.trim().split(/\s+/).length; return n >= 20 && n <= 60; }).length / e.length >= 0.8; })(), ""],
     ["AEO: step-by-step list (service/commercial)", !["service", "commercial"].includes(r.kind) || LOCKED.has(r.path) || !!groupSteps[(rowGroup[r.path] || "")], ""],
     ["GEO: data point with cited source (service groups with verified facts)", !["service"].includes(r.kind) || LOCKED.has(r.path) || !!groupFacts[(rowGroup[r.path] || "")], "n/a for groups with no verified source"],
     ["resource has published date", r.kind !== "resource" || r.extra === "dated", ""],
