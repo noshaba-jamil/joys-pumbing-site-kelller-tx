@@ -4,6 +4,8 @@ import Link from "next/link";
 import { Hero, CTABand } from "@/components/Common";
 import { ContentBlocks, FAQAccordion, Breadcrumbs, RelatedLinks, SoftenerPromo, AreaCard, AreaChips, MoreLinks, TableOfContents, ContactCard } from "@/components/Content";
 import { breadcrumbSchema, faqPageSchema, servicePageSchema, locationWebPageSchema, articleSchema, pageFreshnessSchema } from "@/lib/schema";
+import { updatedOn, dateLabel } from "@/lib/data/updated";
+import { cityWater } from "@/lib/data/content/city-water";
 import { groupSteps, groupFacts, factBlocks } from "@/lib/data/enrich";
 import { imageForService, heroFor, images } from "@/lib/data/images";
 import {
@@ -13,6 +15,16 @@ import type { ServicePage, LocationPage, ResourcePost, PlainPage } from "@/lib/t
 
 export function Ld({ data }: { data: unknown }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+}
+
+// Author line with the date this page's own content last changed (lib/data/updated.ts).
+export function Byline({ path, className = "mb-6" }: { path: string; className?: string }) {
+  const date = updatedOn[path];
+  return (
+    <p className={`${className} text-sm text-slate-600`}>
+      By {SITE.name}, Keller, TX{date && <> · Last updated <time dateTime={date}>{dateLabel(date)}</time></>}
+    </p>
+  );
 }
 
 export const allAreaLinks = [{ name: "Keller", href: locationPath(keller) }, ...locations.map((l) => ({ name: l.name, href: locationPath(l) }))];
@@ -43,9 +55,6 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   const tidy = page.slug === "drain-cleaning" || page.slug === "sewer-line-repair";
   // The pump pages explain the job and cite sources in their own text, so they skip the shared steps and statistics.
   const pump = page.slug === "sump-pumps" || page.slug === "recirculating-pumps";
-  // Review date for this page only; other pages keep the site-wide date.
-  const reviewed = pump ? "2027-01-01" : tidy ? "2026-12-30" : SITE.lastReviewed;
-  const reviewedLabel = pump ? "January 1, 2027" : tidy ? "December 30, 2026" : SITE.lastReviewedLabel;
   // Page-specific closing text; pages listed here also get an FAQ link in "On this page".
   const ctaText = ({
     "water-heater-replacement": "Whether you're replacing an aging tank, installing a tankless system or considering a gas-to-electric conversion, James's Plumbing can help you discuss your replacement options.",
@@ -64,7 +73,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   return (
     <>
       <Ld data={servicePageSchema(page, path)} />
-      {!page.locked && <Ld data={{ ...pageFreshnessSchema(page.h1, path), dateModified: reviewed }} />}
+      {!page.locked && <Ld data={pageFreshnessSchema(page.h1, path)} />}
       <Ld data={faqPageSchema(page.faqs)} />
       <Ld data={breadcrumbSchema([...items.slice(0, -1), { label: page.navLabel, href: path }])} />
       <Breadcrumbs items={items} />
@@ -79,7 +88,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
       <div className="mx-auto max-w-6xl px-4 py-12 md:grid md:grid-cols-3 md:gap-12">
         <div className="md:col-span-2">
           {!page.locked && (
-            <p className="mb-6 text-sm text-slate-600">By {SITE.name}, Keller, TX · Last reviewed <time dateTime={reviewed}>{reviewedLabel}</time></p>
+            <Byline path={path} />
           )}
           <TableOfContents blocks={page.body} extra={ctaText ? [{ id: "faqs", text: "Frequently Asked Questions" }] : undefined} />
           <ContentBlocks blocks={page.body} />
@@ -125,7 +134,9 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
 
 export function LocationView({ page, path, crumbs }: { page: LocationPage; path: string; crumbs: { label: string; href?: string }[] }) {
   const neighbors = locations.filter((l) => page.neighborSlugs.includes(l.slug));
-  const featured = ["emergency-plumber", "drain-cleaning", "water-heater-repair", "water-heater-replacement", "leak-detection", "slab-leak-repair", "repiping", "sewer-line-repair", "gas-line-installation-repair"]
+  // Services this city's own text talks about come first, so each city page lists different work.
+  const mentioned = page.body.flatMap((b) => ("text" in b ? [...b.text.matchAll(/\]\(\/services\/([a-z-]+)\/\)/g)].map((m) => m[1]) : []));
+  const featured = [...new Set([...mentioned, "emergency-plumber", "drain-cleaning", "water-heater-repair", "water-heater-replacement", "leak-detection", "slab-leak-repair", "repiping", "sewer-line-repair", "gas-line-installation-repair"])]
     .map(svcLink)
     .filter(Boolean) as { label: string; href: string; blurb: string }[];
   const items = [...crumbs, { label: page.name }];
@@ -143,9 +154,10 @@ export function LocationView({ page, path, crumbs }: { page: LocationPage; path:
       <Hero h1={page.h1} subhead={page.intro} image={heroFor(page.slug)} eyebrow={page.name === "Keller" ? "Home Base" : "Near Keller, TX"} />
       <div className="mx-auto max-w-6xl px-4 py-12 md:grid md:grid-cols-3 md:gap-12">
         <div className="md:col-span-2">
-          <p className="mb-4 text-sm text-slate-600">By {SITE.name}, Keller, TX · Last reviewed <time dateTime={SITE.lastReviewed}>{SITE.lastReviewedLabel}</time></p>
+          <Byline path={path} className="mb-4" />
           <h2 className="mb-3 font-display text-2xl font-bold tracking-tight text-navy md:text-3xl">Plumbing Service in {page.name}, TX</h2>
           <ContentBlocks blocks={page.body} />
+          {cityWater[page.slug] && <ContentBlocks blocks={cityWater[page.slug]} />}
           <div className="mt-10 rounded-2xl border-l-4 border-accent bg-surface p-6">
             <h2 className="mb-3 font-display text-2xl font-bold tracking-tight text-navy">{page.softener.heading}</h2>
             <ContentBlocks blocks={page.softener.body} />
@@ -159,7 +171,7 @@ export function LocationView({ page, path, crumbs }: { page: LocationPage; path:
         <aside className="mt-10 space-y-6 md:sticky md:top-28 md:mt-0 md:self-start">
           <ContactCard />
           <div className="rounded-2xl border border-black/10 bg-white p-5">
-            <h2 className="mb-3 font-display text-xl font-semibold text-navy">Popular in {page.name}</h2>
+            <h2 className="mb-3 font-display text-xl font-semibold text-navy">Plumbing Help in {page.name}</h2>
             <ul className="space-y-2 text-sm">
               <li><Link href="/services/water-softener-installation/" className="font-semibold text-brand hover:underline">Water Softener Installation</Link></li>
               {featured.slice(0, 6).map((f) => (
@@ -180,7 +192,7 @@ export function LocationView({ page, path, crumbs }: { page: LocationPage; path:
           )}
         </aside>
       </div>
-      <MoreLinks title={`More Plumbing Services for ${page.name}`} items={featured.slice(6).concat(featured.slice(0, 6)).slice(0, 6)} />
+      <MoreLinks title={`More Plumbing Services for ${page.name}`} items={featured.slice(6, 12)} />
       <MoreLinks title="Helpful Guides" items={guides} />
       <AreaChips items={allAreaLinks.filter((a) => a.href !== path)} title="Other cities we serve" />
       <CTABand label={`Need a Plumber in ${page.name}?`} />
@@ -216,7 +228,7 @@ export function ResourceView({ post }: { post: ResourcePost }) {
       <Hero h1={post.title} subhead={post.excerpt} eyebrow={post.category} image={post.category === "Water Softeners" ? images.filter : heroFor(post.slug)} />
       <div className="mx-auto max-w-6xl px-4 py-12 md:grid md:grid-cols-3 md:gap-12">
         <article className="md:col-span-2">
-          <p className="mb-6 text-sm text-slate-600">By {SITE.name}, Keller, TX · Last reviewed <time dateTime={SITE.lastReviewed}>{SITE.lastReviewedLabel}</time></p>
+          <Byline path={path} />
           <TableOfContents blocks={post.body} />
           <ContentBlocks blocks={post.body} />
           {post.faqs && post.faqs.length > 0 && (

@@ -1,4 +1,5 @@
 import { SITE, socialLinks } from "@/lib/site";
+import { updatedOn } from "@/lib/data/updated";
 import type { ServicePage, LocationPage, FAQItem, ResourcePost } from "@/lib/types";
 
 export const IDS = { business: `${SITE.url}/#business`, website: `${SITE.url}/#website` };
@@ -71,7 +72,7 @@ export function pageFreshnessSchema(name: string, path: string) {
     "@type": "WebPage",
     name,
     url: abs(path),
-    dateModified: SITE.lastReviewed,
+    ...(updatedOn[path] ? { dateModified: updatedOn[path] } : {}),
     author: { "@id": IDS.business },
     publisher: { "@id": IDS.business },
     isPartOf: { "@id": IDS.website },
@@ -122,7 +123,7 @@ export function articleSchema(post: ResourcePost) {
     description: post.metaDescription,
     url: abs(`/resources/${post.slug}/`),
     datePublished: post.publishDate,
-    dateModified: SITE.lastReviewed,
+    dateModified: updatedOn[`/resources/${post.slug}/`] ?? post.publishDate,
     author: { "@id": IDS.business },
     publisher: { "@id": IDS.business },
     isPartOf: { "@id": IDS.website },

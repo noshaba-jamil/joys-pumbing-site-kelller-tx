@@ -17,9 +17,6 @@ export const SITE = {
   // Emergency plumbing is available 24/7 (owner confirmed). Regular hours are Mon-Fri 8-5. Never describe the business or all services as "open 24/7"; no opening hours in schema.
   is24_7: true,
   hoursLabel: "Regular appointments Monday to Friday, 8 a.m. to 5 p.m. Emergency plumbing is available 24/7, including weekends and holidays.",
-  // Content freshness date shown on guides and used as schema dateModified.
-  lastReviewed: "2026-12-02",
-  lastReviewedLabel: "December 2, 2026",
   // Real profile URLs only. Anything non-empty is shown in the footer
   // and added to the business schema sameAs automatically.
   social: {

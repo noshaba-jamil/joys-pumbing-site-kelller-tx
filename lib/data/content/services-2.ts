@@ -31,7 +31,9 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
       ),
       h2("How a leak gets located"),
       p("The goal is to find the leak without cutting open half the house. We start with the simple checks: isolating the home's water supply, watching the meter, and testing whether the leak is on the supply side, the hot side or the drain side. From there, pressure testing and listening equipment narrow the search to a specific section of pipe, so any opening in a wall, ceiling or floor is small and targeted."),
-      p("A leak under the foundation is a different problem from one in the attic. If the evidence points to the slab, see [slab leak repair](/services/slab-leak-repair/). If it points to the yard, the fix is usually a [water line repair](/services/water-line-repair/)."),
+      p("A leak under the foundation is a different problem from one in the attic. If it points to the yard, the fix is usually a [water line repair](/services/water-line-repair/)."),
+      h2("Is the leak under your slab?"),
+      p("This page covers finding a leak. If you already have a warm spot on the floor, or you know the leak is under the concrete, go straight to [slab leak repair in Keller](/services/slab-leak-repair/). It compares spot repair, rerouting, tunneling and epoxy lining, with general cost ranges."),
       h2("Why leaks hide in Keller-area homes"),
       p("North Texas clay soil expands when wet and shrinks when dry, and that seasonal movement puts stress on rigid pipe, especially where lines pass through or under the foundation. Add the pressure in many newer subdivisions and older copper that has been attacked by aggressive water, and small leaks are a common story here."),
       h2("What happens after it's found"),
@@ -109,7 +111,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
     h1: "Under-Slab Pipe Rerouting in Keller, TX",
     intro: "Move failing water lines out from under the foundation and into walls or the attic, so the next leak is easy to reach.",
     body: [
-      p("Rerouting means abandoning a water line that runs beneath the slab and installing a new one along a different path, usually through interior walls, the attic or soffits. The old line is capped and left in place."),
+      p("Rerouting means abandoning a water line that runs beneath the slab and installing a new one along a different path, usually through interior walls, the attic or soffits. The old line is capped and left in place. It is one of four ways to handle [slab leak repair in Keller](/services/slab-leak-repair/), so compare them all before you decide."),
       h2("When rerouting makes sense"),
       ul(
         "A line under the slab has leaked more than once",
@@ -501,7 +503,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
       h2("Repair or replace?"),
       p("If the porcelain is cracked, the toilet has constant problems or it's an older high-water-use model, replacing it can make sense. See [toilet installation](/services/toilet-installation/). Replacing worn parts on a good toilet is usually the economical choice."),
       h2("Hard water note"),
-      p("Mineral deposits can clog the rim jets and wear seals, and hard water is common around North Texas. A [water hardness](/resources/hard-water-in-keller/) can tell you whether it's a factor. " + CALL),
+      p("Mineral deposits can clog the rim jets and wear seals, and hard water is common around North Texas. A [water hardness test](/resources/hard-water-in-keller/) can tell you whether it's a factor. " + CALL),
       { type: "h2", text: "Common toilet problems and likely causes" },
       { type: "table", head: ["Problem", "Likely cause", "What it involves"], rows: [
         ["Runs or refills on its own", "Worn flapper or a fill valve that will not shut off", "Often a small part replacement"],
@@ -621,7 +623,7 @@ const servicesLeaksFixtures_RAW: ServicePage[] = [
       h2("Installation details"),
       p("Installing a faucet involves more than hooking up the new one. We check the supply lines and shutoff valves under the sink and replace worn ones, set the faucet securely, connect and test for leaks. For kitchens, we can coordinate with the sprayer, soap dispenser and [garbage disposal](/services/garbage-disposal/)."),
       h2("Scale and hard water"),
-      p("If aerators clog and finishes cloud over quickly, hard water is often the reason. A [water hardness](/resources/hard-water-in-keller/) can confirm whether to consider treatment. For outdoor spigots, see [hose bib repair](/services/hose-bib-repair/)."),
+      p("If aerators clog and finishes cloud over quickly, hard water is often the reason. A [water hardness test](/resources/hard-water-in-keller/) can confirm whether to consider treatment. For outdoor spigots, see [hose bib repair](/services/hose-bib-repair/)."),
       p(CALL),
       { type: "h2", text: "Faucet types and what usually fails" },
       { type: "table", head: ["Faucet type", "How it works", "Common failure"], rows: [

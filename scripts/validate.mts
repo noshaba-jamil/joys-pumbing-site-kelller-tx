@@ -5,6 +5,7 @@ import { servicesLeaksFixtures as s2 } from "../lib/data/content/services-2.ts";
 import { servicesRest as s3 } from "../lib/data/content/services-3.ts";
 import { softenerPages, commercialHub, commercialPages } from "../lib/data/content/softener-commercial.ts";
 import { keller, cities } from "../lib/data/content/cities.ts";
+import { cityWater } from "../lib/data/content/city-water.ts";
 import { postsSoftenersCosts as p1 } from "../lib/data/content/posts-1.ts";
 import { postsConditionsDecisions as p2 } from "../lib/data/content/posts-2.ts";
 import { postsNiches as p3 } from "../lib/data/content/posts-3.ts";
@@ -68,6 +69,7 @@ for (const s of [...s1, ...s2, ...s3, ...softenerPages, commercialHub, ...commer
 for (const c of [keller, ...cities]) {
   const l = `city:${c.slug}`;
   walkBlocks(l, c.body); walkBlocks(l, c.softener.body); walkText(l, c.intro); c.faqs.forEach((f) => walkText(l, f.a));
+  walkBlocks(l, cityWater[c.slug] ?? []); check(c === keller || !!cityWater[c.slug], `${l}: no local water section`);
   meta(l, c.title, c.metaDescription);
   c.neighborSlugs.forEach((n) => check(cities.some((x) => x.slug === n), `${l}: bad neighbor ${n}`));
   add("city", words(c.body) + words(c.softener.body));

@@ -4,7 +4,7 @@ import { Hero, CTABand } from "@/components/Common";
 import { FAQAccordion, ContentBlocks } from "@/components/Content";
 import { TrustStrip, ProblemSolution, AreasSection, LocationMap } from "@/components/HomeSections";
 import { CoreServices, SoftenerFeature, ProblemChooser, PlumbingEmergencies, QuickContact, HomeWhyChooseUs, HomeGuides, BusinessFacts } from "@/components/HomeFocused";
-import { Ld } from "@/components/Views";
+import { Byline, Ld } from "@/components/Views";
 import { SITE } from "@/lib/site";
 import { faqPageSchema, socialMeta } from "@/lib/schema";
 import { heroPlumber } from "@/lib/data/images";
@@ -61,7 +61,7 @@ export default function HomePage() {
       <div className="mx-auto max-w-3xl px-4 py-8">
         <ContentBlocks blocks={intro} />
         <ContentBlocks blocks={[{ type: "h2", text: "What do the numbers say about hard water and household leaks?", id: "data-and-sources" }, ...factBlocks(groupFacts["Water Softeners"]), ...factBlocks(groupFacts["Leaks & Pipes"])]} />
-        <p className="mt-4 text-sm text-slate-600">By {SITE.name}, Keller, TX · Last reviewed <time dateTime={SITE.lastReviewed}>{SITE.lastReviewedLabel}</time></p>
+        <Byline path="/" className="mt-4" />
       </div>
       <PlumbingEmergencies />
       <HomeWhyChooseUs />

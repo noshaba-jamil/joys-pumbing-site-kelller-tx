@@ -24,13 +24,13 @@ export default function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(simplePageSchema("ContactPage", "/contact/", "Contact James's Plumbing")) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ label: "Home", href: "/" }, { label: "Contact", href: "/contact/" }])) }} />
       <Breadcrumbs items={breadcrumbItems} />
-      <Hero h1="Contact Us" subhead="Call us, or email. A request form is available on larger screens." primaryLabel="Request Service" />
+      <Hero h1="Contact Us" subhead="Call, email or fill in the form below. For an urgent problem, please call." primaryLabel="Request Service" />
 
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-12 md:grid-cols-2">
         <div>
           <SectionHeading>Get in Touch</SectionHeading>
           <a href={`tel:${SITE.phoneTel}`} className="mb-6 flex items-center justify-center rounded-xl bg-accent px-6 py-4 text-lg font-bold text-black shadow md:hidden">Call {SITE.phoneDisplay}</a>
-          <div className="hidden md:block"><ContactForm services={["Water Softener Installation", ...services.map((s) => s.navLabel)]} areas={["Keller", ...locations.map((l) => l.name)]} /></div>
+          <div><ContactForm services={["Water Softener Installation", ...services.map((s) => s.navLabel)]} areas={["Keller", ...locations.map((l) => l.name)]} /></div>
         </div>
 
         <div>

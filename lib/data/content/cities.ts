@@ -35,7 +35,7 @@ export const keller: LocationPage = {
     heading: "Water Softeners in Keller",
     body: [
       { type: "p", text: "Water softener installation is the service James's Plumbing leads with, and Keller is where most homeowners first notice why. Hard water leaves white mineral crust on faucets and shower glass, cloudy spots on dishes, dry skin after showers and scale inside water heaters. In a tankless water heater, that scale can start restricting flow and triggering errors." },
-      { type: "p", text: "Hardness varies by water system and can change over time, so we do not quote a number here. Your city publishes an annual water quality report, and the simplest way to know your own situation is a test at your tap. James's Plumbing offers a [water hardness](/resources/hard-water-in-keller/) that reports hardness in grains per gallon, which is the number that drives how a softener should be sized." },
+      { type: "p", text: "Hardness varies by water system and can change over time, so we do not quote a number here. Your city publishes an annual water quality report, and the simplest way to know your own situation is a test at your tap. James's Plumbing offers a [water hardness test](/resources/hard-water-in-keller/) that reports hardness in grains per gallon, which is the number that drives how a softener should be sized." },
       { type: "p", text: "From there, the [water softener installation](/services/water-softener-installation/) page covers sizing, drain and power requirements and what the install involves. If you are weighing options, read [salt-based vs salt-free softeners](/resources/salt-based-vs-salt-free-softener/) and the local guide to [hard water in Keller](/resources/hard-water-in-keller/)." },
       { type: "p", text: "Looking for information about a neighboring community? We have local plumbing guides for [Southlake](/service-areas/southlake-tx/), [Colleyville](/service-areas/colleyville-tx/), [Roanoke](/service-areas/roanoke-tx/), [Westlake](/service-areas/westlake-tx/), [Watauga](/service-areas/watauga-tx/), [Haslet](/service-areas/haslet-tx/), [Saginaw](/service-areas/saginaw-tx/), [Trophy Club](/service-areas/trophy-club-tx/), [North Richland Hills](/service-areas/north-richland-hills-tx/), [Haltom City](/service-areas/haltom-city-tx/), [Fort Worth Alliance](/service-areas/fort-worth-alliance-tx/), [Grapevine](/service-areas/grapevine-tx/), [Flower Mound](/service-areas/flower-mound-tx/), [Hurst](/service-areas/hurst-tx/), [Bedford](/service-areas/bedford-tx/). Each guide is general information; call (817) 751-7374 to confirm service at your address. For background on the area, see [is Keller, TX a wealthy area](/resources/is-keller-tx-a-wealthy-area/)." },
     ]
@@ -75,7 +75,7 @@ export const cities: LocationPage[] = [
       heading: "Water Softeners in Southlake",
       body: [
         { type: "p", text: "In big, newer homes the cost of hard water adds up in places you do not see: tankless water heaters that scale internally, multiple showers with glass doors that spot over, dishwashers, ice makers and whirlpool or soaking tubs that collect mineral film. The more fixtures a house has, the more surfaces mineral scale can land on." },
-        { type: "p", text: "Sizing matters here. A large household with several bathrooms and a long list of appliances uses more water than a standard setup is built for, so a softener should be sized on measured hardness and real usage, not a guess. James's Plumbing offers a [water hardness](/resources/hard-water-in-keller/) to get that measurement first." },
+        { type: "p", text: "Sizing matters here. A large household with several bathrooms and a long list of appliances uses more water than a standard setup is built for, so a softener should be sized on measured hardness and real usage, not a guess. James's Plumbing offers a [water hardness test](/resources/hard-water-in-keller/) to get that measurement first." },
         { type: "p", text: "If your home has a tankless heater, read about [water softeners and tankless scale](/resources/water-softener-and-tankless-water-heater-scale/). For a whole-home approach that also improves taste, ask about [whole-house filtration](/services/whole-house-water-filtration/) and [reverse osmosis](/services/reverse-osmosis/) for drinking water." }
       ]
     },
@@ -109,7 +109,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Established homes often show hard water in their history: faucet aerators that clog with white grit, shower heads that need regular descaling, a water heater that rumbles, and older fixtures that have lost their finish to mineral buildup. A softener can slow all of that down." },
         { type: "p", text: "Many older Colleyville homes already have a spot for a softener, such as a garage wall near the water heater, but the plumbing around it may need updating: a shutoff and bypass valve, a nearby drain connection and a power outlet. Our guide on [whether a softener needs a drain and power](/resources/does-a-water-softener-need-a-drain-and-power/) explains the basics." },
-        { type: "p", text: "Start with the [water hardness](/resources/hard-water-in-keller/) from James's Plumbing, then read the [water softener installation](/services/water-softener-installation/) page. If you already have an older softener that has stopped regenerating or is leaking salt-water, see [Water Softener Repair](/services/water-softener-repair/) or [Replacement](/services/water-softener-replacement/)." }
+        { type: "p", text: "Start with the [water hardness test](/resources/hard-water-in-keller/) from James's Plumbing, then read the [water softener installation](/services/water-softener-installation/) page. If you already have an older softener that has stopped regenerating or is leaking salt-water, see [Water Softener Repair](/services/water-softener-repair/) or [Replacement](/services/water-softener-replacement/)." }
       ]
     },
     neighborSlugs: ["southlake-tx", "grapevine-tx", "bedford-tx", "north-richland-hills-tx"],
@@ -142,7 +142,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Commercial kitchens feel hard water directly. Scale builds up inside dish machines, steamers, coffee equipment and ice machines, shortening equipment life and leaving spots on glassware that guests notice. A softener or other water treatment in front of that equipment protects it and cuts down on delimng chores." },
         { type: "p", text: "Roanoke homeowners see the household version: spotty glasses, chalky shower doors and scale in water heaters. Newer homes are especially likely to have a tankless heater, which is sensitive to mineral buildup." },
-        { type: "p", text: "For restaurants and other businesses, see [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/). For homes, begin with the [water hardness](/resources/hard-water-in-keller/) and the [Water Softener Installation](/services/water-softener-installation/) page." }
+        { type: "p", text: "For restaurants and other businesses, see [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/). For homes, begin with the [water hardness test](/resources/hard-water-in-keller/) and the [Water Softener Installation](/services/water-softener-installation/) page." }
       ]
     },
     neighborSlugs: ["haslet-tx", "trophy-club-tx", "fort-worth-alliance-tx", "flower-mound-tx"],
@@ -175,7 +175,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Whole-house water treatment is a natural fit for large properties. A properly sized softener protects every fixture, heater and appliance at once, and in a home with many bathrooms the difference shows up quickly in spot-free glass, softer-feeling water and less scale on faucets." },
         { type: "p", text: "Large homes often need more than one piece of equipment. A softener handles hardness; whole-house filtration handles sediment and chlorine taste; reverse osmosis at the kitchen tap gives drinking water that suits cooking and coffee. We can talk through how they fit together, so you are not buying duplicates. See [Whole-House Water Filtration](/services/whole-house-water-filtration/) and [Reverse Osmosis Systems](/services/reverse-osmosis/)." },
-        { type: "p", text: "Sizing should come from real numbers. Ask for the [water hardness](/resources/hard-water-in-keller/), and see [how to size a water softener](/resources/how-to-size-a-water-softener/) for what drives capacity." }
+        { type: "p", text: "Sizing should come from real numbers. Ask for the [water hardness test](/resources/hard-water-in-keller/), and see [how to size a water softener](/resources/how-to-size-a-water-softener/) for what drives capacity." }
       ]
     },
     neighborSlugs: ["southlake-tx", "trophy-club-tx", "roanoke-tx", "colleyville-tx"],
@@ -208,7 +208,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "In older neighborhoods, hard water has had years to leave its mark: scale-restricted shower heads, crusty faucet aerators and water heaters that have a layer of sediment at the bottom. A softener will not remove existing scale from old pipes, but it stops the buildup getting worse and helps new appliances last longer." },
         { type: "p", text: "One practical point for older homes is the plumbing at the softener location. The supply line, shutoff valves and drain access need to be in good shape, and if they are not, it is better to update them during the install than to connect fresh equipment to tired pipe. If your home still has galvanized lines, talk to us before adding a softener, because the pipe condition is the bigger issue." },
-        { type: "p", text: "The [water hardness](/resources/hard-water-in-keller/) is the right first step, followed by a look at your [water softener installation](/services/water-softener-installation/) options. For budget questions, see [what a softener costs in Keller](/resources/water-softener-cost-keller/)." }
+        { type: "p", text: "The [water hardness test](/resources/hard-water-in-keller/) is the right first step, followed by a look at your [water softener installation](/services/water-softener-installation/) options. For budget questions, see [what a softener costs in Keller](/resources/water-softener-cost-keller/)." }
       ]
     },
     neighborSlugs: ["north-richland-hills-tx", "haltom-city-tx", "hurst-tx", "saginaw-tx"],
@@ -241,7 +241,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Water source matters more in Haslet than in a fully city-served suburb. Homes on city water and homes on private wells can have very different water, and well water can add iron, sediment or other issues on top of hardness. That changes what equipment is appropriate." },
         { type: "p", text: "For a city-served new home, a standard softener is often straightforward, and the builder may have left a loop or a convenient spot in the garage. For a well, a test should come first, because iron and sediment can foul a softener if they are not handled upstream. We would rather test and plan than install something that struggles." },
-        { type: "p", text: "Begin with the [water hardness](/resources/hard-water-in-keller/), then see [Water Softener Installation](/services/water-softener-installation/). If you are weighing a softener against filtration, read [water softener vs water filter](/resources/water-softener-vs-water-filter/)." }
+        { type: "p", text: "Begin with the [water hardness test](/resources/hard-water-in-keller/), then see [Water Softener Installation](/services/water-softener-installation/). If you are weighing a softener against filtration, read [water softener vs water filter](/resources/water-softener-vs-water-filter/)." }
       ]
     },
     neighborSlugs: ["fort-worth-alliance-tx", "roanoke-tx", "saginaw-tx", "trophy-club-tx"],
@@ -274,7 +274,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Saginaw homeowners with hard water usually describe the same pattern: white film on fixtures that returns days after you clean it, dry skin and a water heater that is noisy or slow to recover. Those are all signs that dissolved minerals are building up where water heats and evaporates." },
         { type: "p", text: "Many houses in older neighborhoods have no softener at all, which makes an install fairly simple: pick a spot near the incoming water line, add a bypass, connect to a drain and plug in. In homes where a previous owner left an old unit behind, we can evaluate whether to repair it or replace it. See [Water Softener Repair](/services/water-softener-repair/) and [Water Softener Replacement](/services/water-softener-replacement/)." },
-        { type: "p", text: "If you are not sure that hardness is your problem, the [water hardness](/resources/hard-water-in-keller/) from James's Plumbing answers it. Learn the warning signs in [signs you have hard water](/resources/signs-you-have-hard-water/), and see the [Water Softener Installation](/services/water-softener-installation/) page for the full process." }
+        { type: "p", text: "If you are not sure that hardness is your problem, the [water hardness test](/resources/hard-water-in-keller/) from James's Plumbing answers it. Learn the warning signs in [signs you have hard water](/resources/signs-you-have-hard-water/), and see the [Water Softener Installation](/services/water-softener-installation/) page for the full process." }
       ]
     },
     neighborSlugs: ["haslet-tx", "haltom-city-tx", "watauga-tx", "fort-worth-alliance-tx"],
@@ -307,7 +307,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "When a community has many similar homes of similar age, a water softener is one of the more common upgrades, and often one of the best returns. Many homes in this part of the Metroplex have never had one, so the original water heater, dishwasher and faucets have been taking the full mineral load since day one." },
         { type: "p", text: "Pairing a softener with a new water heater is a smart move. If you are about to replace an aging heater, fitting a softener at the same time protects the new one from the start, and the plumbing is already open. This is especially true for tankless units, which are sensitive to scale; see [Tankless Descaling](/services/tankless-descaling/) and [Tankless Water Heaters](/services/tankless-water-heaters/)." },
-        { type: "p", text: "Check hardness first with our [water hardness](/resources/hard-water-in-keller/), then see [Water Softener Installation](/services/water-softener-installation/) and the notes on [maintenance and salt](/resources/water-softener-maintenance-and-salt/)." }
+        { type: "p", text: "Check hardness first with our [water hardness test](/resources/hard-water-in-keller/), then see [Water Softener Installation](/services/water-softener-installation/) and the notes on [maintenance and salt](/resources/water-softener-maintenance-and-salt/)." }
       ]
     },
     neighborSlugs: ["roanoke-tx", "flower-mound-tx", "westlake-tx", "southlake-tx"],
@@ -340,7 +340,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "In a city with this much older housing, a softener often comes up alongside a bigger plumbing project. If you are replacing a water heater, repiping or remodeling a bathroom, it is cheaper to add the softener's supply, drain and bypass connections while walls are open than to retrofit them later." },
         { type: "p", text: "For townhomes and smaller lots, space is the practical challenge. Softeners need floor space, access for salt, a drain and power. When there is no garage, we look at utility closets, outside enclosures or alternatives. Salt-free conditioners take less maintenance and are sometimes worth considering, though they work differently and do not do what a salt-based softener does. See [Salt-Free Water Conditioners](/services/salt-free-water-conditioners/) and [salt-based vs salt-free](/resources/salt-based-vs-salt-free-softener/)." },
-        { type: "p", text: "The [water hardness](/resources/hard-water-in-keller/) tells you what you are dealing with, and the [Water Softener Installation](/services/water-softener-installation/) page walks through the rest." }
+        { type: "p", text: "The [water hardness test](/resources/hard-water-in-keller/) tells you what you are dealing with, and the [Water Softener Installation](/services/water-softener-installation/) page walks through the rest." }
       ]
     },
     neighborSlugs: ["watauga-tx", "hurst-tx", "haltom-city-tx", "bedford-tx"],
@@ -373,7 +373,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Older homes with older plumbing need a careful approach to softeners. Water treatment does not repair corroded pipe, and in a house with failing galvanized lines the first investment may be the pipe, not the softener. That said, once the plumbing is sound, softening is a good way to protect what you have just invested in." },
         { type: "p", text: "Small shops and light commercial spaces use water in different ways: wash sinks, equipment cooling, restrooms and break rooms. If a business has scaling equipment or spotty results, a commercial test can show whether treatment is warranted. See [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/)." },
-        { type: "p", text: "For a home, start with the [water hardness](/resources/hard-water-in-keller/) and read about [how to size a water softener](/resources/how-to-size-a-water-softener/). The [Water Softener Installation](/services/water-softener-installation/) page covers the install." }
+        { type: "p", text: "For a home, start with the [water hardness test](/resources/hard-water-in-keller/) and read about [how to size a water softener](/resources/how-to-size-a-water-softener/). The [Water Softener Installation](/services/water-softener-installation/) page covers the install." }
       ]
     },
     neighborSlugs: ["watauga-tx", "north-richland-hills-tx", "saginaw-tx", "hurst-tx"],
@@ -406,7 +406,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "New homes rarely come with water treatment, so Alliance-area homeowners often add a softener in the first year, once they notice spots on glass, residue in the shower and scale on faucets. Because the plumbing is new, the install is usually clean: accessible supply, a drain nearby and a garage location with power." },
         { type: "p", text: "Tankless water heaters are common in new houses, and they are the appliance most sensitive to hardness. Scale forms on the heat exchanger and gradually restricts flow, and manufacturers generally want it controlled. A softener upstream is one of the most direct ways to protect it. See [water softeners and tankless scale](/resources/water-softener-and-tankless-water-heater-scale/)." },
-        { type: "p", text: "For employers and facilities, water treatment for equipment can matter as well. See [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/). For homes, ask for the [water hardness](/resources/hard-water-in-keller/) and see [Water Softener Installation](/services/water-softener-installation/)." }
+        { type: "p", text: "For employers and facilities, water treatment for equipment can matter as well. See [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/). For homes, ask for the [water hardness test](/resources/hard-water-in-keller/) and see [Water Softener Installation](/services/water-softener-installation/)." }
       ]
     },
     neighborSlugs: ["haslet-tx", "roanoke-tx", "saginaw-tx", "trophy-club-tx"],
@@ -439,7 +439,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Hospitality and retail businesses notice hard water on glassware, coffee equipment, ice machines and restroom fixtures, where spotting and scale undermine the look of a place. A softener or filtration on the incoming line reduces both the cleaning labor and the wear on equipment." },
         { type: "p", text: "In homes, Grapevine's older neighborhoods often have the telltale signs: chalky faucets, scaled shower heads and a water heater that works harder than it should. Where a house has had a few plumbing updates, we check whether the softener location, drain and bypass are workable before recommending an approach." },
-        { type: "p", text: "For businesses, see [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/). For homes, take the [water hardness](/resources/hard-water-in-keller/) and learn about [what a softener costs in Keller](/resources/water-softener-cost-keller/) as a baseline for the area." }
+        { type: "p", text: "For businesses, see [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/). For homes, take the [water hardness test](/resources/hard-water-in-keller/) and learn about [what a softener costs in Keller](/resources/water-softener-cost-keller/) as a baseline for the area." }
       ]
     },
     neighborSlugs: ["colleyville-tx", "southlake-tx", "bedford-tx", "flower-mound-tx"],
@@ -472,7 +472,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Large homes are the best argument for whole-house softening: a softener treats every tap at once, including bathrooms at the far end of the house that you would otherwise never think about. It also protects larger water heaters and multiple appliances." },
         { type: "p", text: "One local wrinkle is irrigation. Softened water is not what you want on your lawn, so the softener should be installed so that outdoor spigots and irrigation can be left on untreated lines. We plan the connections with that in mind. Our page on [softener drain and power requirements](/resources/does-a-water-softener-need-a-drain-and-power/) covers the practical basics." },
-        { type: "p", text: "Get started with the [water hardness](/resources/hard-water-in-keller/), then read [Water Softener Installation](/services/water-softener-installation/). If you are comparing treatment types, see [Whole-House Water Filtration](/services/whole-house-water-filtration/) and [Reverse Osmosis](/services/reverse-osmosis/)." }
+        { type: "p", text: "Get started with the [water hardness test](/resources/hard-water-in-keller/), then read [Water Softener Installation](/services/water-softener-installation/). If you are comparing treatment types, see [Whole-House Water Filtration](/services/whole-house-water-filtration/) and [Reverse Osmosis](/services/reverse-osmosis/)." }
       ]
     },
     neighborSlugs: ["trophy-club-tx", "roanoke-tx", "grapevine-tx", "southlake-tx"],
@@ -505,7 +505,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Refreshing an older home makes it worth thinking about how long the new fixtures will stay looking new. Hard water is hard on finishes: a beautiful new faucet or shower glass can pick up spots within weeks. A softener installed alongside a remodel helps new fixtures keep their appearance." },
         { type: "p", text: "Older Hurst homes often have limited space and no obvious spot for a softener. We look for a practical location, often a garage wall or utility area near the main water line, and plan the drain, bypass and power. If none exists, we can discuss alternatives such as a salt-free conditioner, which suits some situations but does not replace a softener's mineral removal. See [Salt-Free Water Conditioners](/services/salt-free-water-conditioners/)." },
-        { type: "p", text: "Book the [water hardness](/resources/hard-water-in-keller/) to see your hardness before deciding, then view [Water Softener Installation](/services/water-softener-installation/) for the process." }
+        { type: "p", text: "Book the [water hardness test](/resources/hard-water-in-keller/) to see your hardness before deciding, then view [Water Softener Installation](/services/water-softener-installation/) for the process." }
       ]
     },
     neighborSlugs: ["north-richland-hills-tx", "bedford-tx", "haltom-city-tx", "watauga-tx"],
@@ -538,7 +538,7 @@ export const cities: LocationPage[] = [
       body: [
         { type: "p", text: "Single-family homes in Bedford with older fixtures and water heaters get the same benefits from softening as anywhere: less scale, longer appliance life and easier cleaning. In a house that is not changing hands soon, a softener is a long-term investment that pays back as equipment lasts longer." },
         { type: "p", text: "For apartment communities and managed properties, hard water shows up as repeat maintenance: scaled shower heads and aerators, water heater service calls and tenant complaints about spotting. A central treatment approach for a building can cut those calls, although the right setup depends on the building and its piping. See [Commercial Water Softeners](/commercial-plumbing/commercial-water-softeners/)." },
-        { type: "p", text: "Homeowners can start with the [water hardness](/resources/hard-water-in-keller/). See [Water Softener Installation](/services/water-softener-installation/) and [signs you have hard water](/resources/signs-you-have-hard-water/) for a quick self-check first." }
+        { type: "p", text: "Homeowners can start with the [water hardness test](/resources/hard-water-in-keller/). See [Water Softener Installation](/services/water-softener-installation/) and [signs you have hard water](/resources/signs-you-have-hard-water/) for a quick self-check first." }
       ]
     },
     neighborSlugs: ["hurst-tx", "colleyville-tx", "north-richland-hills-tx", "grapevine-tx"],

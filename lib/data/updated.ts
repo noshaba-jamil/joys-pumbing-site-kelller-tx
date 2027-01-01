@@ -1,8 +1,27 @@
-// Date each page's own content last changed. Used for <lastmod> in /sitemap.xml.
+// Date each page's own content last changed. Used for <lastmod> in /sitemap.xml, the visible "Last updated" line and schema dateModified.
 // Change a date only when that page's content really changes, never just because the site was deployed.
 // A page missing from this list is still in the sitemap, without a date.
 const byDate: Record<string, string[]> = {
   "2027-01-01": [
+    "/contact/",
+    "/resources/hard-water-in-keller/",
+    "/service-areas/bedford-tx/",
+    "/service-areas/colleyville-tx/",
+    "/service-areas/flower-mound-tx/",
+    "/service-areas/fort-worth-alliance-tx/",
+    "/service-areas/grapevine-tx/",
+    "/service-areas/haltom-city-tx/",
+    "/service-areas/haslet-tx/",
+    "/service-areas/hurst-tx/",
+    "/service-areas/north-richland-hills-tx/",
+    "/service-areas/roanoke-tx/",
+    "/service-areas/saginaw-tx/",
+    "/service-areas/southlake-tx/",
+    "/service-areas/trophy-club-tx/",
+    "/service-areas/watauga-tx/",
+    "/service-areas/westlake-tx/",
+    "/services/leak-detection/",
+    "/services/under-slab-pipe-rerouting/",
     "/privacy-policy/",
     "/resources/clay-soil-foundation-shifts-and-plumbing/",
     "/services/pipe-leak-repair/",
@@ -48,7 +67,6 @@ const byDate: Record<string, string[]> = {
   "2026-12-10": [
     "/about/",
     "/about/our-team/",
-    "/contact/",
     "/financing-and-specials/",
     "/projects/",
     "/resources/",
@@ -76,21 +94,6 @@ const byDate: Record<string, string[]> = {
     "/resources/what-to-do-when-a-pipe-bursts/",
     "/resources/when-to-repipe-your-house/",
     "/service-areas/",
-    "/service-areas/bedford-tx/",
-    "/service-areas/colleyville-tx/",
-    "/service-areas/flower-mound-tx/",
-    "/service-areas/fort-worth-alliance-tx/",
-    "/service-areas/grapevine-tx/",
-    "/service-areas/haltom-city-tx/",
-    "/service-areas/haslet-tx/",
-    "/service-areas/hurst-tx/",
-    "/service-areas/north-richland-hills-tx/",
-    "/service-areas/roanoke-tx/",
-    "/service-areas/saginaw-tx/",
-    "/service-areas/southlake-tx/",
-    "/service-areas/trophy-club-tx/",
-    "/service-areas/watauga-tx/",
-    "/service-areas/westlake-tx/",
     "/services/",
     "/services/bidet-installation/",
     "/services/burst-pipe-repair/",
@@ -105,7 +108,6 @@ const byDate: Record<string, string[]> = {
     "/services/heat-pump-water-heaters/",
     "/services/high-water-pressure-prv/",
     "/services/hose-bib-repair/",
-    "/services/leak-detection/",
     "/services/low-water-pressure/",
     "/services/maintenance-plans/",
     "/services/outdoor-gas-lines/",
@@ -117,7 +119,6 @@ const byDate: Record<string, string[]> = {
     "/services/toilet-installation/",
     "/services/toilet-repair/",
     "/services/tub-shower-installation/",
-    "/services/under-slab-pipe-rerouting/",
     "/services/washing-machine-hookup/",
     "/services/water-damage-plumbing/",
     "/services/water-hammer-fix/",
@@ -129,7 +130,6 @@ const byDate: Record<string, string[]> = {
     "/commercial-plumbing/medical-dental-offices/",
     "/commercial-plumbing/restaurant-grease-interceptors/",
     "/resources/does-a-water-softener-need-a-drain-and-power/",
-    "/resources/hard-water-in-keller/",
     "/resources/how-to-size-a-water-softener/",
     "/resources/salt-based-vs-salt-free-softener/",
     "/resources/signs-you-have-hard-water/",
@@ -159,3 +159,7 @@ const byDate: Record<string, string[]> = {
 export const updatedOn: Record<string, string> = Object.fromEntries(
   Object.entries(byDate).flatMap(([date, paths]) => paths.map((path) => [path, date]))
 );
+
+// "2026-12-10" -> "December 10, 2026"
+export const dateLabel = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });

@@ -569,7 +569,7 @@ const softenerPages_RAW: ServicePage[] = [
       { type: "h2", text: "Installation and Upkeep" },
       {
         type: "p",
-        text: "We install the filter on the main line with a bypass and isolation valves, in a location with room for cartridge changes. Filters need regular maintenance. Cartridges clog and media is exhausted, and a neglected filter can restrict flow or stop doing its job. We will explain the replacement schedule for the system you choose. For homes that want complete treatment, we can build a plan around [water softener installation](/services/water-softener-installation/) and filtration together, and it starts with a [water hardness](/resources/hard-water-in-keller/). Call **(817) 751-7374**.",
+        text: "We install the filter on the main line with a bypass and isolation valves, in a location with room for cartridge changes. Filters need regular maintenance. Cartridges clog and media is exhausted, and a neglected filter can restrict flow or stop doing its job. We will explain the replacement schedule for the system you choose. For homes that want complete treatment, we can build a plan around [water softener installation](/services/water-softener-installation/) and filtration together, and it starts with a [water hardness test](/resources/hard-water-in-keller/). Call **(817) 751-7374**.",
       },
       { type: "h2", text: "What a whole-house filter does and does not do" },
       { type: "table", head: ["Stage", "Typically removes", "Does not"], rows: [
@@ -650,7 +650,7 @@ const softenerPages_RAW: ServicePage[] = [
       },
       {
         type: "p",
-        text: "If you are also considering a filter for the whole house, read about [whole-house water filtration](/services/whole-house-water-filtration/). For help choosing the best combination for your home, start with a [water hardness](/resources/hard-water-in-keller/) or call **(817) 751-7374**.",
+        text: "If you are also considering a filter for the whole house, read about [whole-house water filtration](/services/whole-house-water-filtration/). For help choosing the best combination for your home, start with a [water hardness test](/resources/hard-water-in-keller/) or call **(817) 751-7374**.",
       },
       { type: "h2", text: "How reverse osmosis works" },
       { type: "p", text: "Water is pushed through a semipermeable membrane that holds back dissolved solids. Most under-sink systems also include sediment and carbon pre-filters, a storage tank and a dedicated faucet. The membrane rejects the concentrated water to the drain, so these systems use a small amount of extra water." },
