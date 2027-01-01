@@ -32,7 +32,8 @@ export const resources: ResourcePost[] = byOrder(
 
 export const servicePath = (s: ServicePage) => `/services/${s.slug}/`;
 export const commercialPath = (s: ServicePage) => `/commercial-plumbing/${s.slug}/`;
-export const locationPath = (l: LocationPage) => (l.slug === keller.slug ? `/${l.slug}/` : `/service-areas/${l.slug}/`);
+// The old Keller page redirects to the homepage (next.config.mjs), so Keller links go straight to "/".
+export const locationPath = (l: LocationPage) => (l.slug === keller.slug ? "/" : `/service-areas/${l.slug}/`);
 export const resourcePath = (r: ResourcePost) => `/resources/${r.slug}/`;
 
 export const allServicePages = [...softener, ...services];
@@ -49,7 +50,7 @@ export const pageIndex: Record<string, PageInfo> = {};
 for (const s of allServicePages) pageIndex[servicePath(s)] = { path: servicePath(s), label: s.navLabel, blurb: s.intro, kind: "service" };
 for (const s of commercial) pageIndex[commercialPath(s)] = { path: commercialPath(s), label: s.navLabel, blurb: s.intro, kind: "commercial" };
 pageIndex["/commercial-plumbing/"] = { path: "/commercial-plumbing/", label: "Commercial Plumbing", blurb: commercialHub.intro, kind: "commercial" };
-for (const l of [keller, ...locations]) pageIndex[locationPath(l)] = { path: locationPath(l), label: l.name, blurb: l.intro, kind: "location" };
+for (const l of locations) pageIndex[locationPath(l)] = { path: locationPath(l), label: l.name, blurb: l.intro, kind: "location" };
 for (const r of resources) pageIndex[resourcePath(r)] = { path: resourcePath(r), label: r.title, blurb: r.excerpt, kind: "resource" };
 
 export const getInfo = (path: string) => pageIndex[path];

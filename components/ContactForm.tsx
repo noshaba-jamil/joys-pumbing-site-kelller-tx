@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { SITE } from "@/lib/site";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "sending" | "sent" | "mailto" | "error";
 
@@ -25,7 +26,11 @@ export default function ContactForm({ services, areas, compact = false }: { serv
     setStatus("sending");
     try {
       const res = await fetch("/api/contact/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) });
-      if (res.ok) return setStatus("sent");
+      if (res.ok) {
+        // The hidden "website" field is only filled by bots, so those are not counted as leads.
+        if (!d.website) trackEvent("generate_lead", { method: "contact_form" });
+        return setStatus("sent");
+      }
       if (res.status === 422) {
         const j = await res.json();
         setErrors(j.errors ?? {});
@@ -36,6 +41,7 @@ export default function ContactForm({ services, areas, compact = false }: { serv
           .map(([k, v]) => `${k}: ${v ?? ""}`)
           .join("\n");
         window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent("Service request — " + d.service)}&body=${encodeURIComponent(body)}`;
+        trackEvent("contact_email_opened", { method: "contact_form" });
         return setStatus("mailto");
       }
       setStatus("error");

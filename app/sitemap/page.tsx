@@ -32,7 +32,7 @@ export default function SitemapPage() {
         <Group title="Water Softeners" links={[...softener.map((s) => ({ href: servicePath(s), label: s.navLabel })), { href: "/commercial-plumbing/commercial-water-softeners/", label: "Commercial Water Softeners" }]} />
         <Group title="Services" links={[{ href: SERVICES_HUB.path, label: "All Services" }, ...services.map((s) => ({ href: servicePath(s), label: s.navLabel }))]} />
         <Group title="Commercial" links={[{ href: COMMERCIAL_HUB.path, label: "Commercial Plumbing" }, ...commercial.map((s) => ({ href: commercialPath(s), label: s.navLabel }))]} />
-        <Group title="Service Areas" links={[{ href: AREAS_HUB.path, label: "All Service Areas" }, { href: "/keller-tx-plumber/", label: "Keller, TX" }, ...locations.map((l) => ({ href: locationPath(l), label: l.name }))]} />
+        <Group title="Service Areas" links={[{ href: AREAS_HUB.path, label: "All Service Areas" }, { href: "/", label: "Keller, TX" }, ...locations.map((l) => ({ href: locationPath(l), label: l.name }))]} />
         <Group title="Resources" links={[{ href: RESOURCES_HUB.path, label: "All Resources" }, ...resourceCategories.flatMap((c) => resources.filter((r) => r.category === c).map((r) => ({ href: `/resources/${r.slug}/`, label: r.title })))]} />
       </div>
     </>

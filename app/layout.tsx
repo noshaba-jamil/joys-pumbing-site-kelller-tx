@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { StickyMobileBar } from "@/components/Common";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
+import Analytics from "@/components/Analytics";
 import { SITE } from "@/lib/site";
 import { rootSchemaGraph } from "@/lib/schema";
 
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="pb-16 md:pb-0">{children}</main>
         <Footer />
         <StickyMobileBar />
+        <Analytics />
       </body>
     </html>
   );

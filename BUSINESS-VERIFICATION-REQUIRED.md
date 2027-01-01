@@ -25,7 +25,7 @@ The validator (`scripts/validate.mts`) now fails if any of these patterns return
 | # | Item | Where | Why it is flagged |
 |---|---|---|---|
 | 1 | Owner decision (Dec 4): no credential details are shown anywhere on the site | Whole site | Kept off the site as instructed |
-| 2 | Free estimates and written repair options (pipe leak) | Pipe leak repair page | Confirmed only for pipe leak. Keep it there only. |
+| 2 | Free estimates | Pipe leak repair and water-treatment pages (softener installation and replacement, salt-free, filtration, reverse osmosis) | Confirmed by you for pipe leaks and water treatment (Jan 1, 2027). Written repair options are confirmed only for pipe leak. |
 | 3 | Permit handling and City of Keller registration | Pipe leak repair page | Marked "subject to verification" in your brief |
 | 4 | Warranty | None published | Waiting for the warranty document |
 | 5 | Emergency scope and 24/7 | Emergency page, home, footer bar | Confirmed by you. Never worded as "open 24/7". |

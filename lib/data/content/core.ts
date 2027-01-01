@@ -319,7 +319,7 @@ export const corePages: Record<string, PlainPage> = {
         items: [
           "**Information you give us.** When you use a contact or request form, call, or email us, you may share your name, phone number, email address, service address, and a description of your plumbing problem.",
           "**Information collected automatically.** Like most websites, we may receive basic technical information such as your browser type, device, pages visited, and approximate location based on your IP address.",
-          "**Cookies and similar technologies.** We may use cookies or analytics tools to understand how the site is used and to improve it. You can control cookies through your browser settings.",
+          "**Cookies and similar technologies.** We may use cookies and analytics tools, such as Google Analytics, to understand how the site is used, including clicks on our phone number, and to improve it. You can control cookies through your browser settings.",
         ],
       },
       { type: "h2", text: "How We Use Information" },
