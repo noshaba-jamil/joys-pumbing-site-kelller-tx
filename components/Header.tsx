@@ -4,12 +4,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { SITE } from "@/lib/site";
-import { servicesMenu, softenerMenu, locations, locationPath } from "@/lib/pages";
+import type { MenuLink } from "@/lib/pages"; // types only: importing values would send every page's text to the browser
 import { Logo } from "@/components/Logo";
 
 type Open = null | "services" | "softeners" | "areas";
 
-export default function Header() {
+type HeaderProps = { servicesMenu: { title: string; links: MenuLink[] }[]; softenerMenu: MenuLink[]; areas: MenuLink[] };
+
+export default function Header({ servicesMenu, softenerMenu, areas }: HeaderProps) {
   const [open, setOpen] = useState<Open>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSection, setMobileSection] = useState<Open>(null);
@@ -86,8 +88,8 @@ export default function Header() {
               <div className="absolute left-0 top-full w-[440px] rounded-b-2xl border border-black/10 bg-white p-5 shadow-xl">
                 <div className="grid grid-cols-2 gap-x-4 gap-y-2">
                   <Link href="/" onClick={close} className="text-sm font-semibold text-navy hover:text-brand">Keller (home base)</Link>
-                  {locations.map((l) => (
-                    <Link key={l.slug} href={locationPath(l)} onClick={close} className="text-sm text-ink hover:text-brand">{l.name}</Link>
+                  {areas.map((l) => (
+                    <Link key={l.path} href={l.path} onClick={close} className="text-sm text-ink hover:text-brand">{l.label}</Link>
                   ))}
                 </div>
                 <Link href="/service-areas/" onClick={close} className="mt-3 block border-t border-black/10 pt-3 text-sm font-semibold text-brand">See all service areas →</Link>
@@ -148,8 +150,8 @@ export default function Header() {
 
             <Accordion label="Service Areas" open={mobileSection === "areas"} onToggle={() => setMobileSection(mobileSection === "areas" ? null : "areas")}>
               <Link href="/" className="block py-1.5 font-semibold text-ink" onClick={close}>Keller (home base)</Link>
-              {locations.map((l) => (
-                <Link key={l.slug} href={locationPath(l)} className="block py-1.5 text-ink" onClick={close}>{l.name}</Link>
+              {areas.map((l) => (
+                <Link key={l.path} href={l.path} className="block py-1.5 text-ink" onClick={close}>{l.label}</Link>
               ))}
               <Link href="/service-areas/" className="block py-1.5 font-semibold text-brand" onClick={close}>See all service areas →</Link>
             </Accordion>

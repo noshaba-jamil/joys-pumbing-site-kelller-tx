@@ -7,6 +7,7 @@ import { StickyMobileBar } from "@/components/Common";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
 import Analytics from "@/components/Analytics";
 import { SITE } from "@/lib/site";
+import { servicesMenu, softenerMenu, locations, locationPath } from "@/lib/pages";
 import { rootSchemaGraph } from "@/lib/schema";
 
 const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
@@ -27,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="font-body">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(rootSchemaGraph()) }} />
         <AnnouncementBar />
-        <Header />
+        <Header servicesMenu={servicesMenu} softenerMenu={softenerMenu} areas={locations.map((l) => ({ path: locationPath(l), label: l.name }))} />
         <main className="pb-16 md:pb-0">{children}</main>
         <Footer />
         <StickyMobileBar />

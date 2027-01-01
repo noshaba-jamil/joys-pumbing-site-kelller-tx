@@ -67,8 +67,8 @@ const LEAKS: Fact = {
   cites: [{ text: "Leak statistics and the meter and dye tests come from the", url: "https://www.epa.gov/watersense/fix-leak-week", source: "U.S. EPA WaterSense, Fix a Leak Week" }],
 };
 const HEAT: Fact = {
-  text: "The U.S. Department of Energy says water heating accounts for about 18% of a home's energy use, so an inefficient or failing unit shows up on the utility bill.",
-  cites: [{ text: "Energy figure from the", url: "https://www.energy.gov/index.php/energysaver/heat-and-cool/water-heating", source: "U.S. Department of Energy, Energy Saver" }],
+  text: "The U.S. Department of Energy says water heating accounts for about 20% of the average home's energy use, so an inefficient or failing unit shows up on the utility bill.",
+  cites: [{ text: "Energy figure from the", url: "https://www.energy.gov/save/home-upgrades", source: "U.S. Department of Energy, Home Upgrades" }],
 };
 const WATER: Fact = {
   text: "The U.S. Geological Survey classes water above 120 mg/L hardness as hard and above 180 mg/L as very hard. The City of Keller publishes its water quality reports online.",

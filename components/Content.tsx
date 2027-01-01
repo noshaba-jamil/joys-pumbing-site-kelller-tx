@@ -1,8 +1,7 @@
-"use client";
-
+// Server components. Keep "use client" out of this file: it imports lib/pages, which holds the text of every page.
 import Link from "next/link";
 import Image from "next/image";
-import { Fragment, ReactNode, useState } from "react";
+import { Fragment, ReactNode } from "react";
 import { ContentBlock, FAQItem, ServicePage } from "@/lib/types";
 import { imageForService } from "@/lib/data/images";
 import { getInfo } from "@/lib/pages";

@@ -41,9 +41,11 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   const fact = groupFacts[page.group];
   // Pages with their own steps and related list skip the auto steps, statistics and extra links.
   const tidy = page.slug === "drain-cleaning" || page.slug === "sewer-line-repair";
+  // The pump pages explain the job and cite sources in their own text, so they skip the shared steps and statistics.
+  const pump = page.slug === "sump-pumps" || page.slug === "recirculating-pumps";
   // Review date for this page only; other pages keep the site-wide date.
-  const reviewed = tidy ? "2026-12-30" : SITE.lastReviewed;
-  const reviewedLabel = tidy ? "December 30, 2026" : SITE.lastReviewedLabel;
+  const reviewed = pump ? "2027-01-01" : tidy ? "2026-12-30" : SITE.lastReviewed;
+  const reviewedLabel = pump ? "January 1, 2027" : tidy ? "December 30, 2026" : SITE.lastReviewedLabel;
   // Page-specific closing text; pages listed here also get an FAQ link in "On this page".
   const ctaText = ({
     "water-heater-replacement": "Whether you're replacing an aging tank, installing a tankless system or considering a gas-to-electric conversion, James's Plumbing can help you discuss your replacement options.",
@@ -81,7 +83,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
           )}
           <TableOfContents blocks={page.body} extra={ctaText ? [{ id: "faqs", text: "Frequently Asked Questions" }] : undefined} />
           <ContentBlocks blocks={page.body} />
-          {!page.locked && !tidy && steps && (
+          {!page.locked && !tidy && !pump && steps && (
             <ContentBlocks
               blocks={[
                 { type: "h2", text: `What are the first steps to take for ${page.navLabel.toLowerCase()}?`, id: "first-steps" },
@@ -90,7 +92,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
               ]}
             />
           )}
-          {!page.locked && !tidy && fact && (
+          {!page.locked && !tidy && !pump && fact && (
             <ContentBlocks blocks={[{ type: "h2", text: "What do the numbers say?", id: "data-and-sources" }, ...factBlocks(fact)]} />
           )}
           <h2 id="faqs" className="mb-3 mt-12 font-display text-2xl font-bold tracking-tight text-navy md:text-3xl">Frequently Asked Questions</h2>

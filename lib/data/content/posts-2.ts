@@ -62,6 +62,7 @@ export const postsConditionsDecisions: ResourcePost[] = [
           "Fix leaks promptly. A leak under or beside the house can soften soil and make movement worse, which in turn stresses the pipes further.",
           "Know where your main water shutoff is and that it turns freely.",
           "Have a camera inspection done if you are buying an older home or have had repeat drain problems.",
+          "If water collects somewhere lower than any drain can reach, ask whether a [sump pump](/services/sump-pumps/) is needed.",
         ],
       },
       {

@@ -27,7 +27,8 @@ window.gtag = function(){dataLayer.push(arguments);};
 gtag('js', new Date());
 gtag('config', '${GA_ID}');`}
       </Script>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
+      {/* Loads once the page is idle so it doesn't compete with the main image. Earlier events wait in dataLayer. */}
+      <Script strategy="lazyOnload" src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
     </>
   );
 }

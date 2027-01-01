@@ -1,9 +1,8 @@
 import Link from "next/link";
-import { SITE } from "@/lib/site";
 import { allServicePages, locations, servicePath, locationPath } from "@/lib/pages";
 
 export const metadata = {
-  title: `Page Not Found | ${SITE.name}`,
+  title: "Page Not Found",
   robots: { index: false, follow: true },
 };
 
