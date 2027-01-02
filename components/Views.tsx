@@ -7,6 +7,7 @@ import { breadcrumbSchema, faqPageSchema, servicePageSchema, locationWebPageSche
 import { updatedOn, dateLabel } from "@/lib/data/updated";
 import { cityWater } from "@/lib/data/content/city-water";
 import { groupSteps, groupFacts, factBlocks } from "@/lib/data/enrich";
+import { costBlocks } from "@/lib/data/cost-answers";
 import { imageForService, heroFor, images } from "@/lib/data/images";
 import {
   locations, locationPath, keller, allServicePages, servicePath, commercial, commercialPath, resources, resourcePath, getInfo,
@@ -51,6 +52,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   const groupTitle = path.startsWith("/commercial-plumbing/") ? "More Commercial Plumbing" : `More ${page.group} Services`;
   const steps = groupSteps[page.group];
   const fact = groupFacts[page.group];
+  const cost = costBlocks(page);
   // Pages with their own steps and related list skip the auto steps, statistics and extra links.
   const tidy = page.slug === "drain-cleaning" || page.slug === "sewer-line-repair";
   // The pump pages explain the job and cite sources in their own text, so they skip the shared steps and statistics.
@@ -73,7 +75,7 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
   return (
     <>
       <Ld data={servicePageSchema(page, path)} />
-      {!page.locked && <Ld data={pageFreshnessSchema(page.h1, path)} />}
+      <Ld data={pageFreshnessSchema(page.h1, path)} />
       <Ld data={faqPageSchema(page.faqs)} />
       <Ld data={breadcrumbSchema([...items.slice(0, -1), { label: page.navLabel, href: path }])} />
       <Breadcrumbs items={items} />
@@ -87,11 +89,10 @@ export function ServiceView({ page, path, crumbs }: { page: ServicePage; path: s
       />
       <div className="mx-auto max-w-6xl px-4 py-12 md:grid md:grid-cols-3 md:gap-12">
         <div className="md:col-span-2">
-          {!page.locked && (
-            <Byline path={path} />
-          )}
+          <Byline path={path} />
           <TableOfContents blocks={page.body} extra={ctaText ? [{ id: "faqs", text: "Frequently Asked Questions" }] : undefined} />
           <ContentBlocks blocks={page.body} />
+          {cost.length > 0 && <ContentBlocks blocks={cost} />}
           {!page.locked && !tidy && !pump && steps && (
             <ContentBlocks
               blocks={[
@@ -264,9 +265,11 @@ export function PlainView({ page, path, crumbs, hero = true }: { page: PlainPage
       <Ld data={breadcrumbSchema(crumbs.map((c, i) => (i === crumbs.length - 1 ? { ...c, href: path } : c)))} />
       {page.faqs && page.faqs.length > 0 && <Ld data={faqPageSchema(page.faqs)} />}
       <Breadcrumbs items={crumbs} />
+      <Ld data={pageFreshnessSchema(page.h1, path)} />
       <Hero h1={page.h1} subhead={page.intro} image={heroFor(path)} />
       <div className="mx-auto max-w-6xl px-4 py-12 md:grid md:grid-cols-3 md:gap-12">
         <div className="md:col-span-2">
+          <Byline path={path} />
           <ContentBlocks blocks={page.body} />
           {page.faqs && page.faqs.length > 0 && (
             <>

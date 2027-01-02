@@ -1,12 +1,12 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { Hero, SectionHeading, CTABand } from "@/components/Common";
-import { Breadcrumbs } from "@/components/Content";
+import { Breadcrumbs, ContentBlocks } from "@/components/Content";
 import { Icon } from "@/components/Icon";
-import { SITE } from "@/lib/site";
+import { SITE, fullAddress } from "@/lib/site";
 import { simplePageSchema, breadcrumbSchema, socialMeta } from "@/lib/schema";
 import { images, vanImage } from "@/lib/data/images";
-import { Ld } from "@/components/Views";
+import { Ld, Byline } from "@/components/Views";
 
 const title = "About James's Plumbing | Keller, TX Plumber";
 const description = "James's Plumbing is a Keller, TX plumber focused on water softener installation, clear diagnosis and straightforward recommendations.";
@@ -63,6 +63,7 @@ export default function AboutPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-12">
+        <Byline path="/about/" />
         <div className="relative mb-8 aspect-[16/9] w-full overflow-hidden rounded-3xl shadow-xl">
           <Image src={vanImage.url} alt={vanImage.alt} fill sizes="(min-width: 896px) 860px, 95vw" className="object-cover" />
         </div>
@@ -82,6 +83,23 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
+
+        <ContentBlocks
+          blocks={[
+            { type: "h2", text: "Where does James's Plumbing work?" },
+            { type: "p", text: `James's Plumbing is based at ${fullAddress}. It serves Keller and 15 nearby areas, including Southlake, Colleyville, Roanoke, Watauga, Grapevine and north Fort Worth. See [all service areas](/service-areas/) for the full list and the water supply in each city.` },
+            { type: "h2", text: "When can you get help?" },
+            { type: "p", text: `${SITE.hoursLabel} Call ${SITE.phoneDisplay} for anything urgent, such as a burst pipe or a sewer backup.` },
+            { type: "h2", text: "What work does James's Plumbing do?" },
+            { type: "list", items: [
+              "**Water treatment:** [water softener installation](/services/water-softener-installation/), filtration and reverse osmosis.",
+              "**Water heaters:** [repair](/services/water-heater-repair/), [replacement](/services/water-heater-replacement/) and tankless units.",
+              "**Leaks and pipes:** [leak detection](/services/leak-detection/), [slab leaks](/services/slab-leak-repair/) and repiping.",
+              "**Drains and sewer:** [drain cleaning](/services/drain-cleaning/), camera inspection and [sewer line repair](/services/sewer-line-repair/).",
+              "**Businesses:** [commercial plumbing](/commercial-plumbing/) for restaurants, offices and apartments.",
+            ] },
+          ]}
+        />
 
         <p className="mt-8 max-w-prose text-sm text-muted">
           Meet the <a href="/about/our-team/" className="font-medium text-brand">team</a>, see our <a href="/projects/" className="font-medium text-brand">projects</a>, <a href="/pricing/" className="font-medium text-brand">pricing</a> or <a href="/resources/" className="font-medium text-brand">resources</a>.

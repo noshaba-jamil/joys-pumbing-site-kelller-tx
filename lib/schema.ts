@@ -110,6 +110,7 @@ export function simplePageSchema(type: "AboutPage" | "ContactPage" | "Collection
     "@type": type,
     name,
     url: abs(path),
+    ...(updatedOn[path] ? { dateModified: updatedOn[path] } : {}),
     about: { "@id": IDS.business },
     isPartOf: { "@id": IDS.website },
   };
@@ -141,13 +142,13 @@ export function socialMeta(title: string, description: string, path: string, art
 
 // Metadata helper used by every route: canonical + OG + twitter.
 export function pageMeta(title: string, description: string, path: string, article?: { published: string; modified: string }) {
-  // Keep rendered <title> within ~65 chars: drop the brand suffix when it would overflow or is already present.
+  // Keep rendered <title> within ~60 chars: drop the brand suffix when it would overflow or is already present.
   const brand = ` | ${SITE.name}`;
   const full = title.includes(SITE.name) ? title : title + brand;
   return {
-    title: full.length > 65 || title.includes(SITE.name) ? { absolute: title } : title,
+    title: full.length > 60 || title.includes(SITE.name) ? { absolute: title } : title,
     description,
     alternates: { canonical: path },
-    ...socialMeta(full.length > 65 ? title : full, description, path, article),
+    ...socialMeta(full.length > 60 ? title : full, description, path, article),
   };
 }

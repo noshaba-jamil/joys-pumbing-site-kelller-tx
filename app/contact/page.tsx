@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Hero, SectionHeading } from "@/components/Common";
-import { Breadcrumbs } from "@/components/Content";
+import { Breadcrumbs, ContentBlocks } from "@/components/Content";
 import { SITE, fullAddress } from "@/lib/site";
 import { allServicePages, services, locations } from "@/lib/pages";
 import ContactForm from "@/components/ContactForm";
@@ -83,6 +83,24 @@ export default function ContactPage() {
             />
           </div>
         </div>
+      </div>
+      <div className="mx-auto max-w-6xl px-4 pb-14">
+        <ContentBlocks
+          blocks={[
+            { type: "h2", text: "What should you have ready when you call?" },
+            { type: "p", text: "A few details make it easier to understand the problem and plan the visit. Do not worry if you are missing some of them." },
+            { type: "list", items: [
+              "Your address and city.",
+              "What you see, hear or smell, and when it started.",
+              "Whether the water is shut off, and whether it stops the leak.",
+              "For a water heater or softener: the brand, the model number and its age, if you can read the label.",
+              "Photos of the problem, if it is safe to take them.",
+            ] },
+            { type: "h2", text: "What counts as a plumbing emergency?" },
+            { type: "p", text: "Call right away for a burst pipe, a leak you cannot stop, sewage backing up or no water in the house. Shut off the main water valve first if you can reach it safely. See [emergency plumbing](/services/emergency-plumber/) for what to do while you wait." },
+            { type: "p", text: "**If you smell gas,** leave the building, then call 911 and your gas company from a safe distance. Do not use light switches or phones inside." },
+          ]}
+        />
       </div>
     </>
   );

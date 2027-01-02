@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Hero, CTABand, SectionHeading } from "@/components/Common";
 import { Breadcrumbs } from "@/components/Content";
-import { Ld } from "@/components/Views";
+import { Byline, Ld } from "@/components/Views";
 import { resources, resourceCategories, resourcePath } from "@/lib/pages";
 import { breadcrumbSchema, pageMeta, simplePageSchema } from "@/lib/schema";
 
@@ -20,12 +20,13 @@ export default function ResourcesHub() {
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Resources" }]} />
       <Hero h1="Plumbing Resources & Guides" subhead="Plain-language answers on water softeners, plumbing costs, North Texas home conditions and big decisions." />
       <div className="mx-auto max-w-6xl px-4 py-14">
+        <Byline path="/resources/" className="mb-8" />
         {resourceCategories.map((cat) => {
           const list = resources.filter((r) => r.category === cat);
           if (!list.length) return null;
           return (
             <section key={cat} className="mb-12 last:mb-0">
-              <SectionHeading kicker={cat === "Water Softeners" ? "Feeds our lead service" : undefined}>{cat}</SectionHeading>
+              <SectionHeading>{cat}</SectionHeading>
               <div className="grid gap-4 md:grid-cols-2">
                 {list.map((r) => (
                   <Link key={r.slug} href={resourcePath(r)} className="group block rounded-xl border border-black/10 bg-white p-5 transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md">

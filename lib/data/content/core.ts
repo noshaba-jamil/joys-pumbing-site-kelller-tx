@@ -68,7 +68,7 @@ export const corePages: Record<string, PlainPage> = {
           ["[Heat pump water heater](/services/heat-pump-water-heaters/)", "Roughly $2,500 to $5,500+", "Space, airflow, electrical"],
           ["[Tankless descaling](/services/tankless-descaling/)", "Roughly $150 to $400", "Scale buildup, isolation valves"],
           ["[Recirculating pump](/services/recirculating-pumps/)", "Roughly $400 to $1,500", "Pump type, return line"],
-          ["[Leaking water heater](/services/water-heater-leaking/) diagnosis", "Roughly $75 to $250", "Fitting leak is cheaper than a failed tank"],
+          ["[Leaking water heater](/services/water-heater-leaking/) diagnosis", "Roughly $75 to $250", "Whether a fitting or the tank itself is leaking"],
         ],
       },
       { type: "h2", text: "Drain, Sewer and Main Line Prices" },

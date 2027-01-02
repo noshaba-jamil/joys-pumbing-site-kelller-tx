@@ -2,8 +2,12 @@
 // Change a date only when that page's content really changes, never just because the site was deployed.
 // A page missing from this list is still in the sitemap, without a date.
 const byDate: Record<string, string[]> = {
-  "2027-01-01": [
+  "2027-01-02": [
+    "/about/",
     "/contact/",
+    "/services/",
+  ],
+  "2027-01-01": [
     "/resources/hard-water-in-keller/",
     "/resources/plumber-cost-per-hour-texas/",
     "/resources/sewer-line-replacement-cost/",
@@ -70,7 +74,6 @@ const byDate: Record<string, string[]> = {
     "/services/emergency-plumber/",
   ],
   "2026-12-10": [
-    "/about/",
     "/about/our-team/",
     "/financing-and-specials/",
     "/projects/",
@@ -94,7 +97,6 @@ const byDate: Record<string, string[]> = {
     "/resources/water-softener-cost-keller/",
     "/resources/what-to-do-when-a-pipe-bursts/",
     "/resources/when-to-repipe-your-house/",
-    "/services/",
     "/services/bidet-installation/",
     "/services/burst-pipe-repair/",
     "/services/copper-pinhole-leak-repair/",

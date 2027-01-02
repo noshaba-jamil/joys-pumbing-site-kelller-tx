@@ -6,7 +6,7 @@ import { TrustStrip, ProblemSolution, AreasSection, LocationMap } from "@/compon
 import { CoreServices, SoftenerFeature, ProblemChooser, PlumbingEmergencies, QuickContact, HomeWhyChooseUs, HomeGuides, BusinessFacts } from "@/components/HomeFocused";
 import { Byline, Ld } from "@/components/Views";
 import { SITE } from "@/lib/site";
-import { faqPageSchema, socialMeta } from "@/lib/schema";
+import { pageFreshnessSchema, faqPageSchema, socialMeta } from "@/lib/schema";
 import { heroPlumber } from "@/lib/data/images";
 import { groupFacts, factBlocks } from "@/lib/data/enrich";
 
@@ -45,6 +45,7 @@ export default function HomePage() {
   return (
     <>
       <Ld data={faqPageSchema(homeFaqs)} />
+      <Ld data={pageFreshnessSchema("Plumber in Keller, TX", "/")} />
       <Hero
         eyebrow="Keller, Texas"
         h1="Plumber in Keller, TX"
